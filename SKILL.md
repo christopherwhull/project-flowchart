@@ -1,12 +1,12 @@
 ---
 name: project-flowchart
-description: Create structured project plans with governance flowcharts and milestone tracking. Use this skill whenever a user needs to plan a project, especially infrastructure, software deployment, cloud migration, or organizational change. The skill captures business needs, technical specs, and approval requirements via an interactive questionnaire, then generates an ITIL-aligned flowchart, milestone tracking table, security/compliance checklist, risk assessment, stakeholder communication plan, and implementation runbook. Triggers on phrases like "create a project plan", "build a project framework", "set up project governance", "project intake", or "project governance flowchart".
+description: Create structured project plans with governance flowcharts and milestone tracking. Use this skill whenever a user needs to plan a project, especially infrastructure, software deployment, cloud migration, or organizational change. For IT infrastructure and networking projects, includes vendor/manufacturer selection and evaluation. The skill captures business needs, technical specs, vendor requirements, and approval requirements via an interactive questionnaire, then generates an ITIL-aligned flowchart, milestone tracking table, security/compliance checklist, risk assessment, stakeholder communication plan, and implementation runbook. Triggers on phrases like "create a project plan", "build a project framework", "set up project governance", "project intake", "infrastructure vendor selection", "network infrastructure plan", "select networking vendor", or "evaluate manufacturers".
 compatibility: Requires Claude Docs integration for creating living documents
 ---
 
 # Project Flowchart Skill
 
-Create end-to-end project plans with governance flowcharts, milestone tracking, and supporting artifacts.
+Create end-to-end project plans with governance flowcharts, milestone tracking, and supporting artifacts. Integrated networking infrastructure vendor/manufacturer selection for IT infrastructure projects.
 
 ## Overview
 
@@ -68,7 +68,15 @@ Generate a Claude Doc with these sections:
 - Performance and security requirements
 - Disaster recovery / rollback strategy
 
-**C. Approval & Compliance Requirements**
+**C. Vendor/Manufacturer Selection** (for infrastructure projects)
+- Required vendor categories (routers, switches, firewalls, load balancers, etc.)
+- Vendor evaluation criteria (cost, performance, support, compliance)
+- Preferred vendors and alternatives
+- Integration requirements and compatibility
+- Vendor lock-in risks and mitigation
+- Support and maintenance SLAs
+
+**D. Approval & Compliance Requirements**
 - Regulatory/compliance needs (HIPAA, SOC2, PCI-DSS, etc.)
 - Required approvals and sign-offs
 - Security review requirements
@@ -145,12 +153,23 @@ Include gate labels (e.g., "Design & security approved?" → Yes continues, No l
 
 ## Example Triggers
 
-- "Create a project plan for our F5 upgrade"
+**General Project Planning:**
+- "Create a project plan for our infrastructure upgrade"
 - "I need to build a governance framework for this cloud migration"
 - "Set up a project intake process for our infrastructure team"
 - "Create a flowchart and tracking for our software release"
 - "Build a project governance doc with risk assessment and stakeholder comms"
 - "Project questionnaire and milestone tracker"
+
+**Networking Infrastructure & Vendor Selection:**
+- "Create a project plan for our network infrastructure refresh"
+- "Help us evaluate networking vendors for our data center"
+- "Build a vendor comparison matrix for routers and switches"
+- "Project plan for network infrastructure with vendor selection"
+- "Network infrastructure vendor evaluation and selection"
+- "Create a project framework for evaluating firewall vendors"
+- "Help us select between Cisco, Juniper, and Arista for our network"
+- "Network modernization project with vendor assessment"
 
 ## Key Principles
 
@@ -172,3 +191,11 @@ Include gate labels (e.g., "Design & security approved?" → Yes continues, No l
 - When the user has an existing project (like the Citrix VDI example), offer to map their current progress onto the flowchart and milestone table so they can track where they are.
 - Always explain *why* each gate exists (e.g., "Security review gate protects against compliance gaps later").
 - Encourage the user to assign owners and due dates as a first pass; they can iterate as the project progresses.
+
+### For Networking Infrastructure Projects:
+- For any network infrastructure project (routers, switches, firewalls, load balancers, wireless, etc.), reference the **Networking Infrastructure Vendor/Manufacturer Selection Guide** (`references/networking-vendor-selection.md`)
+- Ask users to identify which networking categories they need (routing, switching, load balancing, firewalls, wireless, management)
+- Use the vendor evaluation matrix to help compare 3-5 vendors objectively
+- Include vendor lock-in assessment as part of the risk assessment
+- Emphasize that vendor selection is part of the "Govern & Design" phase and should be approved before moving to "Authorize Change"
+- For network modernization or infrastructure refresh projects, offer to create a vendor comparison spreadsheet alongside the project plan
