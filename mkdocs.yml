@@ -1,0 +1,92 @@
+site_name: Project Flowchart Skill
+site_description: ITIL 4-aligned project governance flowcharts and IT infrastructure vendor selection
+site_author: Christopher Hull
+site_url: https://christopherwhull.github.io/project-flowchart/
+
+repo_name: project-flowchart
+repo_url: https://github.com/christopherwhull/project-flowchart
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: light
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/lightbulb
+        name: Switch to dark mode
+    - scheme: dark
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/lightbulb-outline
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  favicon: assets/favicon.png
+  logo: assets/logo.png
+  features:
+    - navigation.top
+    - navigation.tabs
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+  - minify:
+      minify_html: true
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - extra
+  - pymdownx.emoji
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - User Guide:
+      - Project Planning: guide/project-planning.md
+      - Project Types: guide/project-types.md
+      - Creating a Project Plan: guide/creating-project-plan.md
+      - Questionnaire Structure: guide/questionnaire.md
+  - Project Templates:
+      - Infrastructure Deployment: templates/infrastructure-deployment.md
+      - Software Release: templates/software-release.md
+      - Cloud Migration: templates/cloud-migration.md
+      - Organizational Change: templates/organizational-change.md
+  - Networking:
+      - Networking Projects: networking/overview.md
+      - Vendor Selection Guide: networking/vendor-selection.md
+      - Device Categories: networking/device-categories.md
+      - Vendor Comparison: networking/vendor-comparison.md
+      - Deployment Checklist: networking/deployment-checklist.md
+  - Examples:
+      - Citrix VDI Rollout: examples/citrix-vdi.md
+      - AWS Migration: examples/aws-migration.md
+      - Mobile App Release: examples/mobile-app.md
+  - Reference:
+      - ITIL 4 Framework: reference/itil-framework.md
+      - Glossary: reference/glossary.md
+      - FAQ: reference/faq.md
+  - About: about.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/christopherwhull/project-flowchart
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/christopherwhull
+
+copyright: Copyright &copy; 2026 Christopher Hull. Licensed under MIT.
