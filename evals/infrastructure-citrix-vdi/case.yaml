@@ -1,0 +1,20 @@
+name: infrastructure-citrix-vdi
+description: Test the skill's ability to generate a complete project plan for infrastructure deployment (Citrix VDI rollout) with all components
+expected_outputs:
+  - claude_doc_questionnaire: "Interactive Claude Doc with sections: Business Need, Technical Spec, Approval Requirements; filled with realistic example data"
+  - exportable_template: "Markdown project plan template with same structure, ready to export"
+  - project_flowchart: "Mermaid diagram following Infrastructure Deployment template with phases, gates, and decision points"
+  - milestone_table: "Table with Phase, Milestone, Owner, Due Date, Status, Dependencies for 16-week project"
+  - security_checklist: "Template with security controls, approval gates, and audit requirements tied to flowchart phases"
+  - risk_assessment: "Risk register with 5-10 common infrastructure risks, impact/likelihood scoring, mitigations"
+  - stakeholder_comms: "Communication plan template with stakeholders, frequency, templates for updates and notifications"
+  - implementation_runbook: "Step-by-step procedures for each phase with pre/post checks and rollback procedures"
+success_criteria:
+  - All 8 artifacts generated
+  - Questionnaire and template show VDI-specific content (Citrix, thin clients, 2000 users, 16 weeks)
+  - Flowchart includes decision gates for design approval, readiness, impact assessment
+  - Milestones clearly mapped to flowchart phases with realistic 16-week timeline
+  - Security checklist includes infrastructure-specific controls (network segmentation, certificate management)
+  - Risk register includes VDI-specific risks (licensing, user adoption, performance at scale)
+  - Comms plan addresses key stakeholders (IT leadership, users, service desk)
+  - Runbook includes VDI-specific steps (image creation, proof of concept, phased rollout, support handover)

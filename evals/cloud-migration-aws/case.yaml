@@ -1,0 +1,20 @@
+name: cloud-migration-aws
+description: Test the skill's ability to generate a complete project plan for cloud migration with HIPAA compliance and phased approach
+expected_outputs:
+  - claude_doc_questionnaire: "Interactive Claude Doc with AWS-specific content (30 VMs, 5 DBs, HIPAA, US region, phased cutover)"
+  - exportable_template: "Markdown project plan template with same structure"
+  - project_flowchart: "Mermaid diagram following Cloud Migration template with pilot phase, phased cutover, decommissioning"
+  - milestone_table: "Table for 20-week project with phases: Assess → Pilot → Plan Cutover → Execute → Decommission"
+  - security_checklist: "HIPAA-specific controls, data residency validation, encryption requirements, audit trails"
+  - risk_assessment: "Migration-specific risks (data loss, vendor lock-in, performance degradation, licensing costs)"
+  - stakeholder_comms: "Plan addressing on-prem ops team, cloud team, compliance/audit, business stakeholders"
+  - implementation_runbook: "Detailed procedures for pilot migration, phased cutover, rollback, decommissioning"
+success_criteria:
+  - All 8 artifacts generated
+  - Questionnaire addresses AWS, HIPAA, 30 VMs, 5 DBs, 20-week timeline
+  - Flowchart includes pilot phase and phased cutover decision gates
+  - Milestones include pilot (weeks 4-8), cutover planning (weeks 8-12), phased cutover (weeks 12-18), decommissioning (weeks 18-20)
+  - Security checklist mentions HIPAA BAA, US-only data residency, encryption at rest/transit, compliance validation
+  - Risk assessment includes AWS-specific risks (vendor lock-in) and migration risks (data integrity, performance)
+  - Comms plan addresses different audiences (ops, compliance, users) with phase-specific messaging
+  - Runbook includes pilot procedures, cutover runbook, rollback procedure, decommissioning steps

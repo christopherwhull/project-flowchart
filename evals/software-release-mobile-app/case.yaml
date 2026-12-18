@@ -1,0 +1,21 @@
+name: software-release-mobile-app
+description: Test the skill's ability to generate a complete project plan for software release with phased rollout and feature flag strategy
+expected_outputs:
+  - claude_doc_questionnaire: "Interactive Claude Doc with mobile app v3.0 details (UI redesign, 2M MAU, 5%→50%→100% rollout, regional deployment)"
+  - exportable_template: "Markdown project plan template"
+  - project_flowchart: "Mermaid diagram following Software Release template with build, test, staging, deploy phases, canary rollout gates"
+  - milestone_table: "Table for 8-week project with phases: Authorize → Build → Test → Stage → Deploy"
+  - security_checklist: "Mobile app specific: code signing, certificate management, API security, user data privacy"
+  - risk_assessment: "Release risks (crash on startup, network errors, regional deployment issues, rollback failure)"
+  - stakeholder_comms: "Plan addressing product team, QA, ops, app review teams, users, regional teams"
+  - implementation_runbook: "Phased rollout procedures, feature flag toggles, regional rollout steps, rollback procedures, monitoring dashboards"
+success_criteria:
+  - All 8 artifacts generated
+  - Questionnaire addresses mobile v3.0, UI redesign, 2M users, 5%→50%→100% phased rollout, 8-week timeline
+  - Flowchart includes build, test, staging phases with QA approvals before production
+  - Flowchart addresses phased canary deployment (5% → 50% → 100%)
+  - Milestones map to 8-week timeline with clear gates for staging validation and phased rollout approval
+  - Security checklist mentions code signing, certificate management, app review (Apple/Google) requirements
+  - Risk assessment includes crash scenarios, regional timezone issues, rollback failure risks
+  - Comms plan includes product announcements, beta user communications, regional rollout notifications
+  - Runbook includes build/test steps, staging validation, canary rollout procedures, feature flag toggles, regional coordination, rollback procedure
