@@ -261,93 +261,10 @@
             <!-- PROFESSIONAL FLOWCHART -->
             <div class="flowchart-container">
                 <h3 style="text-align: center; color: #333; margin-bottom: 20px;">ITIL 4 Project Governance Flowchart</h3>
-                <svg viewBox="0 0 1200 2000" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <style>
-                            .phase-label { font-size: 16px; font-weight: bold; fill: #667eea; }
-                            .box-title { font-size: 12px; font-weight: bold; fill: #333; }
-                            .box-desc { font-size: 10px; fill: #666; }
-                            .decision-text { font-size: 11px; font-weight: bold; fill: #333; }
-                        </style>
-                        <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-                            <polygon points="0 0, 10 3, 0 6" fill="#667eea"/>
-                        </marker>
-                    </defs>
-
-                    <!-- Phase 1 -->
-                    <text x="40" y="40" class="phase-label">1 • GOVERN &amp; DESIGN</text>
-                    <circle cx="600" cy="80" r="30" fill="#28a745"/>
-                    <text x="600" y="85" class="box-title" text-anchor="middle" fill="white">START</text>
-                    <line x1="600" y1="110" x2="600" y2="150" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
-
-                    <rect x="480" y="150" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
-                    <text x="600" y="175" class="box-title" text-anchor="middle">Authorize Project</text>
-                    <text x="600" y="195" class="box-desc" text-anchor="middle">Business case • Scope • Sponsor</text>
-
-                    <line x1="600" y1="220" x2="600" y2="260" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <polygon points="600,260 680,310 600,360 520,310" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
-                    <text x="600" y="315" class="decision-text" text-anchor="middle">Authorized?</text>
-
-                    <line x1="600" y1="360" x2="600" y2="400" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <rect x="480" y="400" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#667eea" stroke-width="2"/>
-                    <text x="600" y="425" class="box-title" text-anchor="middle">AIA Design (High-Level)</text>
-                    <text x="600" y="445" class="box-desc" text-anchor="middle">Architecture • Integration • Estimates</text>
-
-                    <line x1="600" y1="470" x2="600" y2="510" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <polygon points="600,510 680,560 600,610 520,560" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
-                    <text x="600" y="565" class="decision-text" text-anchor="middle">AIA Approved?</text>
-
-                    <line x1="600" y1="610" x2="600" y2="650" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <rect x="480" y="650" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#667eea" stroke-width="2"/>
-                    <text x="600" y="675" class="box-title" text-anchor="middle">LLD Design (Detailed)</text>
-                    <text x="600" y="695" class="box-desc" text-anchor="middle">Components • BOM • Resource Plan</text>
-
-                    <line x1="600" y1="720" x2="600" y2="760" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <polygon points="600,760 680,810 600,860 520,810" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
-                    <text x="600" y="815" class="decision-text" text-anchor="middle">LLD Approved?</text>
-
-                    <!-- Phase 2 -->
-                    <text x="40" y="910" class="phase-label">2 • AUTHORIZE CHANGE</text>
-                    <line x1="600" y1="860" x2="600" y2="900" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <rect x="480" y="900" width="240" height="70" rx="8" fill="#f0f1ff" stroke="#667eea" stroke-width="2"/>
-                    <text x="600" y="925" class="box-title" text-anchor="middle">CAB Review &amp; Approval</text>
-                    <text x="600" y="945" class="box-desc" text-anchor="middle">Change Authorization</text>
-
-                    <line x1="600" y1="970" x2="600" y2="1010" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <polygon points="600,1010 680,1060 600,1110 520,1060" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
-                    <text x="600" y="1065" class="decision-text" text-anchor="middle">Authorized?</text>
-
-                    <!-- Phase 3 -->
-                    <text x="40" y="1160" class="phase-label">3 • IMPLEMENT &amp; VALIDATE</text>
-                    <line x1="600" y1="1110" x2="600" y2="1150" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <rect x="480" y="1150" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
-                    <text x="600" y="1175" class="box-title" text-anchor="middle">Readiness Gate</text>
-                    <text x="600" y="1195" class="box-desc" text-anchor="middle">Access • Approvals • Backup</text>
-
-                    <line x1="600" y1="1220" x2="600" y2="1260" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <polygon points="600,1260 680,1310 600,1360 520,1310" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
-                    <text x="600" y="1315" class="decision-text" text-anchor="middle">Ready?</text>
-
-                    <line x1="600" y1="1360" x2="600" y2="1400" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <rect x="480" y="1400" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
-                    <text x="600" y="1425" class="box-title" text-anchor="middle">Implementation</text>
-                    <text x="600" y="1445" class="box-desc" text-anchor="middle">Procurement • Lab • Deploy • Test</text>
-
-                    <line x1="600" y1="1470" x2="600" y2="1510" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <polygon points="600,1510 680,1560 600,1610 520,1560" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
-                    <text x="600" y="1565" class="decision-text" text-anchor="middle">Criteria Met?</text>
-
-                    <!-- Phase 4 -->
-                    <text x="40" y="1660" class="phase-label">4 • TRANSITION &amp; IMPROVE</text>
-                    <line x1="600" y1="1610" x2="600" y2="1650" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <rect x="480" y="1650" width="240" height="70" rx="8" fill="#d4edda" stroke="#28a745" stroke-width="2"/>
-                    <text x="600" y="1675" class="box-title" text-anchor="middle">Operational Handover</text>
-                    <text x="600" y="1695" class="box-desc" text-anchor="middle">Documentation • Training • Support</text>
-
-                    <line x1="600" y1="1720" x2="600" y2="1760" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
-                    <circle cx="600" cy="1800" r="30" fill="#28a745"/>
-                    <text x="600" y="1805" class="box-title" text-anchor="middle" fill="white">COMPLETE</text>
-                </svg>
+                <img src="docs/examples/ITIL4-DataCenter-Flowchart.svg" alt="ITIL 4 Project Flowchart" style="width: 100%; height: auto; margin: 20px 0;">
+                <p style="text-align: center; font-size: 0.9em; color: #666; margin-top: 15px;">
+                    <a href="docs/examples/ITIL4-DataCenter-Flowchart.svg" download style="color: #667eea; text-decoration: none; font-weight: bold;">📥 Download SVG Flowchart</a>
+                </p>
             </div>
 
             <!-- FEATURES -->
