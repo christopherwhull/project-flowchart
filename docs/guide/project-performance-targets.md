@@ -521,8 +521,262 @@ INFRASTRUCTURE SIZING:
 
 ---
 
+---
+
+## High Availability, Redundancy & Multi-Region Architecture
+
+### Small Project (Single Data Center)
+
+```
+AVAILABILITY TARGET: 99.5% (43 minutes downtime/month)
+
+INFRASTRUCTURE REDUNDANCY:
+  Web Servers: 2 active servers (1 fails over to other)
+  Database: Primary + Manual Failover Replica
+  Load Balancer: Single (acceptable for small projects)
+  Network: Single ISP circuit
+  Power: Single UPS (8-hour backup power)
+
+RECOVERY TIME OBJECTIVES (RTO):
+  Web server failure: 5-10 minutes (manual intervention)
+  Database failure: 15-30 minutes (manual promotion of replica)
+  Network failure: Wait for ISP recovery (2-4 hours)
+  
+RECOVERY POINT OBJECTIVES (RPO):
+  Data loss on failure: Up to 1 hour (nightly backups)
+  Replication lag: 5-10 minutes
+
+BACKUP STRATEGY:
+  Nightly full backup: 10 PM
+  Weekly off-site backup: Every Sunday
+  Retention: 30 days on-site, 90 days off-site
+  Backup test: Monthly restore test
+  Estimated recovery time: 2-4 hours
+```
+
+### Medium Project (Primary + Disaster Recovery)
+
+```
+AVAILABILITY TARGET: 99.9% (8.6 minutes downtime/month)
+
+PRIMARY DATA CENTER (US-EAST):
+  Web Servers: 3 active (load balanced, 1 can fail)
+  Database: Primary + 1 Read Replica (same DC)
+  Load Balancer: Active-Active pair
+  Network: Dual ISP circuits (10 Gbps each)
+  Power: Dual UPS + Generator (24+ hour operation)
+  Cooling: Redundant CRAC units
+
+BACKUP/DISASTER RECOVERY (US-WEST):
+  Web Servers: 2 on standby (can spin up in < 5 minutes)
+  Database: Continuous replication from primary (< 5 second lag)
+  Network: DirectConnect link (private, low-latency)
+  RTO to switchover: 5 minutes
+  RPO: < 5 seconds (continuous replication)
+  Failover: Automatic DNS switch + load balancer redirect
+
+RECOVERY OBJECTIVES:
+  Web server failure (primary): 2-5 minutes
+  Database failure (primary): 1-2 minutes (automatic failover to replica)
+  Primary DC failure: 5-10 minutes (failover to backup DC)
+  Network failure: Automatic failover to backup ISP (< 1 minute)
+
+BACKUP STRATEGY:
+  Continuous replication: Real-time to backup DC
+  Hourly incremental backups: Primary DC local storage
+  Daily full backup: Off-site cold storage (AWS S3)
+  Monthly recovery drill: Full failover test
+  Retention: 7 days on-site, 90 days off-site, 1 year archive
+  Estimated recovery time: 5-30 minutes depending on scenario
+```
+
+### Enterprise Project (Multi-Region Active-Active)
+
+```
+AVAILABILITY TARGET: 99.95% (2.6 minutes downtime/month)
+GOAL: Zero-downtime deployment and failover
+
+REGION 1: US-EAST (Primary)
+  Data Center: Multiple AZs (Availability Zones)
+  Web Servers: 5-10 auto-scaling servers per AZ (2 AZs = 10-20 total)
+  Database: Primary (3-node cluster) + 2 Read Replicas
+  Load Balancer: Active-Active across AZs
+  Network: Dual ISP circuits (100 Gbps each) + Direct Connect
+  Power: Dual UPS + Generator (48+ hours)
+  Cooling: Redundant systems
+  Security: Firewalls, DDoS protection, IDS/IPS
+
+REGION 2: US-WEST (Active-Active)
+  Data Center: Multiple AZs (2 zones minimum)
+  Web Servers: 5-10 auto-scaling servers per AZ
+  Database: 3-node cluster (bi-directional replication with US-EAST)
+  Load Balancer: Active-Active across AZs
+  Network: Dual ISP circuits (100 Gbps) + Direct Connect
+  Replication: < 50 ms latency requirement
+  Conflict resolution: Last-write-wins + application logic
+
+REGION 3: EUROPE (DR + Compliance)
+  Data Center: Single region (Frankfurt, Dublin, or other)
+  Web Servers: 2-3 servers (standby mode)
+  Database: Continuous replication from both US regions
+  Recovery: Can spin up full service in < 5 minutes
+  Purpose: Compliance (GDPR data residency), geographic diversity
+
+MULTI-REGION ARCHITECTURE:
+  Global Load Balancer: Routes users to nearest region
+    - US-EAST: 40% traffic (default)
+    - US-WEST: 40% traffic (failover backup)
+    - EUROPE: 20% traffic (local traffic + DR)
+  
+  Database Replication:
+    - US-EAST ↔ US-WEST: Bi-directional (< 50 ms)
+    - US-EAST → EUROPE: Uni-directional continuous backup
+    - Database consistency: Strong (synchronous) for US regions
+  
+  Session Management:
+    - Shared Redis cluster across all regions
+    - Session replication: Real-time
+    - Sticky sessions: Optional for performance
+
+FAILURE SCENARIOS & RTO:
+
+  Scenario 1: Single server failure
+    Impact: Automatically replaced within seconds
+    RTO: < 1 minute (auto-healing)
+    Traffic impact: None (other servers absorb load)
+  
+  Scenario 2: Availability Zone down (multiple servers)
+    Impact: Traffic rerouted to other AZs
+    RTO: < 30 seconds (automatic routing change)
+    Traffic impact: Increased load on remaining AZs (acceptable)
+  
+  Scenario 3: Database failure (read replica)
+    Impact: Promote standby replica
+    RTO: < 1 minute
+    Data loss: 0 (continuous replication)
+  
+  Scenario 4: Primary US-EAST region fails
+    Impact: Global load balancer routes all traffic to US-WEST
+    RTO: 1-2 minutes (DNS propagation + connection migration)
+    Data loss: 0 (bi-directional replication)
+    Traffic impact: Increased latency for US-EAST users (shifted to US-WEST)
+  
+  Scenario 5: Both US regions fail
+    Impact: Fail over to EUROPE region (manual + data consistency check)
+    RTO: 5-10 minutes
+    Data loss: 0 (continuous replication)
+    Traffic impact: Global latency increase (all traffic routed to Europe)
+
+MONITORING & ALERTING:
+  Region health check: Every 5 seconds
+  Database replication lag: Alert if > 100 ms
+  Network latency: Alert if inter-region > 150 ms
+  Automatic failover: When region unhealthy for > 30 seconds
+  Manual override: Engineering team can force failover
+
+BACKUP & DISASTER RECOVERY:
+  Continuous replication: All 3 regions real-time
+  Hourly snapshots: Persistent storage (AWS EBS snapshots)
+  Daily incremental backups: Tape archive (off-site secure vault)
+  Monthly recovery drill: Full region failover test
+  Retention: 30 days snapshots, 1 year archives, 7 year compliance retention
+  Estimated recovery time: 1-10 minutes depending on scenario
+
+COMPLIANCE & DATA RESIDENCY:
+  GDPR: European data must be in EUROPE region only
+  SOC2: Replication must respect data boundaries
+  HIPAA: Encryption in transit and at rest (all regions)
+  Regional backup: Each region has 30-day local backup
+```
+
+---
+
+## Multi-Zone & Multi-Cloud Availability Matrix
+
+```
+DEPLOYMENT MODEL: Choose based on project size and requirements
+
+                    SMALL          MEDIUM              ENTERPRISE
+                    
+Data Centers:       1              2                   3+
+                    (Primary)      (Primary + DR)      (US-East, US-West, EU, etc)
+
+Availability:       99.5%          99.9%               99.95%
+Downtime/month:     43 min         8.6 min             2.6 min
+
+RTO:                5-30 min       5-10 min            < 5 min
+RPO:                1 hour         5 min               < 5 seconds
+
+Failover:           Manual         Semi-automatic      Fully automatic
+
+Cost Impact:        1.0×           2.5-3.0×            4.0-6.0×
+                    (baseline)     (baseline)          (baseline)
+
+Cloud Regions:      1 (optional)   1-2 (hybrid)        2-3 (multi-cloud)
+                                   (AWS, Azure)        (AWS, Azure, GCP)
+
+Database:           Single primary Master-slave        Multi-master
+                    + backup       with replica        active-active
+
+Network:            Single ISP     Dual ISP +          Multiple ISPs +
+                                   Direct Connect      Direct Connects
+```
+
+---
+
+## Disaster Recovery Testing
+
+```
+MONTHLY RECOVERY TESTS:
+
+DRILL 1: Failover to Replica (Database)
+  Procedure: Promote read replica to primary
+  Duration: 15 minutes
+  Success Criteria:
+    - Promotion completes < 1 minute
+    - Zero data loss
+    - Applications reconnect automatically
+    - No manual intervention needed
+
+DRILL 2: Regional Failover (DR Site)
+  Procedure: Fail over all traffic to DR region
+  Duration: 30 minutes
+  Success Criteria:
+    - Failover completes < 5 minutes
+    - All services operational in DR region
+    - DNS propagates within 60 seconds
+    - Application functionality verified
+
+DRILL 3: Complete Data Center Failure
+  Procedure: Take primary DC offline, recover from cold backup
+  Duration: 2-4 hours
+  Success Criteria:
+    - Service restored from backup < 2 hours
+    - Data integrity verified
+    - Zero data loss < 1 hour RPO
+
+DRILL 4: Network Failure (ISP Down)
+  Procedure: Fail over to backup ISP
+  Duration: 10 minutes
+  Success Criteria:
+    - Automatic failover < 2 minutes
+    - Applications remain available
+    - No connection drops
+
+ANNUAL COMPREHENSIVE DISASTER RECOVERY TEST:
+  - Full regional failover
+  - Multi-region switchover
+  - Data restoration from archive
+  - Application functionality verification
+  - Performance under stress
+  - Documentation update
+```
+
+---
+
 ## Related Documentation
 
 - [Testing Milestones Framework](testing-milestones-framework.md) — Load testing based on these metrics
 - [Critical Path Analysis](critical-path-analysis-draft.md) — Timeline adjusted for performance testing
 - [Performance Testing](../guide/testing-milestones-framework.md#performance-testing) — Detailed performance test procedures
+- [Interconnect Deployment](interconnect-deployment-skill.md) — Multi-region connectivity and failover
