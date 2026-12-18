@@ -84,6 +84,18 @@ Copy the `SKILL.md` file to your Claude skills directory.
 
 ## Examples
 
+**Live Documentation Site:** https://christopherwhull.github.io/project-flowchart/examples/
+
+### Data Center Network Modernization (Infrastructure + AIA)
+- **Timeline**: 20 weeks (16 base + 4 AIA development)
+- **Scope**: Core/distribution switch upgrade, modern load balancing, security tier
+- **Budget**: $600,000
+- **Teams**: Network Architect, Solutions Architect, QA, Project Manager
+- **Key Feature**: AIA (Application Integration Architecture) development with 100% cost/timeline factor
+- **Vendors**: Arista (switching), F5 (load balancing), Palo Alto Networks (security)
+- **Template**: Infrastructure Deployment
+- **View:** https://christopherwhull.github.io/project-flowchart/examples/data-center-modernization/
+
 ### Citrix VDI Rollout (Infrastructure)
 - **Timeline**: 16 weeks
 - **Scope**: 2,000 users, replace thin clients with VDI
