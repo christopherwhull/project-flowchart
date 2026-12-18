@@ -17,6 +17,63 @@ The interconnect schedule defines the sequence, timing, and testing procedures f
 
 ---
 
+## Critical Path: Circuit & Cloud Orders
+
+### Circuit Ordering Timeline (Pre-Deployment)
+
+⚠️ **CRITICAL:** Circuits must be ordered in **Week 1** (not Week 9)  
+Lead time: 6-8 weeks from order to delivery
+
+**Circuit Requirements:**
+
+| Circuit Type | Quantity | Speed | Vendor | Purpose | Lead Time |
+|-----------|----------|-------|--------|---------|-----------|
+| **AWS Direct Connect** | 1 | 100 Mbps | AWS | Primary cloud link | 4-6 weeks |
+| **AWS DX Backup** | 1 | 1 Gbps | ISP (redundant) | Failover to cloud | 2-3 weeks |
+| **Internet (DIA)** | 1 | 10 Gbps | ISP | General internet | 2-4 weeks |
+| **MPLS Private Line** | 1 | 1 Gbps | ISP | On-prem site links | 3-5 weeks |
+
+**Ordering Schedule:**
+- **Week 1:** Submit orders for all circuits
+- **Week 2:** Confirm order acceptance & port assignments
+- **Week 3-7:** Monitor provisioning progress
+- **Week 8:** Confirm delivery dates (must arrive Week 9)
+- **Week 9:** Circuits delivered to data center
+
+**If Circuits Delayed Beyond Week 9:**
+- Delay entire Phase 3 (Implement & Validate)
+- Escalate to sponsor immediately
+- Activate contingency ISP options
+
+---
+
+### Cloud Change Management (Weeks 1-8)
+
+⚠️ **CRITICAL:** AWS infrastructure changes required BEFORE Week 15 production interconnect
+
+**AWS Changes Required:**
+
+| Change | Detail | Owner | Timeline | Sign-off |
+|--------|--------|-------|----------|----------|
+| **VPC Configuration** | Create/modify VPC for on-prem connectivity | Cloud Arch | Week 2-3 | Cloud Lead |
+| **Direct Connect VIF** | Create Virtual Interface (VIF) on AWS side | AWS TAM | Week 3 | AWS TAM |
+| **Route53 Setup** | DNS failover & health checks | Cloud Ops | Week 4 | Cloud Ops |
+| **Security Groups** | Inbound rules for on-prem CIDR | Security | Week 5 | Security Lead |
+| **NAT Gateways** | Configure for outbound traffic | Cloud Ops | Week 6 | Cloud Ops |
+| **BGP Configuration** | BGP ASN, route propagation | Cloud Arch | Week 7 | Cloud Arch |
+| **Testing Schedule** | Pilot testing (Week 11), Production (Week 15) | Cloud Ops | Week 8-15 | Cloud Ops |
+| **Monitoring Setup** | CloudWatch, SNS alerts for connectivity | Cloud Ops | Week 7-8 | Cloud Ops |
+
+**Cloud Change Authority:** AWS Technical Account Manager (TAM)
+
+**Change Freeze:** No AWS changes Week 14-16 (pre-cutover)
+
+---
+
+### Resources Required for Interconnect
+
+---
+
 ## Phase 1: Pilot Interconnects (Weeks 10-11)
 
 ### Stage 1A: Spine Switch Interconnection (Week 10, Day 1-2)
@@ -410,15 +467,170 @@ Same procedure as pilot, but on production equipment:
 
 ---
 
+---
+
+## Resources Required for Interconnect Success
+
+### Physical Resources
+
+**Network Equipment:**
+- [ ] Arista Spine switches (2×) + Leaf switches (4×)
+- [ ] F5 BIG-IP load balancer (HA pair)
+- [ ] Palo Alto firewalls (HA pair, 2×)
+- [ ] 100G transceivers (48 total)
+- [ ] Fiber optic cables (cut to length, labeled)
+- [ ] Copper patch cables (Cat 6A)
+- [ ] Power distribution units (PDUs)
+- [ ] Rack space (2× 42U racks)
+
+**Testing Equipment:**
+- [ ] Network analyzer (optional, for detailed testing)
+- [ ] Optical power meter (for QSFP diagnostics)
+- [ ] iPerf3 tool (throughput testing)
+- [ ] Netflow collector (traffic analysis)
+- [ ] Packet capture tools (tcpdump/Wireshark)
+
+### Telecommunications Resources
+
+**Circuits (Pre-ordered Week 1):**
+- [ ] AWS Direct Connect (100 Mbps) — 6-8 week lead time
+- [ ] AWS DX Backup (1 Gbps) — 2-3 week lead time
+- [ ] Internet DIA (10 Gbps) — 2-4 week lead time
+- [ ] MPLS private line (1 Gbps) — 3-5 week lead time
+
+**Circuit Verification Before Week 9:**
+- [ ] All circuits scheduled for delivery
+- [ ] Port assignments confirmed
+- [ ] Termination locations verified
+- [ ] Backup options if primary delayed
+
+### Cloud Infrastructure Changes
+
+**AWS Preparation (Weeks 1-8):**
+- [ ] VPC created/modified for on-prem connectivity
+- [ ] Direct Connect VIF provisioned
+- [ ] Route53 DNS failover configured
+- [ ] Security groups allow on-prem CIDR
+- [ ] NAT gateways configured
+- [ ] BGP settings configured (ASN, route propagation)
+- [ ] CloudWatch monitoring enabled
+- [ ] SNS alerts set up for outages
+
+**AWS Sign-off Before Week 11 Pilot:**
+- [ ] AWS TAM confirms all changes ready
+- [ ] Pilot testing plan reviewed
+- [ ] Production timeline confirmed
+- [ ] Contingency procedures documented
+
+### Team & Skills
+
+**Key Personnel:**
+- [ ] Network Architect (design lead)
+- [ ] Senior Network Engineer (implementation lead)
+- [ ] 2× Network Engineers (support)
+- [ ] QA Engineer (testing)
+- [ ] Cloud Operations lead (AWS coordination)
+- [ ] Project Manager (oversight)
+
+**Skills Required:**
+- [ ] Arista EOS configuration
+- [ ] BGP routing protocol
+- [ ] AWS networking & Direct Connect
+- [ ] F5 load balancing
+- [ ] Palo Alto firewall configuration
+- [ ] Network testing & troubleshooting
+
+### Documentation Required
+
+**Before Deployment:**
+- [ ] Final design diagrams (topology)
+- [ ] BGP configuration documentation
+- [ ] Security policy documentation
+- [ ] Testing procedures & checklists
+- [ ] Rollback procedures
+- [ ] Emergency contacts list
+
+**During Deployment:**
+- [ ] Link status logs (each interconnect stage)
+- [ ] BGP neighbor status records
+- [ ] Throughput test results
+- [ ] Issues & resolutions log
+
+**After Deployment:**
+- [ ] As-built documentation
+- [ ] Performance baseline report
+- [ ] Lessons learned summary
+- [ ] Operational handover package
+
+### Time & Schedule
+
+**Pre-Deployment (Weeks 1-8):**
+- 15 hours: AWS infrastructure changes
+- 10 hours: Circuit coordination & follow-up
+- 5 hours: Final documentation & testing prep
+
+**Deployment (Weeks 9-16):**
+- 40 hours: Pilot interconnects & testing
+- 60 hours: Production interconnects & testing
+- 20 hours: Validation & sign-offs
+
+**Total Effort:** ~150 person-hours
+
+### Budget for Interconnect Phase
+
+| Item | Cost | Notes |
+|------|------|-------|
+| AWS Direct Connect (1st month) | $0.30/hour | 730 hrs/month = $219/month ongoing |
+| AWS DX Backup ISP Circuit | $3,000/month | 1 Gbps redundancy |
+| Internet DIA (10 Gbps) | $5,000/month | General internet uplink |
+| MPLS Private Line | $2,000/month | Site interconnection |
+| Contingency | $5,000 | Emergency changes/expedite fees |
+| **Monthly Recurring (Circuits Only)** | **$10,219/month** | Ongoing after deployment |
+
+---
+
+## Success Checklist: Pre-Interconnect Readiness
+
+### Week 1 (Order Circuits)
+- [ ] All circuit orders submitted
+- [ ] Lead times confirmed
+- [ ] Delivery addresses provided
+- [ ] Contact info for delivery coordination
+
+### Weeks 2-8 (Prepare AWS & Lab)
+- [ ] AWS VPC configuration complete
+- [ ] Direct Connect VIF created
+- [ ] Security groups updated
+- [ ] BGP configuration documented
+- [ ] Pilot lab environment ready
+- [ ] Testing tools installed & validated
+
+### Week 9 (Equipment Arrival)
+- [ ] All equipment received & inspected
+- [ ] Circuits delivered to data center
+- [ ] Transceivers installed
+- [ ] Cables cut to length
+- [ ] Power connections ready
+
+### Week 10 (Pilot Ready)
+- [ ] Pilot interconnects can begin
+- [ ] Monitoring active
+- [ ] Team briefed & ready
+- [ ] Contingency procedures reviewed
+
+---
+
 ## Related Documentation
 
 - [Complete Project Checklist](../examples/project-checklist.md)
 - [Testing Milestones & Validation](testing-milestones.md)
 - [Network Switchport & Optics Tracker](https://claude.ai/artifact/6vMHURNeM8NetADkVestq6)
 - [Data Center Modernization Example](../examples/data-center-modernization.md)
+- [Bill of Materials & Procurement Plan](../examples/procurement-bom.md)
 
 ---
 
 **Last Updated:** December 2026  
 **Status:** Reference Documentation  
-**Classification:** Internal Use
+**Classification:** Internal Use  
+**Critical Path:** Circuit ordering (Week 1) → AWS changes (Weeks 1-8) → Interconnect deployment (Weeks 9-16)
