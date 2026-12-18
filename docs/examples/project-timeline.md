@@ -8,7 +8,27 @@ Understanding the relationship between project milestones and documentation deli
 
 ![Project Timeline](project-timeline-flowchart.jpg)
 
-## Critical Success Principle: Document as You Go
+## Critical Success Principles
+
+### 1. Two-Phase Design Approval: AIA → LLD in First Half
+
+The first 7 weeks focus entirely on design governance:
+
+- **Weeks 1-3: AIA (High-Level Architecture)**
+  - Application Integration Architecture — Big picture design
+  - What systems, what connections, what happens where?
+  - Approval gate before proceeding to detailed design
+  - If rejected: Rework and re-approve before continuing
+
+- **Weeks 3-7: LLD (Low-Level Design) + Procurement**
+  - Low-Level Design — Detailed component specifications
+  - Which exact models, configurations, and quantities?
+  - Bill of Materials (BOM) built from approved LLD
+  - Second approval gate before procurement
+
+**Why This Matters**: Design defects found in LLD cost 10x to fix later. Getting two approvals early prevents costly rework.
+
+### 2. Document as You Go
 
 **Documentation must start at contract acceptance, not at project end.**
 
@@ -44,12 +64,13 @@ The correct approach:
 
 ---
 
-### Weeks 1-3: Plan &amp; Design Phase (Gate 1)
+### Weeks 1-3: Plan &amp; Design Phase — AIA (Gate 1)
 
 **What Happens**
 - Site assessment completed
-- Infrastructure designed
+- **High-level architecture (AIA) designed** — Big picture approved
 - Budget, resources, timeline approved
+- Design review and approval before proceeding to LLD
 
 **Documentation Deliverables**
 1. **Site Assessment Report** (Week 1)
@@ -58,12 +79,13 @@ The correct approach:
    - Floor load calculations
    - Security and access needs
 
-2. **Infrastructure Design Document** (Weeks 2-3)
-   - Network topology diagram
-   - Rack layout and equipment placement
-   - Cabling specifications
-   - Power distribution plan
-   - Environmental control design
+2. **AIA: High-Level Infrastructure Design** (Weeks 2-3)
+   - Network architecture overview
+   - Application connectivity model
+   - Redundancy approach
+   - Rough cost estimates
+   - Risk assessment
+   - **Gate 1 Approval**: Sponsor and stakeholders approve direction before detailed design
 
 3. **Security &amp; Compliance Checklist** (Week 2)
    - Access control requirements
@@ -82,16 +104,26 @@ The correct approach:
 
 ---
 
-### Weeks 3-7: Procurement &amp; Preparation Phase (Gate 2)
+### Weeks 3-7: Procurement &amp; Preparation Phase — LLD (Gate 2)
 
 **What Happens**
-- Equipment ordered and received
+- **Detailed design (LLD) completed** — Every component specified
+- BOM (Bill of Materials) generated from approved LLD
+- Equipment ordered based on LLD specifications
 - Datacenter prepared
 - Site ready for equipment installation
+- Design review and second approval before procurement
 
 **Documentation Deliverables**
-1. **Procurement Plan &amp; Bill of Materials** (Week 3-4)
-   - Equipment list with part numbers
+1. **LLD: Low-Level Design** (Week 3-4)
+   - Exact equipment models and quantities
+   - Detailed network connectivity (every port)
+   - Power connections and load calculations
+   - Cabling specifications (types, lengths, routes)
+   - **Gate 2 Approval**: Final design approved before BOM and procurement
+
+2. **Procurement Plan &amp; Bill of Materials** (Week 4-5)
+   - Equipment list with exact part numbers (from LLD)
    - Vendor information and pricing
    - Delivery schedule
    - Warranty information
@@ -233,20 +265,22 @@ The correct approach:
 
 ## Documentation Template Checklist
 
-### Phase 1: Plan &amp; Design
+### Phase 1: Plan &amp; Design (AIA — High-Level)
 - [ ] Site Assessment Report
-- [ ] Infrastructure Design Document
+- [ ] AIA: High-Level Architecture Design
 - [ ] Security &amp; Compliance Checklist
 - [ ] Budget &amp; Resource Plan
-- [ ] Design Review Meeting Minutes
-- [ ] Design Approval Sign-off
+- [ ] AIA Design Review Meeting Minutes
+- [ ] Gate 1 Approval Sign-off (Design direction approved)
 
-### Phase 2: Procurement &amp; Prep
-- [ ] Procurement Plan &amp; BOM
+### Phase 2: Procurement &amp; Prep (LLD — Low-Level)
+- [ ] LLD: Low-Level Design (Detailed components)
+- [ ] Procurement Plan &amp; BOM (Generated from LLD)
 - [ ] Site Preparation Checklist
 - [ ] Equipment Tracking Log
 - [ ] Facility Inspection Report
 - [ ] Environmental Testing Results
+- [ ] Gate 2 Approval Sign-off (Detailed design approved)
 - [ ] Vendor Sign-off
 
 ### Phase 3: Rack &amp; Configure

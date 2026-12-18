@@ -36,11 +36,12 @@
 <text x="350" y="190" class="milestone-title" text-anchor="middle">Design Phase</text>
 
 <!-- Documentation boxes for Phase 1 -->
-<rect x="280" y="260" width="140" height="90" rx="5" fill="#1e3a8a" stroke="#64b5f6" stroke-width="2"/>
+<rect x="280" y="260" width="140" height="110" rx="5" fill="#1e3a8a" stroke="#64b5f6" stroke-width="2"/>
 <text x="350" y="280" class="doc-label" text-anchor="middle">Site Assessment</text>
 <text x="350" y="295" class="milestone-desc" text-anchor="middle">Report</text>
-<text x="350" y="315" class="doc-label" text-anchor="middle">Infrastructure</text>
-<text x="350" y="330" class="milestone-desc" text-anchor="middle">Design Doc</text>
+<text x="350" y="320" class="doc-label" text-anchor="middle">AIA Design</text>
+<text x="350" y="335" class="milestone-desc" text-anchor="middle">(High-Level)</text>
+<text x="350" y="350" class="milestone-desc" text-anchor="middle">Gate 1</text>
 
 <!-- WEEKS 3-7: PROCUREMENT & PREP -->
 <circle cx="650" cy="120" r="12" fill="#81c784" stroke="#558b2f" stroke-width="2"/>
@@ -49,11 +50,16 @@
 <text x="650" y="190" class="milestone-title" text-anchor="middle">Preparation</text>
 
 <!-- Documentation boxes for Phase 2 -->
-<rect x="580" y="260" width="140" height="90" rx="5" fill="#1e3a8a" stroke="#64b5f6" stroke-width="2"/>
-<text x="650" y="280" class="doc-label" text-anchor="middle">Procurement</text>
-<text x="650" y="295" class="milestone-desc" text-anchor="middle">Plan &amp; BOM</text>
-<text x="650" y="315" class="doc-label" text-anchor="middle">Site Prep</text>
-<text x="650" y="330" class="milestone-desc" text-anchor="middle">Checklist</text>
+<rect x="580" y="260" width="140" height="110" rx="5" fill="#1e3a8a" stroke="#64b5f6" stroke-width="2"/>
+<text x="650" y="280" class="doc-label" text-anchor="middle">LLD Design</text>
+<text x="650" y="295" class="milestone-desc" text-anchor="middle">(Detailed)</text>
+<text x="650" y="320" class="doc-label" text-anchor="middle">Procurement</text>
+<text x="650" y="335" class="milestone-desc" text-anchor="middle">Plan &amp; BOM</text>
+<text x="650" y="350" class="milestone-desc" text-anchor="middle">Gate 2</text>
+
+<!-- AIA → LLD Arrow -->
+<line x1="420" y1="315" x2="580" y2="315" stroke="#fff59d" stroke-width="2" marker-end="url(#arrowhead)"/>
+<text x="500" y="305" class="doc-label" text-anchor="middle">AIA leads to LLD</text>
 
 <!-- WEEKS 7-11: IMPLEMENTATION -->
 <circle cx="950" cy="120" r="12" fill="#81c784" stroke="#558b2f" stroke-width="2"/>
