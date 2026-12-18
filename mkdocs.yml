@@ -58,6 +58,7 @@ nav:
   - Getting Started: getting-started.md
   - User Guide:
       - Flowchart Templates: guide/flowchart-templates.md
+      - Resources & Requirements: guide/resources-requirements.md
       - Testing Milestones & Validation: guide/testing-milestones.md
       - Interconnect Deployment Schedule: guide/interconnect-schedule.md
       - Project Planning: guide/project-planning.md
