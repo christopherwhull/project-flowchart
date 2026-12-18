@@ -1,0 +1,95 @@
+# Project Flowchart - TODO List
+
+## In Progress
+
+### LLD & AIA Skill Sets Development
+- [ ] Create LLD (Low Level Design) skill set documentation
+  - [ ] LLD competency levels (Foundation, Intermediate, Advanced, Expert)
+  - [ ] LLD-specific certifications and training paths
+  - [ ] LLD project delivery methodologies
+  - [ ] LLD documentation standards
+  - [ ] LLD quality assurance procedures
+  
+- [ ] Create AIA (Application Integration Architecture) skill set documentation
+  - [ ] AIA competency levels (Foundation, Intermediate, Advanced, Expert)
+  - [ ] AIA-specific certifications and training paths
+  - [ ] Application integration design patterns
+  - [ ] Multi-platform architecture considerations
+  - [ ] AIA validation and testing procedures
+
+- [ ] Integrate LLD/AIA skill sets with:
+  - [ ] Network Skills Framework (docs/networking/skills-framework.md)
+  - [ ] Skills & Project Flowchart (docs/networking/skills-and-flowchart.md)
+  - [ ] Project questionnaire (SKILL.md)
+  - [ ] Project timeline/cost calculations
+
+- [ ] Create LLD/AIA project templates
+  - [ ] LLD project checklist
+  - [ ] AIA project checklist
+  - [ ] Team composition for LLD projects
+  - [ ] Team composition for AIA projects
+
+## Backlog
+
+### Documentation Enhancements
+- [ ] Complete stub documentation pages
+  - [ ] docs/guide/questionnaire.md
+  - [ ] docs/guide/creating-project-plan.md
+  - [ ] docs/templates/software-release.md
+  - [ ] docs/templates/cloud-migration.md
+  - [ ] docs/templates/organizational-change.md
+  - [ ] docs/examples/aws-migration.md
+  - [ ] docs/examples/mobile-app.md
+
+- [ ] Add more networking examples
+  - [ ] Data center network modernization (worked example)
+  - [ ] Branch network expansion (worked example)
+  - [ ] Security hardening project (worked example)
+
+### Skills & Training
+- [ ] Create vendor-specific training paths
+  - [ ] Cisco CCNA/CCNP curriculum mapping
+  - [ ] Juniper JNCIA/JNCIP curriculum mapping
+  - [ ] Palo Alto Networks certification paths
+  
+- [ ] Develop team certification roadmap
+  - [ ] 12-month upskilling plan templates
+  - [ ] Cost/benefit analysis for certifications
+  - [ ] ROI calculation for training investments
+
+### Project Types
+- [ ] Add more specialized project types
+  - [ ] SD-WAN implementation
+  - [ ] Network automation/DevOps projects
+  - [ ] Compliance/audit remediation projects
+  - [ ] Disaster recovery testing projects
+
+## Completed
+
+- [x] Create Project Flowchart skill (SKILL.md)
+- [x] Add 4 flowchart templates (Infrastructure, Software, Cloud, Organizational Change)
+- [x] Create 3 test cases (Citrix VDI, AWS Migration, Mobile App)
+- [x] Create GitHub repository
+- [x] Push skill code to GitHub
+- [x] Integrate networking vendor selection guide
+- [x] Create documentation site (MkDocs + GitHub Pages)
+- [x] Add ITIL 4 framework reference with official links
+- [x] Create network skills framework
+- [x] Create skills integration with project flowchart
+- [x] Create advanced project types (AIA, LLD, DMZ, VPN, Branch)
+- [x] Update questionnaire with AIA/LLD/change complexity
+- [x] Update project notes with AIA/LLD guidance
+
+---
+
+## Notes
+
+**LLD/AIA Development Priority:** High
+- These skill sets are critical for complex network/application projects
+- Should be integrated into questionnaire and cost estimation
+- Need detailed competency frameworks and training paths
+
+**Expected Completion:** 2-3 weeks
+
+**Owner:** Christopher Hull
+**Last Updated:** 2026-12-18
