@@ -960,3 +960,93 @@ Quarterly Reviews:
 - [Critical Path Analysis](critical-path-analysis-draft.md) — Timeline adjusted for performance testing
 - [Performance Testing](../guide/testing-milestones-framework.md#performance-testing) — Detailed performance test procedures
 - [Interconnect Deployment](interconnect-deployment-skill.md) — Multi-region connectivity and failover
+
+---
+
+## CRITICAL: Disaster Recovery Testing Criticality & N+1 Reality
+
+### Why Quarterly/Annual DR Tests Are Non-Negotiable
+
+```
+⚠️  CRITICAL: 70% of companies testing DR annually survive outages.
+              90% of companies NOT testing DR fail during outages.
+
+TESTING MUST HAPPEN:
+  - Quarterly: Targeted failover tests (database, region, backup)
+  - Annually: Full comprehensive DR exercise (24-72 hour operation from backup)
+
+WHAT HAPPENS WITHOUT TESTING:
+  ✗ Failed failover attempt on first real emergency
+  ✗ Configuration drift breaks procedures
+  ✗ Personnel turnover = no one knows how to execute
+  ✗ Backups don't restore properly
+  ✗ Database replication broken (undetected for months)
+  ✗ Required permissions missing
+  ✗ Procedures outdated with platform changes
+  ✗ Failover takes 10 hours instead of 10 minutes
+
+COMPLIANCE REQUIREMENTS:
+  ✓ SOC2: Annual DR testing required
+  ✓ HIPAA: Documented procedures + proof of testing
+  ✓ PCI-DSS: Annual DR testing mandatory
+  ✓ ISO 27001: Regular DR exercises required
+  ✓ Failure to test may void insurance coverage
+```
+
+### MISCONCEPTION: "2 Data Centers = Double Capacity" (IT DOESN'T)
+
+```
+WRONG: "Two data centers = 2× throughput and capacity"
+
+CORRECT: "Two data centers = N redundancy, NOT 2× capacity"
+
+THE MATH:
+
+PROPER N+1 SIZING (2 Data Centers):
+  Single DC Capacity: 100 Gbps
+  Primary DC Load: 50 Gbps (50% utilization)
+  Backup DC Load: 0 Gbps (dormant, waiting)
+  
+  If Primary Fails:
+    → Backup absorbs 50 Gbps traffic
+    → Backup still has 50% headroom
+    → Service continues ✓
+    → Total usable capacity: 100 Gbps (NOT 200 Gbps)
+
+UNDER-SIZED FAILOVER (Common Mistake):
+  Single DC Capacity: 100 Gbps
+  Primary DC Load: 95 Gbps (95% utilization)
+  Backup DC Load: 0 Gbps
+  
+  If Primary Fails:
+    → Backup receives 95 Gbps traffic
+    → Backup at 95% utilization
+    → No headroom for growth or spikes
+    → Users start seeing timeouts ✗
+    → Any further failure = cascade to outage ✗
+
+CAPACITY PLANNING RULE:
+  Single DC must be sized for: 2 × Expected Peak Load
+  
+  If peak is 50 Gbps:
+    Single DC needs: 100 Gbps capacity
+    Two DCs total: 200 Gbps installed
+    Usable capacity: 100 Gbps (one DC in use, other as backup)
+
+DURING FAILOVER (CRITICAL):
+  - You are running on ONE data center (backup)
+  - You do NOT have double capacity
+  - You are at MAXIMUM RISK (one more failure = outage)
+  - Restore primary DC ASAP
+  - No new load can be added
+  - Every resource is critical
+```
+
+---
+
+## Related Documentation
+
+- [Testing Milestones Framework](testing-milestones-framework.md) — Load testing based on these metrics
+- [Critical Path Analysis](critical-path-analysis-draft.md) — Timeline adjusted for performance testing
+- [Performance Testing](../guide/testing-milestones-framework.md#performance-testing) — Detailed performance test procedures
+- [Interconnect Deployment](interconnect-deployment-skill.md) — Multi-region connectivity and failover
