@@ -187,6 +187,81 @@ Network projects succeed when:
 - **Risk:** Operations paralyzed without procedures
 - **Mitigation:** Delay handover until documented
 
+## Specialized Skills: AIA & LLD Integration
+
+### When to Use AIA (Application Integration Architecture)
+
+**Use AIA when:**
+- Applications span multiple infrastructure environments (on-prem, cloud, branch)
+- Complex application integrations required (20+ systems)
+- Multi-cloud deployments planned
+- New application platform deployments
+- Major application modernization or migration
+
+**AIA Team Needs:**
+
+| Phase | Skill | Role | Effort |
+|-------|-------|------|--------|
+| Phase 1 (Govern & Design) | Solutions Architecture, Cloud Arch | Solutions Architect, Cloud Architect | 40% |
+| Phase 2 (Authorize Change) | Architecture Review | Architect + Security | 10% |
+| Phase 3 (Implement & Validate) | Integration Engineering | Integration Engineers, App Teams | 30% |
+| Phase 4 (Transition & Improve) | Documentation, Knowledge Transfer | Tech Writer, Trainers | 20% |
+
+**Cost Impact:** +100% (AIA is a primary discipline, not add-on)
+**Timeline Impact:** 100% (1 week design per 50 applications estimated)
+
+---
+
+### When to Use LLD (Low Level Design)
+
+**Use LLD when:**
+- Complex network designs with 50+ devices needed
+- Multi-vendor environments require detailed specs
+- Detailed performance or security requirements
+- Design needs reuse across multiple sites
+- Team lacks detailed implementation expertise
+
+**LLD Team Needs:**
+
+| Phase | Skill | Role | Effort |
+|-------|-------|------|--------|
+| Phase 1 (Govern & Design) | LLD Architecture, Network Design | LLD Architect, Senior Engineers | 45% |
+| Phase 2 (Authorize Change) | Design Review | LLD Lead + Security | 10% |
+| Phase 3 (Implement & Validate) | Implementation per LLD spec | Network Engineers, Test Engineers | 35% |
+| Phase 4 (Transition & Improve) | Handover, Support Docs | Support Engineers, Tech Writer | 10% |
+
+**Cost Impact:** -15% (LLD saves money through fewer implementation errors)
+**Timeline Impact:** 80% (13 weeks vs. 16 weeks due to clearer specs)
+
+---
+
+### Combined: AIA + LLD
+
+**When both are needed:**
+- Multi-cloud with complex networking (financial services, healthcare, enterprise)
+- Application modernization with network redesign (migration projects)
+- Digital transformation with infrastructure refresh
+
+**Coordination:**
+- **AIA Lead** defines application architecture and integration points
+- **LLD Lead** translates AIA into detailed network specifications
+- **Collaboration:** Weekly sync to ensure alignment
+- **Timing:** AIA Phase 1 leads, LLD Phase 1 follows (1-2 week lag)
+
+**Combined Team:**
+- 1 Solutions Architect (AIA Lead)
+- 1 LLD Architect
+- 2 Cloud Architects
+- 3 Network Engineers
+- 2 Integration Engineers
+- 1 Security Architect
+- 1 Test Lead
+
+**Combined Timeline:** 16-18 weeks
+**Combined Cost:** $600-700K (100% AIA + 85% LLD adjusted)
+
+---
+
 ## Lessons Learned & Continuous Improvement
 
 ### Post-Project Skills Assessment
@@ -361,5 +436,7 @@ Network projects succeed when:
 
 **Related:**
 - [Network Skills Framework](skills-framework.md)
+- [LLD Skill Set Development](lld-skill-set.md)
+- [AIA Skill Set Development](aia-skill-set.md)
 - [Network Project Overview](overview.md)
 - [Project Flowchart ITIL 4](../reference/itil-framework.md)

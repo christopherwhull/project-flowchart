@@ -75,12 +75,14 @@ Generate a Claude Doc with these sections:
   - How many platforms/environments? (on-prem, cloud, branch)
   - Is AIA development needed? (100% timeline/cost factor)
   - Who is responsible for app connectivity validation?
+  - See [AIA Skill Set Development](docs/networking/aia-skill-set.md) for team composition and delivery methodology
 
 - **LLD (Low Level Design):**
   - Is detailed component specification required?
   - Scope: Entire network vs. specific segment/component?
   - Is LLD development needed? (80% timeline/cost factor)
   - Configuration template reuse possible?
+  - See [LLD Skill Set Development](docs/networking/lld-skill-set.md) for team composition and delivery methodology
 
 - **Change Complexity Assessment:**
   - Estimated number of changes: ?

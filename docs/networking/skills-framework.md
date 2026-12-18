@@ -124,6 +124,61 @@ Network infrastructure projects require specific skills and competencies. This g
 
 ---
 
+### 5. AIA (Application Integration Architecture) Project
+
+**Project Scope:** Design application communication across multiple infrastructure environments
+
+**Required Skills:**
+
+| Skill | Level | Role | Hours Needed |
+|-------|-------|------|--------------|
+| Solutions Architecture | Advanced | Solutions Architect | 300 |
+| Cloud Architecture | Advanced | Cloud Architect | 150 |
+| Application Architecture | Advanced | Integration Architect | 200 |
+| Network Architecture | Intermediate | Network Architect | 150 |
+| Security Architecture | Advanced | Security Architect | 180 |
+| Project Management | Intermediate | Project Manager | 80 |
+
+**Team Composition:**
+- 1 Solutions Architect
+- 1 Cloud Architect
+- 1 Integration Architect
+- 1 Network Architect
+- 1 Security Architect
+- 1 Project Manager
+- 2-3 Application Engineers
+
+**Timeline:** 16-20 weeks
+**Cost Driver:** Personnel (70%), consulting (20%), tools (10%)**
+
+---
+
+### 6. LLD (Low Level Design) Project
+
+**Project Scope:** Detailed technical specifications for specific network components/segments
+
+**Required Skills:**
+
+| Skill | Level | Role | Hours Needed |
+|-------|-------|------|--------------|
+| LLD Architecture | Advanced | LLD Architect | 250 |
+| Network Design (Routing/Switching) | Advanced | Senior Network Engineer | 300 |
+| Equipment Configuration | Intermediate | Network Engineer | 200 |
+| Testing & Validation | Intermediate | Test Engineer | 150 |
+| Security Design | Intermediate | Security Engineer | 100 |
+
+**Team Composition:**
+- 1 LLD Architect
+- 2 Senior Network Engineers
+- 2 Network Engineers
+- 1 Test Engineer
+- 1 Security Engineer
+
+**Timeline:** 13-16 weeks
+**Cost Driver:** Personnel (75%), equipment (10%), tools (15%)**
+
+---
+
 ## Network Skills Levels
 
 ### Level 1: Foundation
@@ -200,6 +255,7 @@ Network infrastructure projects require specific skills and competencies. This g
 - Security architecture
 - Emerging technologies (SDN, intent-based networking)
 - Industry best practices
+- Specialized skill sets: LLD (Low Level Design), AIA (Application Integration Architecture)
 
 **Certifications:**
 - Multiple CCNP tracks
@@ -518,7 +574,17 @@ Adjusted: 20 weeks
 
 ---
 
+## Specialized Skill Sets
+
+For detailed competency frameworks and training paths for specialized network disciplines, see:
+
+- [[LLD Skill Set Development|lld-skill-set.md]] — Low Level Design competencies, project delivery, training paths
+- [[AIA Skill Set Development|aia-skill-set.md]] — Application Integration Architecture competencies, project delivery, training paths
+
+---
+
 **Related:**
 - [Network Project Overview](overview.md)
 - [Vendor Selection](vendor-selection.md)
+- [Skills Integration with Project Flowchart](skills-and-flowchart.md)
 - [Project Flowchart Skill](../index.md)
