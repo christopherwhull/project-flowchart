@@ -6,11 +6,19 @@ A Claude skill for creating end-to-end project plans with governance flowcharts,
 
 ---
 
-## Project Governance Flowchart
+## Project Governance Flowcharts
 
+### Data Center Modernization Example
 ![ITIL 4 Project Governance Flowchart](examples/flowchart.jpg)
 
 The flowchart guides projects through four ITIL 4 phases with built-in governance gates, decision points, and escalation paths. Each phase includes approval checkpoints, risk assessments, and stakeholder engagement.
+
+### Rack and Stack Implementation Example
+![Rack and Stack Flowchart](examples/rack-and-stack-flowchart.jpg)
+
+Physical infrastructure deployment workflow from site assessment through burn-in testing and operational handover.
+
+**[View Full Examples →](examples/data-center-modernization.md)**
 
 ---
 

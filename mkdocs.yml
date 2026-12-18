@@ -10,18 +10,18 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   palette:
-    - scheme: light
-      primary: blue
-      accent: indigo
-      toggle:
-        icon: material/lightbulb
-        name: Switch to dark mode
     - scheme: dark
       primary: blue
       accent: indigo
       toggle:
-        icon: material/lightbulb-outline
+        icon: material/lightbulb
         name: Switch to light mode
+    - scheme: light
+      primary: blue
+      accent: indigo
+      toggle:
+        icon: material/lightbulb-outline
+        name: Switch to dark mode
   font:
     text: Roboto
     code: Roboto Mono
@@ -82,6 +82,7 @@ nav:
       - Deployment Checklist: networking/deployment-checklist.md
   - Examples:
       - Data Center Modernization: examples/data-center-modernization.md
+      - Rack and Stack Implementation: examples/rack-and-stack.md
       - Project Timeline Chart: examples/timeline-chart.md
       - Bill of Materials & Procurement: examples/procurement-bom.md
       - Citrix VDI Rollout: examples/citrix-vdi.md
