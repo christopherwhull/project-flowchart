@@ -68,7 +68,8 @@ The skill will:
 - **[User Guide](guide/project-planning.md)** — How to use the skill effectively
 - **[Networking Guide](networking/overview.md)** — IT infrastructure vendor selection
 - **[Examples](examples/citrix-vdi.md)** — Real-world project templates
-- **[Reference](reference/itil-framework.md)** — Framework details and glossary
+- **[ITIL 4 Framework](reference/itil-framework.md)** — Framework details with official references
+- **[Reference](reference/glossary.md)** — Glossary and FAQ
 
 ## 🔧 Installation
 
