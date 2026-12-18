@@ -18,7 +18,12 @@ The flowchart guides projects through four ITIL 4 phases with built-in governanc
 
 Physical infrastructure deployment workflow from site assessment through burn-in testing and operational handover.
 
-**[View Full Examples →](examples/data-center-modernization.md)**
+### Project Timeline: Documentation &amp; Governance
+![Project Timeline](examples/project-timeline-flowchart.jpg)
+
+Complete project lifecycle from contract acceptance through operational handover. Shows when documentation starts (at contract acceptance), not at project end—with clear deliverables for each phase.
+
+**[View All Examples →](examples/data-center-modernization.md)**
 
 ---
 

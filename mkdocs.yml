@@ -83,6 +83,7 @@ nav:
   - Examples:
       - Data Center Modernization: examples/data-center-modernization.md
       - Rack and Stack Implementation: examples/rack-and-stack.md
+      - Project Timeline: examples/project-timeline.md
       - Project Timeline Chart: examples/timeline-chart.md
       - Bill of Materials & Procurement: examples/procurement-bom.md
       - Citrix VDI Rollout: examples/citrix-vdi.md
