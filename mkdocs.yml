@@ -58,6 +58,8 @@ nav:
   - Getting Started: getting-started.md
   - User Guide:
       - Flowchart Templates: guide/flowchart-templates.md
+      - Testing Milestones & Validation: guide/testing-milestones.md
+      - Interconnect Deployment Schedule: guide/interconnect-schedule.md
       - Project Planning: guide/project-planning.md
       - Project Types: guide/project-types.md
       - Creating a Project Plan: guide/creating-project-plan.md
