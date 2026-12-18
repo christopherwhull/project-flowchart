@@ -4,6 +4,16 @@
 
 A Claude skill for creating end-to-end project plans with governance flowcharts, milestone tracking, risk assessment, and vendor evaluation.
 
+---
+
+## Project Governance Flowchart
+
+![ITIL 4 Project Governance Flowchart](examples/flowchart.jpg)
+
+The flowchart guides projects through four ITIL 4 phases with built-in governance gates, decision points, and escalation paths. Each phase includes approval checkpoints, risk assessments, and stakeholder engagement.
+
+---
+
 ## 🎯 What It Does
 
 The Project Flowchart skill helps teams establish clear project governance by generating:
