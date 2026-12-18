@@ -77,6 +77,7 @@ nav:
       - Deployment Checklist: networking/deployment-checklist.md
   - Examples:
       - Data Center Modernization: examples/data-center-modernization.md
+      - Project Timeline Chart: examples/timeline-chart.md
       - Citrix VDI Rollout: examples/citrix-vdi.md
       - AWS Migration: examples/aws-migration.md
       - Mobile App Release: examples/mobile-app.md
