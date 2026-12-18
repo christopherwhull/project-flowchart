@@ -222,10 +222,255 @@
             <!-- FLOWCHART -->
             <div class="flowchart-section">
                 <h2>ITIL 4 Project Governance Flowchart</h2>
-                <div class="flowchart-container">
-                    <img src="docs/examples/ITIL4-DataCenter-Flowchart.svg"
-                         alt="ITIL 4 Project Governance Flowchart with 4 phases: Govern & Design, Authorize Change, Implement & Validate, Transition & Improve"
-                         style="max-width: 100%;">
+                <div class="flowchart-container" style="overflow-x: auto;">
+                    <svg viewBox="0 0 1600 2800" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto;">
+                    <defs>
+                    <style>
+                    .phase-label { font-size: 18px; font-weight: bold; fill: #667eea; }
+                    .box-title { font-size: 14px; font-weight: bold; fill: #333; }
+                    .box-desc { font-size: 11px; fill: #666; }
+                    .decision-text { font-size: 13px; font-weight: bold; fill: #333; }
+                    .yes-label { font-size: 12px; font-weight: bold; fill: #28a745; }
+                    .no-label { font-size: 12px; font-weight: bold; fill: #dc3545; }
+                    </style>
+                    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                    <polygon points="0 0, 10 3, 0 6" fill="#667eea"/>
+                    </marker>
+                    </defs>
+
+                    <!-- PHASE 1 LABEL -->
+                    <text x="50" y="40" class="phase-label">1 • GOVERN &amp; DESIGN</text>
+
+                    <!-- START -->
+                    <circle cx="800" cy="80" r="40" fill="#28a745" stroke="#1e7e34" stroke-width="2"/>
+                    <text x="800" y="85" class="box-title" text-anchor="middle" fill="white">START</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="120" x2="800" y2="160" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Authorize Project -->
+                    <rect x="650" y="160" width="300" height="80" rx="10" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="800" y="185" class="box-title" text-anchor="middle">Authorize Project</text>
+                    <text x="800" y="205" class="box-desc" text-anchor="middle">Business case • Scope • Sponsor • Stakeholders</text>
+                    <text x="800" y="225" class="box-desc" text-anchor="middle">AIA &amp; LLD Planning</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="240" x2="800" y2="280" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Decision: Authorized? -->
+                    <polygon points="800,280 900,340 800,400 700,340" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="800" y="345" class="decision-text" text-anchor="middle">Authorized?</text>
+
+                    <!-- No path - Rework -->
+                    <line x1="700" y1="340" x2="500" y2="340" stroke="#dc3545" stroke-width="2"/>
+                    <text x="600" y="330" class="no-label" text-anchor="middle">No</text>
+                    <rect x="350" y="310" width="300" height="60" rx="8" fill="#f8d7da" stroke="#dc3545" stroke-width="2"/>
+                    <text x="500" y="335" class="box-title" text-anchor="middle">Rework Mandate</text>
+                    <text x="500" y="355" class="box-desc" text-anchor="middle">Clarify scope / business case</text>
+                    <line x1="500" y1="310" x2="500" y2="200" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+                    <line x1="500" y1="200" x2="650" y2="200" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+
+                    <!-- Yes path -->
+                    <line x1="800" y1="400" x2="800" y2="440" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <text x="820" y="425" class="yes-label">Yes</text>
+
+                    <!-- Assess Services -->
+                    <rect x="650" y="440" width="300" height="80" rx="10" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="800" y="465" class="box-title" text-anchor="middle">Assess Services, Dependencies &amp; Risk</text>
+                    <text x="800" y="485" class="box-desc" text-anchor="middle">Security • Current config • Service impact</text>
+                    <text x="800" y="505" class="box-desc" text-anchor="middle">Application dependencies (40+ apps)</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="520" x2="800" y2="560" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Design Solution (AIA) -->
+                    <rect x="600" y="560" width="400" height="100" rx="10" fill="#e7f3ff" stroke="#667eea" stroke-width="2"/>
+                    <text x="800" y="585" class="box-title" text-anchor="middle">Design High-Level Solution (AIA)</text>
+                    <text x="800" y="605" class="box-desc" text-anchor="middle">Architecture • Integration • Rough estimates</text>
+                    <text x="800" y="625" class="box-desc" text-anchor="middle">Redundancy • Security model • Risk assessment</text>
+                    <text x="800" y="645" class="box-desc" text-anchor="middle">Weeks 2-7</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="660" x2="800" y2="700" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Decision: AIA Approved? -->
+                    <polygon points="800,700 920,780 800,860 680,780" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="800" y="775" class="decision-text" text-anchor="middle">AIA Design &amp;</text>
+                    <text x="800" y="795" class="decision-text" text-anchor="middle">Security Approved?</text>
+
+                    <!-- No path -->
+                    <line x1="680" y1="780" x2="500" y2="780" stroke="#dc3545" stroke-width="2"/>
+                    <text x="590" y="770" class="no-label">No</text>
+                    <rect x="350" y="750" width="300" height="60" rx="8" fill="#f8d7da" stroke="#dc3545" stroke-width="2"/>
+                    <text x="500" y="775" class="box-title" text-anchor="middle">Resolve Review Gaps</text>
+                    <text x="500" y="795" class="box-desc" text-anchor="middle">Return to AIA Design</text>
+                    <line x1="500" y1="750" x2="500" y2="610" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+                    <line x1="500" y1="610" x2="600" y2="610" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+
+                    <!-- Yes path -->
+                    <line x1="800" y1="860" x2="800" y2="900" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <text x="820" y="885" class="yes-label">Yes</text>
+
+                    <!-- Design Detailed (LLD) -->
+                    <rect x="600" y="900" width="400" height="100" rx="10" fill="#e7f3ff" stroke="#667eea" stroke-width="2"/>
+                    <text x="800" y="925" class="box-title" text-anchor="middle">Design Detailed Solution (LLD)</text>
+                    <text x="800" y="945" class="box-desc" text-anchor="middle">Components • BOM ($9.71M) • Resource plan</text>
+                    <text x="800" y="965" class="box-desc" text-anchor="middle">Testing procedures • DR procedures • Rollback</text>
+                    <text x="800" y="985" class="box-desc" text-anchor="middle">Weeks 8-13</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="1000" x2="800" y2="1040" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Decision: LLD Approved? -->
+                    <polygon points="800,1040 920,1120 800,1200 680,1120" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="800" y="1115" class="decision-text" text-anchor="middle">LLD Design &amp;</text>
+                    <text x="800" y="1135" class="decision-text" text-anchor="middle">Security Approved?</text>
+
+                    <!-- No path -->
+                    <line x1="680" y1="1120" x2="500" y2="1120" stroke="#dc3545" stroke-width="2"/>
+                    <text x="590" y="1110" class="no-label">No</text>
+                    <rect x="350" y="1090" width="300" height="60" rx="8" fill="#f8d7da" stroke="#dc3545" stroke-width="2"/>
+                    <text x="500" y="1115" class="box-title" text-anchor="middle">Resolve Review Gaps</text>
+                    <text x="500" y="1135" class="box-desc" text-anchor="middle">Return to LLD Design</text>
+                    <line x1="500" y1="1090" x2="500" y2="950" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+                    <line x1="500" y1="950" x2="600" y2="950" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+
+                    <!-- Yes path -->
+                    <line x1="800" y1="1200" x2="800" y2="1240" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <text x="820" y="1225" class="yes-label">Yes</text>
+
+                    <!-- PHASE 2 LABEL -->
+                    <text x="50" y="1280" class="phase-label">2 • AUTHORIZE CHANGE</text>
+
+                    <!-- Create Change Request -->
+                    <rect x="600" y="1240" width="400" height="80" rx="10" fill="#f0f1ff" stroke="#667eea" stroke-width="2"/>
+                    <text x="800" y="1265" class="box-title" text-anchor="middle">Create Change Request (CR)</text>
+                    <text x="800" y="1285" class="box-desc" text-anchor="middle">Attach approved AIA &amp; LLD • Budget • Resources</text>
+                    <text x="800" y="1305" class="box-desc" text-anchor="middle">Week 14</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="1320" x2="800" y2="1360" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- CAB Review -->
+                    <rect x="600" y="1360" width="400" height="100" rx="10" fill="#f0f1ff" stroke="#667eea" stroke-width="2"/>
+                    <text x="800" y="1385" class="box-title" text-anchor="middle">CAB Review &amp; Authorization</text>
+                    <text x="800" y="1405" class="box-desc" text-anchor="middle">Operations • Security • Finance • Procurement</text>
+                    <text x="800" y="1425" class="box-desc" text-anchor="middle">CIO (Final Authority) • Steering Committee</text>
+                    <text x="800" y="1445" class="box-desc" text-anchor="middle">Weeks 14-16</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="1460" x2="800" y2="1500" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Decision: Authorized & Scheduled? -->
+                    <polygon points="800,1500 920,1580 800,1660 680,1580" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="800" y="1575" class="decision-text" text-anchor="middle">Authorized &amp;</text>
+                    <text x="800" y="1595" class="decision-text" text-anchor="middle">Scheduled?</text>
+
+                    <!-- No path -->
+                    <line x1="680" y1="1580" x2="500" y2="1580" stroke="#dc3545" stroke-width="2"/>
+                    <text x="590" y="1570" class="no-label">No</text>
+                    <rect x="350" y="1550" width="300" height="60" rx="8" fill="#f8d7da" stroke="#dc3545" stroke-width="2"/>
+                    <text x="500" y="1575" class="box-title" text-anchor="middle">Hold / Reschedule</text>
+                    <text x="500" y="1595" class="box-desc" text-anchor="middle">Do not implement</text>
+                    <line x1="500" y1="1550" x2="500" y2="1400" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+                    <line x1="500" y1="1400" x2="600" y2="1400" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+
+                    <!-- Yes path -->
+                    <line x1="800" y1="1660" x2="800" y2="1700" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <text x="820" y="1685" class="yes-label">Yes</text>
+
+                    <!-- PHASE 3 LABEL -->
+                    <text x="50" y="1740" class="phase-label">3 • IMPLEMENT &amp; VALIDATE</text>
+
+                    <!-- Readiness Gate -->
+                    <rect x="600" y="1700" width="400" height="80" rx="10" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="800" y="1725" class="box-title" text-anchor="middle">Readiness Gate</text>
+                    <text x="800" y="1745" class="box-desc" text-anchor="middle">Access • Approvals • Backup • Rollback</text>
+                    <text x="800" y="1765" class="box-desc" text-anchor="middle">Monitoring • Implementation window</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="1780" x2="800" y2="1820" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Decision: Ready? -->
+                    <polygon points="800,1820 920,1900 800,1980 680,1900" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="800" y="1905" class="decision-text" text-anchor="middle">Ready?</text>
+
+                    <!-- No path -->
+                    <line x1="680" y1="1900" x2="500" y2="1900" stroke="#dc3545" stroke-width="2"/>
+                    <text x="590" y="1890" class="no-label">No</text>
+                    <rect x="350" y="1870" width="300" height="60" rx="8" fill="#f8d7da" stroke="#dc3545" stroke-width="2"/>
+                    <text x="500" y="1895" class="box-title" text-anchor="middle">Hold &amp; Close Gaps</text>
+                    <text x="500" y="1915" class="box-desc" text-anchor="middle">Recheck readiness</text>
+                    <line x1="500" y1="1870" x2="500" y2="1740" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+                    <line x1="500" y1="1740" x2="600" y2="1740" stroke="#dc3545" stroke-width="2" stroke-dasharray="5,5"/>
+
+                    <!-- Yes path -->
+                    <line x1="800" y1="1980" x2="800" y2="2020" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <text x="820" y="2005" class="yes-label">Yes</text>
+
+                    <!-- Implement Approved Scope -->
+                    <rect x="600" y="2020" width="400" height="80" rx="10" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="800" y="2045" class="box-title" text-anchor="middle">Implement Approved Scope</text>
+                    <text x="800" y="2065" class="box-desc" text-anchor="middle">Procurement • Lab • Deployment (Dev→Stg→Prod)</text>
+                    <text x="800" y="2085" class="box-desc" text-anchor="middle">Weeks 17-29</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="2100" x2="800" y2="2140" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Decision: Impact or Failure? -->
+                    <polygon points="800,2140 920,2220 800,2300 680,2220" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="800" y="2215" class="decision-text" text-anchor="middle">Impact or</text>
+                    <text x="800" y="2235" class="decision-text" text-anchor="middle">Failure?</text>
+
+                    <!-- Failure path -->
+                    <line x1="680" y1="2220" x2="400" y2="2220" stroke="#dc3545" stroke-width="2"/>
+                    <text x="540" y="2210" class="no-label">Yes</text>
+
+                    <!-- Manage Incident -->
+                    <rect x="150" y="2190" width="300" height="60" rx="8" fill="#f8d7da" stroke="#dc3545" stroke-width="2"/>
+                    <text x="300" y="2215" class="box-title" text-anchor="middle">Manage Incident</text>
+                    <text x="300" y="2235" class="box-desc" text-anchor="middle">Execute rollback • No ad hoc changes</text>
+
+                    <!-- Arrow down from incident -->
+                    <line x1="300" y1="2250" x2="300" y2="2370" stroke="#dc3545" stroke-width="2"/>
+
+                    <!-- Normal path -->
+                    <line x1="800" y1="2300" x2="800" y2="2340" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <text x="850" y="2325" class="yes-label">No</text>
+
+                    <!-- Run Acceptance Tests -->
+                    <rect x="600" y="2340" width="400" height="80" rx="10" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="800" y="2365" class="box-title" text-anchor="middle">Run Acceptance Tests</text>
+                    <text x="800" y="2385" class="box-desc" text-anchor="middle">Load testing (3x peak) • DR testing • UAT</text>
+                    <text x="800" y="2405" class="box-desc" text-anchor="middle">Security validation • Business acceptance</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="2420" x2="800" y2="2460" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- Decision: Criteria Met? -->
+                    <polygon points="800,2460 920,2540 800,2620 680,2540" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="800" y="2545" class="decision-text" text-anchor="middle">Criteria Met?</text>
+
+                    <!-- No path -->
+                    <line x1="680" y1="2540" x2="400" y2="2540" stroke="#dc3545" stroke-width="2"/>
+                    <text x="540" y="2530" class="no-label">No</text>
+
+                    <!-- Operational Handover -->
+                    <rect x="600" y="2620" width="400" height="80" rx="10" fill="#d4edda" stroke="#28a745" stroke-width="2"/>
+                    <text x="800" y="2645" class="box-title" text-anchor="middle">Operational Handover</text>
+                    <text x="800" y="2665" class="box-desc" text-anchor="middle">Update config • Runbooks • Monitoring • Support</text>
+                    <text x="800" y="2685" class="box-desc" text-anchor="middle">Week 29-30</text>
+
+                    <!-- Arrow down -->
+                    <line x1="800" y1="2700" x2="800" y2="2740" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <!-- PHASE 4 LABEL -->
+                    <text x="50" y="2780" class="phase-label">4 • TRANSITION &amp; IMPROVE</text>
+
+                    <!-- END -->
+                    <circle cx="800" cy="2800" r="40" fill="#28a745" stroke="#1e7e34" stroke-width="2"/>
+                    <text x="800" y="2805" class="box-title" text-anchor="middle" fill="white">COMPLETE</text>
+                    </svg>
                 </div>
                 <p style="color: #666; margin-top: 15px; font-size: 0.95em;">
                     <a href="docs/examples/ITIL4-DataCenter-Flowchart.svg" style="color: #667eea; text-decoration: none; font-weight: bold;">📥 Download SVG</a>
