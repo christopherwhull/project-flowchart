@@ -622,6 +622,7 @@ Same procedure as pilot, but on production equipment:
 
 ## Related Documentation
 
+- [Interconnect Deployment Skill](interconnect-deployment-skill.md) — Reusable framework for planning interconnect deployments
 - [Complete Project Checklist](../examples/project-checklist.md)
 - [Testing Milestones & Validation](testing-milestones.md)
 - [Network Switchport & Optics Tracker](https://claude.ai/artifact/6vMHURNeM8NetADkVestq6)
