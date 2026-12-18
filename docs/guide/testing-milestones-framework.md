@@ -416,38 +416,121 @@ Day 4: Formal Sign-Off
 **Example Test Cases:**
 
 ```
-Test Case: User Login
-Prerequisite: User account created
-Steps:
-  1. Navigate to login page
-  2. Enter username
-  3. Enter password
-  4. Click Login
-Expected Result: User logged in, dashboard displayed
-Acceptance Criteria: User can access authorized functions
-
-Test Case: Create Order (Business Process)
+TEST CASE UAT-001: User Login with LDAP Authentication
 Prerequisite: 
-  - User logged in
-  - Customer selected
+  - Test user "testuser@company.com" created in LDAP
+  - Browser cookies cleared
 Steps:
-  1. Click "Create Order"
-  2. Enter order details
-  3. Add line items
-  4. Review order total
-  5. Click "Submit"
-Expected Result: Order created, confirmation displayed
-Acceptance Criteria: Order visible in system, audit trail recorded
+  1. Navigate to https://app.company.com/login
+  2. Wait for login form to display (should be < 2 seconds)
+  3. Enter username: testuser@company.com
+  4. Enter password: [correct test password]
+  5. Click "Sign In" button
+  6. Wait for 2FA prompt (if enabled)
+  7. Enter 2FA code from authenticator app
+  8. Click "Verify"
+Expected Result: 
+  - User logged in successfully
+  - Dashboard displays with user name in top right
+  - User's authorized applications visible
+  - No error messages in console
+Acceptance Criteria: 
+  - Login time < 3 seconds (target 1-2 seconds)
+  - 2FA challenges accepted
+  - User can access authorized applications only
+  - Login attempts logged in audit trail
+Tester: [Name], Date: [Date], Result: ✅ PASS / ❌ FAIL
 
-Test Case: Dashboard Reports
-Prerequisite: User logged in
+---
+
+TEST CASE UAT-002: Create Sales Order with Multi-Line Items and Approval
+Prerequisite: 
+  - User logged in with "Sales Representative" role
+  - Customer "ABC Corporation" exists in system
+  - Products available: Widget-A ($100), Widget-B ($250), Service-X ($500)
+  - Approval workflow enabled
 Steps:
-  1. Click "Reports"
-  2. Select date range
-  3. Click "Generate"
-  4. Wait for report
-Expected Result: Report displays correctly
-Acceptance Criteria: Data matches expected values
+  1. Click "New Order" button
+  2. Select customer "ABC Corporation" from dropdown
+  3. Order type: select "Standard Order"
+  4. Add line item 1:
+     - Product: Widget-A
+     - Quantity: 100 units
+     - Verify unit price: $100.00
+     - Expected line total: $10,000.00
+  5. Add line item 2:
+     - Product: Widget-B
+     - Quantity: 50 units
+     - Verify unit price: $250.00
+     - Expected line total: $12,500.00
+  6. Add service:
+     - Product: Service-X (1-time service)
+     - Quantity: 1
+     - Expected line total: $500.00
+  7. Review order summary:
+     - Subtotal: $23,000.00
+     - Tax (8%): $1,840.00
+     - Total: $24,840.00
+  8. Enter delivery date: 30 days from today
+  9. Enter customer PO: "PO-2024-001234"
+  10. Click "Submit for Approval"
+Expected Result:
+  - Order created with ID (e.g., "ORD-2024-567890")
+  - Order status: "Pending Approval"
+  - Email notification sent to manager@company.com
+  - Order visible in dashboard under "Orders Pending Approval"
+  - All line items correctly calculated
+  - Audit trail shows order creation timestamp and user
+Acceptance Criteria:
+  - Order calculations accurate (no rounding errors)
+  - Tax calculation correct per customer tax code
+  - Approval workflow triggered automatically
+  - Email delivered within 2 minutes
+  - Order remains locked until approved
+Tester: [Name], Date: [Date], Result: ✅ PASS / ❌ FAIL
+
+---
+
+TEST CASE UAT-003: Dashboard Performance Report Generation
+Prerequisite:
+  - User logged in with "Manager" role
+  - System loaded with 6 months of transaction data (500K+ records)
+  - Report definition: "Monthly Sales by Region" available
+Steps:
+  1. Click "Reports" menu
+  2. Select "Sales Analytics"
+  3. Find "Monthly Sales by Region" report
+  4. Click "Generate Report"
+  5. Set filters:
+     - Date range: Last 6 months (automatically populated)
+     - Region: All (default)
+     - Customer segment: All (default)
+  6. Click "Generate"
+  7. Wait for report to display
+  8. Verify report shows:
+     - Region columns: North, South, East, West
+     - Monthly rows: Last 6 months
+     - Data values populated
+     - Grand totals calculated
+  9. Verify export options:
+     - Excel button available
+     - PDF button available
+     - Email button available
+  10. Click "Export to PDF"
+  11. Verify PDF downloads with correct filename format
+Expected Result:
+  - Report generates within 15 seconds
+  - All data correct and totals accurate
+  - PDF downloads successfully (file size > 100KB)
+  - PDF readable and formatted correctly
+  - Charts render properly in PDF
+Acceptance Criteria:
+  - Report generation time: target < 10 seconds (acceptable < 15 seconds)
+  - Zero calculation errors
+  - All export formats working
+  - No missing data or blank cells
+  - Performance remains acceptable with large datasets
+Tester: [Name], Date: [Date], Result: ✅ PASS / ❌ FAIL
 ```
 
 **UAT Execution:**

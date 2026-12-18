@@ -118,11 +118,39 @@ Example: Arista DCS-7050SX3-48YC8
 - Cost: $450K per unit
 ```
 
-**Cost Drivers:**
-- Port count and speed (1G vs 10G vs 100G)
-- Advanced features (redundancy, stacking)
-- Licensing (optional modules)
-- Support and warranty
+**Cost Drivers & Pricing Example:**
+
+```
+Access Switch Comparison (48-port Gigabit):
+
+Cisco Catalyst 9300-48T-A
+  - List Price: $45,000
+  - Throughput: 42 Tbps
+  - Ports: 48 × 1G RJ45
+  - Advanced features: DNA (security, analytics)
+  - Maintenance contract (3-year): $8,000/year
+
+Arista DCS-7050SX-48YC8
+  - List Price: $35,000
+  - Throughput: 51.2 Tbps
+  - Ports: 48 × 100G + 8 × 400G QSFP
+  - Advanced features: CloudVision (network analytics)
+  - Maintenance contract (3-year): $5,000/year
+
+Juniper EX4400
+  - List Price: $32,000
+  - Throughput: 35 Tbps
+  - Ports: 48 × 10G SFP+ + 4 × 40G QSFP
+  - Advanced features: Mist AI (predictive networking)
+  - Maintenance contract (3-year): $4,500/year
+
+Volume Discount Example (100 switches):
+  Cisco: $45K × 100 = $4.5M → Apply 20% discount → $3.6M
+  Arista: $35K × 100 = $3.5M → Apply 20% discount → $2.8M
+  Juniper: $32K × 100 = $3.2M → Apply 20% discount → $2.56M
+
+RECOMMENDATION: Arista (best performance/cost ratio with 20% discount = $28K/unit)
+```
 
 ---
 

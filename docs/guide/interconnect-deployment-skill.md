@@ -360,6 +360,77 @@ Pre-Stage Checklist:
 
 #### Stage Template: Deployment Steps
 
+**Detailed Example: Spine-to-Spine Interconnect Execution**
+
+```
+DATE: Monday, Week 10
+TIME: 08:00 - 10:30 (2.5 hours)
+STAGE: 1A - Spine Switch Interconnection
+EQUIPMENT: 2× Arista DCS-7280SE48.6 Spines
+TASK: Connect 4× 100G fiber links + BGP peering + performance validation
+
+STEP 1: Physical Layer Connection (08:00-08:45)
+├─ 08:00-08:15: Pre-flight verification
+│  ├─ Verify transceivers installed (all 8 ports ready)
+│  ├─ Verify cables labeled and laid out
+│  ├─ Confirm BGP config loaded on both switches
+│  └─ Document baseline: CPU 5%, Mem 20%, Temp 42°C
+├─ 08:15-08:45: Connect 4 fiber links sequentially
+│  ├─ Link 1: Spine-01 Port 1 → Spine-02 Port 1 ✅ 08:22
+│  ├─ Link 2: Spine-01 Port 2 → Spine-02 Port 2 ✅ 08:28
+│  ├─ Link 3: Spine-01 Port 3 → Spine-02 Port 3 ✅ 08:35
+│  └─ Link 4: Spine-01 Port 4 → Spine-02 Port 4 ✅ 08:42
+
+STEP 2: Link Status Verification (08:45-09:00)
+├─ All 4 ports showing UP on both sides
+├─ Optical power readings:
+│  ├─ Tx power (all): -7 dBm (expected: -5 to -10) ✅
+│  ├─ Rx power (all): -15 dBm (expected: -10 to -20) ✅
+│  └─ No link flapping or errors
+└─ No syslog errors or warnings
+
+STEP 3: BGP Peer Establishment (09:00-09:05)
+├─ BGP neighbor: Spine-02 (10.0.0.2 AS 65000)
+├─ Neighbor state: Established ✅ (converged 09:03)
+├─ BGP convergence time: 2.1 seconds ✅ (target < 5 seconds)
+├─ Routes received: 1,247 routes
+└─ No BGP flaps
+
+STEP 4: Performance Testing (09:05-09:35)
+├─ Single-stream throughput: 95 Gbps ✅ (target 90+ Gbps)
+├─ Multi-stream (8 parallel): 395 Gbps aggregate ✅ (target 390+ Gbps)
+├─ Latency measurement:
+│  ├─ Minimum: 0.38 ms
+│  ├─ Average: 0.42 ms ✅ (target < 1 ms)
+│  ├─ Maximum: 0.51 ms
+│  └─ Jitter: 0.13 ms ✅
+├─ Packet loss: 0.000% ✅
+└─ CPU utilization: 8% (normal)
+
+STEP 5: Failover Testing (09:35-09:50)
+├─ Fail Link 1 (shutdown Spine-01 Port 1)
+├─ Traffic rerouted to other 3 links ✅
+├─ BGP convergence time: 1.2 seconds ✅
+├─ Failover packet loss: 0 packets ✅ (graceful)
+├─ Restore Link 1 (no-shutdown)
+└─ Link comes back UP ✅
+
+RESULTS SUMMARY:
+✅ STAGE PASSED - All success criteria met
+✅ 4 links operational and stable
+✅ BGP neighbors established (convergence 2.1 sec)
+✅ Performance: 395 Gbps throughput, 0.42 ms latency
+✅ Failover tested and working
+✅ No errors or warnings
+
+SIGN-OFF:
+Completed by: John Smith (Senior Network Engineer)
+Verified by: Sarah Johnson (QA Lead)
+Approval: Network Architect - Authorized to proceed to Stage 1B
+```
+
+---
+
 **Standard deployment procedure for each stage:**
 
 ```
