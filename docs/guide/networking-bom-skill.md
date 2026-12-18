@@ -2,6 +2,13 @@
 
 Comprehensive framework for creating accurate network equipment bill of materials with vendor selection, cost estimation, lead times, and procurement strategies.
 
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: Equipment selection, vendor comparison, cost estimation, lead time planning
+- **Phase 2 (Authorize Change)** — Weeks 5-6: BOM approval, procurement authorization, **EQUIPMENT ORDERS PLACED (Week 1)**
+- **Phase 3 (Implement & Validate)** — Weeks 7-9: Equipment delivery tracking, receipt and inspection
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
+
 ---
 
 ## Overview

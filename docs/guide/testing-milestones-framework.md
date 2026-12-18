@@ -2,6 +2,14 @@
 
 Comprehensive testing methodology designed for **client ownership** and **PM-driven completion tracking**. All testing activities have clear owners, success criteria, and sign-off requirements.
 
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: Test planning, test plan development, environment preparation
+- **Phase 2 (Authorize Change)** — Weeks 5-6: Test plan approval by client
+- **Phase 3 (Implement & Validate)** — Weeks 5-14: Test execution (UAT, performance, load, security, DR, cloud, integration)
+- **Phase 4 (Transition & Improve)** — Weeks 13-17: Test result analysis, deployment readiness, sign-off
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
+
 ---
 
 ## Overview

@@ -2,6 +2,14 @@
 
 Low Level Design is the discipline of translating high-level architecture into detailed, vendor-specific, and implementation-ready technical specifications.
 
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: LLD development (45% effort), detailed specifications, testing procedures
+- **Phase 2 (Authorize Change)** — Weeks 5-6: Design review and RFC approval
+- **Phase 3 (Implement & Validate)** — Weeks 7-14: Configuration implementation, testing, optimization
+- **Phase 4 (Transition & Improve)** — Weeks 15-16: Documentation and handover
+
+👉 **[See Phase Mapping Guide](../guide/phase-mapping-guide.md)** for complete project flowchart cross-reference
+
 ## LLD Competency Levels
 
 ### Level 1: Foundation (0-1 year)

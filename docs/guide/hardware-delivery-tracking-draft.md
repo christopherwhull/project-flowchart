@@ -1,6 +1,10 @@
 # Hardware Delivery & Installation Tracking (DRAFT)
 
 ## Overview
+**📍 Project Flowchart Phases:**
+- **Phase 3 (Implement & Validate)** — Weeks 7-9: Equipment delivery tracking, receipt and inspection
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
 - Expected vs. actual delivery tracking
 - Receipt and inspection procedures
 - Serial number and warranty documentation

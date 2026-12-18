@@ -2,6 +2,14 @@
 
 Application Integration Architecture is the discipline of designing how applications communicate across diverse infrastructure environments (on-premises, cloud, branch, hybrid) with focus on application connectivity, data flows, and integration points.
 
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: AIA development (40% effort), application discovery, data flow design, integration architecture
+- **Phase 2 (Authorize Change)** — Weeks 5-6: Architecture sign-off and approval
+- **Phase 3 (Implement & Validate)** — Weeks 7-14: Integration implementation, application testing, multi-platform validation
+- **Phase 4 (Transition & Improve)** — Weeks 15-16: Documentation and application team training
+
+👉 **[See Phase Mapping Guide](../guide/phase-mapping-guide.md)** for complete project flowchart cross-reference
+
 ## AIA Competency Levels
 
 ### Level 1: Foundation (0-1 year)

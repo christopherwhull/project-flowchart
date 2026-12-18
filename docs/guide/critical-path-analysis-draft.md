@@ -1,6 +1,14 @@
 # Critical Path Analysis & Resource Reporting (DRAFT)
 
 ## Overview
+
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: Task definition, dependency mapping, resource planning
+- **Phase 2 (Authorize Change)** — Weeks 5-6: Timeline and resource approval
+- **Phase 3 (Implement & Validate)** — Weeks 7-16: Weekly status tracking, escalation, what-if analysis
+- **Phase 4 (Transition & Improve)** — Weeks 17-20: Final wrap-up and lessons learned
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
 - Task dependency mapping
 - Critical path identification
 - Resource leveling & histograms

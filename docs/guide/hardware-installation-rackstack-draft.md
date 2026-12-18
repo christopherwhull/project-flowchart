@@ -1,5 +1,12 @@
 # Hardware Installation & Rack & Stack Procedures (DRAFT)
 
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: Rack power and space planning, layout diagrams
+- **Phase 3 (Implement & Validate)** — Weeks 9-11: Physical installation, cabling, verification
+- **Phase 4 (Transition & Improve)** — Week 16-17: Documentation, operations handover
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
+
 ## Overview
 - Rack layout diagrams (front/back views)
 - Cable management standards

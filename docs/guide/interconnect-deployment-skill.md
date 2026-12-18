@@ -2,6 +2,16 @@
 
 Comprehensive framework for phased interconnect deployment planning, sequencing, testing, and validation across network topologies.
 
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: Deployment sequence planning, stage definition
+- **Phase 3 (Implement & Validate)** — Weeks 9-15: 
+  - Pilot Phase (Weeks 10-11): Spine, leaf-to-spine, load balancer, firewall, cloud interconnects
+  - Production Phase (Weeks 12-14): Repeat interconnect phases with production equipment
+  - Validation (Week 15): Final verification and sign-off
+- **Phase 4 (Transition & Improve)** — Weeks 16-17: Operations handover, training
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
+
 ## Overview
 
 Interconnect deployment is the critical phase where network equipment is connected together to form the operational network. This skill provides reusable methodologies for:

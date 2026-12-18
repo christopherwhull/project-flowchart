@@ -1,6 +1,11 @@
 # Hardware Burn-In & Validation Procedures (DRAFT)
 
 ## Overview
+
+**📍 Project Flowchart Phases:**
+- **Phase 3 (Implement & Validate)** — Weeks 8-9: Pre-deployment equipment testing, 24-72 hour burn-in procedures
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
 - Pre-deployment equipment testing
 - 24-72 hour burn-in procedures
 - Temperature and stress testing

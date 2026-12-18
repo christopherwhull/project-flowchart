@@ -1,6 +1,13 @@
 # Hardware & Software Licensing Tracking (DRAFT)
 
 ## Overview
+
+**📍 Project Flowchart Phases:**
+- **Phase 1 (Govern & Design)** — Weeks 1-4: License inventory planning
+- **Phase 3 (Implement & Validate)** — Weeks 10-15: License activation, compliance verification
+- **Phase 4 (Transition & Improve)** — Weeks 15-20: Operations verification, audit procedures
+
+👉 **[See Phase Mapping Guide](phase-mapping-guide.md)** for complete project flowchart cross-reference
 - License inventory database
 - Activation code tracking and storage
 - Subscription renewal dates
