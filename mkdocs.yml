@@ -79,6 +79,7 @@ nav:
   - Examples:
       - Data Center Modernization: examples/data-center-modernization.md
       - Project Timeline Chart: examples/timeline-chart.md
+      - Bill of Materials & Procurement: examples/procurement-bom.md
       - Citrix VDI Rollout: examples/citrix-vdi.md
       - AWS Migration: examples/aws-migration.md
       - Mobile App Release: examples/mobile-app.md
