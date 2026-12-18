@@ -15,70 +15,70 @@
   - [x] Test results documentation & reporting
 
 ### Networking BOM Skill Development
-- [ ] Create Networking BOM (Bill of Materials) skill
-  - [ ] Support for major vendors (Arista, Cisco, Juniper, F5, Palo Alto, Fortinet)
-  - [ ] Equipment categories (switching, routing, load balancing, firewall, wireless, management)
-  - [ ] Cost estimation models by equipment class
-  - [ ] Lead time calculations
-  - [ ] Integration with project timelines
-  - [ ] Vendor sourcing strategies
-  - [ ] Payment terms negotiation templates
-  - [ ] Risk mitigation for procurement
+- [x] Create Networking BOM (Bill of Materials) skill
+  - [x] Support for major vendors (Arista, Cisco, Juniper, F5, Palo Alto, Fortinet)
+  - [x] Equipment categories (switching, routing, load balancing, firewall, wireless, management)
+  - [x] Cost estimation models by equipment class
+  - [x] Lead time calculations
+  - [x] Integration with project timelines
+  - [x] Vendor sourcing strategies
+  - [x] Payment terms negotiation templates
+  - [x] Risk mitigation for procurement
 
 ### Critical Path Analysis & Resource Reporting
-- [ ] Create Critical Path & Dependencies Document
-  - [ ] Network diagram showing task dependencies
-  - [ ] Critical path timeline (earliest start/finish, slack calculation)
-  - [ ] Resource leveling (avoid over-allocation)
-  - [ ] Bottleneck identification & mitigation
-  - [ ] What-if scenarios (delay impacts)
-  - [ ] Resource histogram (FTE over time)
-  - [ ] Budget S-curve (cumulative spend over time)
-  - [ ] Risk dependency matrix
-  - [ ] Contingency trigger points
+- [x] Create Critical Path & Dependencies Document
+  - [x] Network diagram showing task dependencies
+  - [x] Critical path timeline (earliest start/finish, slack calculation)
+  - [x] Resource leveling (avoid over-allocation)
+  - [x] Bottleneck identification & mitigation
+  - [x] What-if scenarios (delay impacts)
+  - [x] Resource histogram (FTE over time)
+  - [x] Budget S-curve (cumulative spend over time)
+  - [x] Risk dependency matrix
+  - [x] Contingency trigger points
 
 ### Hardware Delivery & Installation Tracking
-- [ ] Create Hardware Tracking Dashboard
-  - [ ] Expected vs. actual delivery dates per vendor
-  - [ ] Receipt & inspection sign-off procedures
-  - [ ] Serial number & warranty documentation
-  - [ ] Storage & security procedures
-  - [ ] Receiving report template
-  - [ ] DOA (Dead On Arrival) claims process
-  - [ ] RMA tracking for failed units
+- [x] Create Hardware Tracking Dashboard
+  - [x] Expected vs. actual delivery dates per vendor
+  - [x] Receipt & inspection sign-off procedures
+  - [x] Serial number & warranty documentation
+  - [x] Storage & security procedures
+  - [x] Receiving report template
+  - [x] DOA (Dead On Arrival) claims process
+  - [x] RMA tracking for failed units
 
 ### Hardware Installation & Rack & Stack
-- [ ] Create Rack & Stack Procedures Guide
-  - [ ] Rack layout diagrams (front/back)
-  - [ ] Cable management standards
-  - [ ] Power distribution & load balancing
-  - [ ] Network cable labeling & organization
-  - [ ] Fiber optic termination procedures
-  - [ ] Safety procedures (ESD, electrical)
-  - [ ] Installation sequencing (avoid single points of failure)
-  - [ ] Sign-off checklist per rack
+- [x] Create Rack & Stack Procedures Guide
+  - [x] Rack layout diagrams (front/back)
+  - [x] Cable management standards
+  - [x] Power distribution & load balancing
+  - [x] Network cable labeling & organization
+  - [x] Fiber optic termination procedures
+  - [x] Safety procedures (ESD, electrical)
+  - [x] Installation sequencing (avoid single points of failure)
+  - [x] Sign-off checklist per rack
 
 ### Hardware Burn-In & Validation
-- [ ] Create Hardware Burn-In Procedures
-  - [ ] Pre-deployment equipment testing
-  - [ ] 24-72 hour burn-in procedures
-  - [ ] Temperature & stress testing
-  - [ ] Power cycling validation
-  - [ ] Port functionality testing (all ports)
-  - [ ] Transceiver burn-in procedures
-  - [ ] BIOS/firmware version verification
-  - [ ] Configuration baseline establishment
-  - [ ] Failure response procedures
+- [x] Create Hardware Burn-In Procedures
+  - [x] Pre-deployment equipment testing
+  - [x] 24-72 hour burn-in procedures
+  - [x] Temperature & stress testing
+  - [x] Power cycling validation
+  - [x] Port functionality testing (all ports)
+  - [x] Transceiver burn-in procedures
+  - [x] BIOS/firmware version verification
+  - [x] Configuration baseline establishment
+  - [x] Failure response procedures
 
 ### Hardware & Software Licensing Tracking
-- [ ] Create License Management System
-  - [ ] License inventory database
-  - [ ] Activation code tracking & storage
-  - [ ] Subscription renewal dates
-  - [ ] Support contract tracking
-  - [ ] Compliance reporting templates
-  - [ ] License audit procedures
-  - [ ] Vendor contact matrix for licensing issues
+- [x] Create License Management System
+  - [x] License inventory database
+  - [x] Activation code tracking & storage
+  - [x] Subscription renewal dates
+  - [x] Support contract tracking
+  - [x] Compliance reporting templates
+  - [x] License audit procedures
+  - [x] Vendor contact matrix for licensing issues
 
 ### Interconnect Schedule Skill Development
 - [x] Create Interconnect Deployment Schedule Tool
