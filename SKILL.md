@@ -1,7 +1,14 @@
 ---
 name: project-flowchart
-description: Create structured project plans with governance flowcharts and milestone tracking. Use this skill whenever a user needs to plan a project, especially infrastructure, software deployment, cloud migration, or organizational change. For IT infrastructure and networking projects, includes vendor/manufacturer selection and evaluation. The skill captures business needs, technical specs, vendor requirements, and approval requirements via an interactive questionnaire, then generates an ITIL-aligned flowchart, milestone tracking table, security/compliance checklist, risk assessment, stakeholder communication plan, and implementation runbook. Triggers on phrases like "create a project plan", "build a project framework", "set up project governance", "project intake", "infrastructure vendor selection", "network infrastructure plan", "select networking vendor", or "evaluate manufacturers".
+description: Create structured project plans with governance flowcharts and milestone tracking. Use this skill whenever a user needs to plan a project, especially infrastructure, software deployment, cloud migration, or organizational change. For IT infrastructure and networking projects, includes vendor/manufacturer selection and evaluation. The skill captures business needs, technical specs, vendor requirements, and approval requirements via an interactive questionnaire, then generates an ITIL-aligned flowchart, milestone tracking table, security/compliance checklist, risk assessment, stakeholder communication plan, and implementation runbook. Integrates with comprehensive infrastructure documentation including performance targets, cross-team coordination, wireless deployment, disaster recovery, and ISP failover strategies. Triggers on phrases like "create a project plan", "build a project framework", "set up project governance", "project intake", "infrastructure vendor selection", "network infrastructure plan", "select networking vendor", or "evaluate manufacturers".
 compatibility: Requires Claude Docs integration for creating living documents
+references:
+  - "Project Performance Targets & Metrics - Performance targets, SLA definitions, capacity planning"
+  - "Cross-Team Coordination Guide - Multi-team testing and operations coordination"
+  - "Infrastructure Tier Configuration - Specific configurations for dev/stg/prod tiers"
+  - "Wireless WAP Deployment Guide - Multi-branch wireless infrastructure planning"
+  - "Procurement & Deployment Delays - Timeline management and delay cascade analysis"
+  - "Guest Portal & ISP Failover - Guest service and network failover testing"
 ---
 
 # Project Flowchart Skill
@@ -69,17 +76,49 @@ Generate a Claude Doc with these sections:
 - Disaster recovery / rollback strategy
 
 **C. Architecture & Design Development** (for complex/infrastructure projects)
-- **AIA (Application Integration Architecture):** 
-  - Which applications need to communicate?
+
+⚠️ **CRITICAL: TWO-PHASE DESIGN APPROVAL PROCESS**
+
+**PHASE 1: HIGH-LEVEL DESIGN (AIA - Application Integration Architecture)**
+- Request for High-Level Design (Scope, requirements, stakeholders, timeline)
+- **Gate 1 Approval:** AIA Design Response (architecture approach, integration strategy, risks, rough estimates)
+- Must be signed off by Project Lead, Technical Lead, Business Sponsor
+- Establishes the "big picture" before detailed design
+
+- **AIA (Application Integration Architecture) - HIGH-LEVEL DESIGN:** 
+  - Which applications/systems need to communicate?
   - What are the data flows and integration points?
-  - How many platforms/environments? (on-prem, cloud, branch)
+  - How many environments? (dev, stg, prod, geographic regions)
+  - Architecture pattern (hub-spoke, mesh, hierarchical, etc.)
+  - High-level redundancy and failover strategy
+  - Security model (zones, access controls, encryption)
   - Is AIA development needed? (100% timeline/cost factor)
-  - Who is responsible for app connectivity validation?
+  - Who is responsible for connectivity validation?
   - See [AIA Skill Set Development](docs/networking/aia-skill-set.md) for team composition and delivery methodology
 
-- **LLD (Low Level Design):**
-  - Is detailed component specification required?
+**PHASE 2: DETAILED DESIGN (LLD - Low Level Design)**
+- Request for Detailed Design (Based on approved AIA, detailed requirements, specific components)
+- **Gate 2 Approval:** LLD Design Response (specific models, configurations, BOM, resource plan, testing procedures)
+- Must be signed off by all stakeholders, Infrastructure Manager, Security/Compliance
+- Ready for procurement and implementation
+
+- **LLD (Low Level Design) - DETAILED/COMPONENT DESIGN:**
+  - Specific hardware models and quantities
+  - IP addressing scheme and network layout
+  - Configuration details for each component
+  - Bill of Materials (BOM) with costs
+  - Detailed resource and timeline estimates
+  - Testing procedures and acceptance criteria (reference [Load Testing Scenarios](guide/project-performance-targets.md#load-testing-scenarios))
+  - Disaster recovery and failover testing procedures (reference [DR Testing](guide/project-performance-targets.md#disaster-recovery-testing))
+  - Rollback strategy and procedures
   - Scope: Entire network vs. specific segment/component?
+
+**DESIGN GATE SEQUENCING:**
+1. Business/Technical Requirements → Approval
+2. Request for High-Level Design (AIA) → AIA Design Response
+3. **GATE 1 APPROVAL** → Proceed to Detailed Design (requires all stakeholder sign-off on AIA)
+4. Request for Detailed Design (LLD) → LLD Design Response
+5. **GATE 2 APPROVAL** → Proceed to Procurement & Implementation (requires all stakeholder sign-off on LLD)
   - Is LLD development needed? (80% timeline/cost factor)
   - Configuration template reuse possible?
   - See [LLD Skill Set Development](docs/networking/lld-skill-set.md) for team composition and delivery methodology
