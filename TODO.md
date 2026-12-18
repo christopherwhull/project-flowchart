@@ -2,6 +2,17 @@
 
 ## In Progress
 
+### Networking BOM Skill Development
+- [ ] Create Networking BOM (Bill of Materials) skill
+  - [ ] Support for major vendors (Arista, Cisco, Juniper, F5, Palo Alto, Fortinet)
+  - [ ] Equipment categories (switching, routing, load balancing, firewall, wireless, management)
+  - [ ] Cost estimation models by equipment class
+  - [ ] Lead time calculations
+  - [ ] Integration with project timelines
+  - [ ] Vendor sourcing strategies
+  - [ ] Payment terms negotiation templates
+  - [ ] Risk mitigation for procurement
+
 ### LLD & AIA Skill Sets Development
 - [ ] Create LLD (Low Level Design) skill set documentation
   - [ ] LLD competency levels (Foundation, Intermediate, Advanced, Expert)
