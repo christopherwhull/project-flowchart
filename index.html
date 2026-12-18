@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Flowchart - ITIL 4 Governance Framework</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .header h1 { font-size: 3em; margin-bottom: 15px; font-weight: bold; }
+        .header p { font-size: 1.3em; opacity: 0.95; margin: 10px 0; }
+
+        .content {
+            padding: 60px 40px;
+        }
+
+        .hero-section {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .hero-section h2 {
+            font-size: 2.2em;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .hero-section p {
+            font-size: 1.1em;
+            color: #666;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .flowchart-container {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 40px;
+            border-radius: 12px;
+            margin: 40px 0;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .flowchart-container svg {
+            width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .feature-card h3 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            font-size: 0.95em;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 50px 0;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+        }
+
+        .btn-secondary:hover {
+            background: #f5f7fa;
+            transform: translateY(-2px);
+        }
+
+        .documentation-section {
+            margin-top: 60px;
+            padding: 40px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+
+        .documentation-section h3 {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .doc-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .doc-link {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .doc-link:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .doc-link h4 {
+            color: #667eea;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .doc-link p {
+            font-size: 0.95em;
+            color: #666;
+        }
+
+        .footer {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .footer p { margin: 8px 0; }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            border-top: 4px solid #667eea;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .stat-box .number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stat-box .label {
+            font-size: 0.95em;
+            color: #666;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏢 Project Flowchart</h1>
+            <p>ITIL 4-Aligned Project Governance Framework</p>
+            <p style="font-size: 1em; margin-top: 15px;">Complete project planning with two-phase design approval, change management integration, and enterprise governance</p>
+        </div>
+
+        <div class="content">
+            <!-- STATS -->
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="number">51</div>
+                    <div class="label">Markdown Files</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">12</div>
+                    <div class="label">Core Guides</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">3</div>
+                    <div class="label">Interactive Artifacts</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">4</div>
+                    <div class="label">Project Types</div>
+                </div>
+            </div>
+
+            <!-- HERO SECTION -->
+            <div class="hero-section">
+                <h2>Complete Project Governance in ITIL 4</h2>
+                <p>
+                    Create end-to-end project plans with governance flowcharts, design approval gates,
+                    change management integration, and supporting artifacts. Perfect for infrastructure,
+                    software, cloud migration, and organizational change projects.
+                </p>
+            </div>
+
+            <!-- PROFESSIONAL FLOWCHART -->
+            <div class="flowchart-container">
+                <h3 style="text-align: center; color: #333; margin-bottom: 20px;">ITIL 4 Project Governance Flowchart</h3>
+                <svg viewBox="0 0 1200 2000" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <style>
+                            .phase-label { font-size: 16px; font-weight: bold; fill: #667eea; }
+                            .box-title { font-size: 12px; font-weight: bold; fill: #333; }
+                            .box-desc { font-size: 10px; fill: #666; }
+                            .decision-text { font-size: 11px; font-weight: bold; fill: #333; }
+                        </style>
+                        <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                            <polygon points="0 0, 10 3, 0 6" fill="#667eea"/>
+                        </marker>
+                    </defs>
+
+                    <!-- Phase 1 -->
+                    <text x="40" y="40" class="phase-label">1 • GOVERN &amp; DESIGN</text>
+                    <circle cx="600" cy="80" r="30" fill="#28a745"/>
+                    <text x="600" y="85" class="box-title" text-anchor="middle" fill="white">START</text>
+                    <line x1="600" y1="110" x2="600" y2="150" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+                    <rect x="480" y="150" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="600" y="175" class="box-title" text-anchor="middle">Authorize Project</text>
+                    <text x="600" y="195" class="box-desc" text-anchor="middle">Business case • Scope • Sponsor</text>
+
+                    <line x1="600" y1="220" x2="600" y2="260" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <polygon points="600,260 680,310 600,360 520,310" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="600" y="315" class="decision-text" text-anchor="middle">Authorized?</text>
+
+                    <line x1="600" y1="360" x2="600" y2="400" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <rect x="480" y="400" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#667eea" stroke-width="2"/>
+                    <text x="600" y="425" class="box-title" text-anchor="middle">AIA Design (High-Level)</text>
+                    <text x="600" y="445" class="box-desc" text-anchor="middle">Architecture • Integration • Estimates</text>
+
+                    <line x1="600" y1="470" x2="600" y2="510" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <polygon points="600,510 680,560 600,610 520,560" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="600" y="565" class="decision-text" text-anchor="middle">AIA Approved?</text>
+
+                    <line x1="600" y1="610" x2="600" y2="650" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <rect x="480" y="650" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#667eea" stroke-width="2"/>
+                    <text x="600" y="675" class="box-title" text-anchor="middle">LLD Design (Detailed)</text>
+                    <text x="600" y="695" class="box-desc" text-anchor="middle">Components • BOM • Resource Plan</text>
+
+                    <line x1="600" y1="720" x2="600" y2="760" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <polygon points="600,760 680,810 600,860 520,810" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="600" y="815" class="decision-text" text-anchor="middle">LLD Approved?</text>
+
+                    <!-- Phase 2 -->
+                    <text x="40" y="910" class="phase-label">2 • AUTHORIZE CHANGE</text>
+                    <line x1="600" y1="860" x2="600" y2="900" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <rect x="480" y="900" width="240" height="70" rx="8" fill="#f0f1ff" stroke="#667eea" stroke-width="2"/>
+                    <text x="600" y="925" class="box-title" text-anchor="middle">CAB Review &amp; Approval</text>
+                    <text x="600" y="945" class="box-desc" text-anchor="middle">Change Authorization</text>
+
+                    <line x1="600" y1="970" x2="600" y2="1010" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <polygon points="600,1010 680,1060 600,1110 520,1060" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="600" y="1065" class="decision-text" text-anchor="middle">Authorized?</text>
+
+                    <!-- Phase 3 -->
+                    <text x="40" y="1160" class="phase-label">3 • IMPLEMENT &amp; VALIDATE</text>
+                    <line x1="600" y1="1110" x2="600" y2="1150" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <rect x="480" y="1150" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="600" y="1175" class="box-title" text-anchor="middle">Readiness Gate</text>
+                    <text x="600" y="1195" class="box-desc" text-anchor="middle">Access • Approvals • Backup</text>
+
+                    <line x1="600" y1="1220" x2="600" y2="1260" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <polygon points="600,1260 680,1310 600,1360 520,1310" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="600" y="1315" class="decision-text" text-anchor="middle">Ready?</text>
+
+                    <line x1="600" y1="1360" x2="600" y2="1400" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <rect x="480" y="1400" width="240" height="70" rx="8" fill="#e7f3ff" stroke="#4facfe" stroke-width="2"/>
+                    <text x="600" y="1425" class="box-title" text-anchor="middle">Implementation</text>
+                    <text x="600" y="1445" class="box-desc" text-anchor="middle">Procurement • Lab • Deploy • Test</text>
+
+                    <line x1="600" y1="1470" x2="600" y2="1510" stroke="#667eea" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <polygon points="600,1510 680,1560 600,1610 520,1560" fill="#fff3cd" stroke="#ffc107" stroke-width="2"/>
+                    <text x="600" y="1565" class="decision-text" text-anchor="middle">Criteria Met?</text>
+
+                    <!-- Phase 4 -->
+                    <text x="40" y="1660" class="phase-label">4 • TRANSITION &amp; IMPROVE</text>
+                    <line x1="600" y1="1610" x2="600" y2="1650" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <rect x="480" y="1650" width="240" height="70" rx="8" fill="#d4edda" stroke="#28a745" stroke-width="2"/>
+                    <text x="600" y="1675" class="box-title" text-anchor="middle">Operational Handover</text>
+                    <text x="600" y="1695" class="box-desc" text-anchor="middle">Documentation • Training • Support</text>
+
+                    <line x1="600" y1="1720" x2="600" y2="1760" stroke="#28a745" stroke-width="2" marker-end="url(#arrowhead)"/>
+                    <circle cx="600" cy="1800" r="30" fill="#28a745"/>
+                    <text x="600" y="1805" class="box-title" text-anchor="middle" fill="white">COMPLETE</text>
+                </svg>
+            </div>
+
+            <!-- FEATURES -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>✅ ITIL 4 Aligned</h3>
+                    <p>Four-phase service lifecycle with proven governance gates and decision points</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎯 Template-Based</h3>
+                    <p>Automatically select flowchart structure based on project type</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔐 Approval-First</h3>
+                    <p>Gates are explicit; flowchart shows where approvals are needed before proceeding</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚠️ Risk-Aware</h3>
+                    <p>Security/compliance checks and risk assessments tied directly to flowchart phases</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📋 Traceable</h3>
+                    <p>Milestone tracking with status, owners, and dependencies on flowchart gates</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📚 Well-Documented</h3>
+                    <p>51 markdown files, 12 core guides, and comprehensive examples</p>
+                </div>
+            </div>
+
+            <!-- CTA BUTTONS -->
+            <div class="cta-buttons">
+                <a href="#documentation" class="btn btn-primary">📚 View Documentation</a>
+                <a href="https://github.com/christopherwhull/project-flowchart" class="btn btn-secondary" target="_blank">🔗 GitHub Repository</a>
+            </div>
+
+            <!-- DOCUMENTATION -->
+            <div class="documentation-section" id="documentation">
+                <h3>📚 Core Documentation</h3>
+                <div class="doc-links">
+                    <a href="guide/design-approval-gate.md" class="doc-link">
+                        <h4>Design Approval Gates</h4>
+                        <p>Two-phase AIA → LLD design approval with examples</p>
+                    </a>
+                    <a href="guide/change-management-success-factors.md" class="doc-link">
+                        <h4>Change Management</h4>
+                        <p>Six success factors for project delivery</p>
+                    </a>
+                    <a href="guide/ITIL4-TERMINOLOGY-MAPPING.md" class="doc-link">
+                        <h4>ITIL 4 Mapping</h4>
+                        <p>How our framework aligns with ITIL 4 standards</p>
+                    </a>
+                    <a href="guide/flowchart-documentation-map.md" class="doc-link">
+                        <h4>Documentation Map</h4>
+                        <p>How docs map to flowchart phases</p>
+                    </a>
+                    <a href="guide/project-performance-targets.md" class="doc-link">
+                        <h4>Performance Targets</h4>
+                        <p>SLAs, metrics, and load testing scenarios</p>
+                    </a>
+                    <a href="TODO-NEXT-SESSION.md" class="doc-link">
+                        <h4>Next Session TODO</h4>
+                        <p>20 missing pages to create (75 hours estimated)</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Project Flowchart - ITIL 4 Governance Framework</strong></p>
+            <p>✓ 51 Markdown Files | ✓ 12 Core Guides | ✓ 3 Interactive Artifacts | ✓ Professional Flowcharts</p>
+            <p style="margin-top: 20px; font-size: 0.9em;">Created December 2026 | <a href="https://github.com/christopherwhull/project-flowchart" style="color: white; text-decoration: underline;">GitHub</a></p>
+        </div>
+    </div>
+</body>
+</html>
