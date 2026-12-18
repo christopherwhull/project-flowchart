@@ -9,7 +9,7 @@ Comprehensive framework for defining hard number project goals, capacity plannin
 ### Small Project (500-1000 Users)
 
 ```
-DAILY USERS & SESSIONS:
+DAILY USERS & SESSLIONS:
   Peak concurrent users (business hours): 150 users
   Average daily active users: 400 users
   Total registered users: 1,000 users
@@ -770,6 +770,186 @@ ANNUAL COMPREHENSIVE DISASTER RECOVERY TEST:
   - Application functionality verification
   - Performance under stress
   - Documentation update
+```
+
+---
+
+## Infrastructure Maintenance Windows & Planned Outages
+
+### Maintenance Schedules by Project Size
+
+```
+SMALL PROJECT:
+  Maintenance Window: Monthly, 2nd Saturday, 2-4 AM ET
+  Duration: 2 hours
+  Impact: Application unavailable
+  Notification: 1 week advance notice
+  Activities: DB maintenance, OS patches, app updates
+
+MEDIUM PROJECT:
+  Maintenance Window: Monthly, 3rd Saturday, 10 PM - 2 AM ET
+  Duration: 4 hours
+  Impact: Degraded service (using DR region)
+  Notification: 2 weeks + 48 hours advance
+  Process: Failover to DR → Update primary → Failback
+  Rollback: Automatic if primary not ready by 1 AM
+
+ENTERPRISE PROJECT:
+  Maintenance Windows: 2nd & 4th Saturday rotating across regions
+  Duration: 2-4 hours per region (zero downtime)
+  Impact: Zero downtime (failover active)
+  Notification: 3 weeks + 1 week advance
+  Automation: Regional load balancer marks region "maintenance"
+  Safety: Gradual traffic shift back after update
+```
+
+### Blackout Periods (NO MAINTENANCE)
+- Business hours: 9 AM - 6 PM ET on weekdays
+- Holidays and company events
+- Month-end (last 5 days)
+- Quarter-end (last 10 days)
+- Peak usage periods
+
+---
+
+## Unplanned Outages & Incident Response
+
+### Severity Classification & SLA
+
+```
+SEVERITY 1 (CRITICAL): Complete outage
+  SLA: Acknowledge 15 min, resolve 1 hour
+  Escalation: VP Infrastructure + CEO notification
+  Example: All web servers down, primary DB failure, network link down
+  Action: War room activation, automatic failover, all-hands response
+
+SEVERITY 2 (HIGH): 50%+ features unavailable
+  SLA: Acknowledge 30 min, resolve 4 hours
+  Escalation: Infrastructure Lead
+  Example: 1 of 3 regions down, database replica failure
+  Action: Incident response team, failover attempt
+
+SEVERITY 3 (MEDIUM): Minor degradation
+  SLA: Acknowledge 2 hours, resolve 8 hours
+  Example: One web server issue, slight latency increase
+
+SEVERITY 4 (LOW): Minimal impact
+  SLA: Next business day
+  Example: Monitoring alerts, small performance blip
+```
+
+### Emergency Response Timeline
+
+```
+T+0:    Outage detected (automated alerts)
+T+5:    Initial assessment & severity determination
+T+15:   Failover attempt (target: 70% resolved by this point)
+T+30:   Root cause analysis begins
+T+1h:   Escalation if unresolved
+T+4h:   Post-incident response begins
+T+24h:  Incident review meeting
+T+1w:   Preventive measures implemented
+```
+
+---
+
+## Emergency Security Patching & Vulnerability Response
+
+### Vulnerability Response Timeline
+
+```
+CRITICAL (CVSS 9.0+): Patch within 24 hours
+  Process: Emergency maintenance window, any day/time
+  Example: Zero-day RCE, active exploits
+  Steps:
+    1. Assess vulnerability (30 min)
+    2. Develop patch (1-2 hours)
+    3. Test patch (1-2 hours)
+    4. Emergency window scheduled (< 2 hours notice)
+    5. Deploy with zero-downtime deployment method
+    6. Monitor 24 hours post-patch
+
+HIGH (CVSS 7.0-8.9): Patch within 1 week
+  Process: Include in next monthly maintenance window
+  
+MEDIUM (CVSS 5.0-6.9): Patch within 1 month
+  
+LOW (CVSS < 5.0): Patch within 3 months
+```
+
+### Zero-Downtime Patching Techniques
+
+```
+1. Blue-Green Deployment (web servers)
+   - Patch 50% → test → route traffic → patch other 50%
+   - Downtime: 0 minutes
+   - Time: 15-30 minutes
+
+2. Canary Deployment (applications)
+   - Deploy to 1 server → 10% → 50% → 100%
+   - Downtime: 0 minutes
+   - Time: 1-2 hours
+
+3. Replication Failover (databases)
+   - Patch replica → test → promote to primary → patch old primary
+   - Downtime: 0 minutes
+   - Time: 2-3 hours
+
+4. Rolling Update (critical services)
+   - Update 1/3 → 1/3 → 1/3 of instances
+   - Downtime: 0 minutes
+   - Time: 1 hour per region
+```
+
+### Fast-Track Emergency Testing (1-2 hours)
+
+```
+Automated:
+  ✅ Syntax/static analysis (5 min)
+  ✅ Unit tests (10 min)
+  ✅ Integration tests (15 min)
+  ✅ Security scan (10 min)
+
+Manual:
+  ✅ Code review by 2 engineers (10 min)
+  ✅ Smoke tests - critical functionality (10 min)
+  ✅ Performance test (5 min)
+
+Total: 1-2 hours fast-track
+```
+
+### Patch Communication
+
+```
+BEFORE: T-120 min alert, T-30 min customer notice, T-5 min deploy
+DURING: Every 5 min status updates, realtime monitoring active
+AFTER: T+30 min all-clear, T+1h detailed summary, T+24h root cause
+```
+
+---
+
+## Maintenance Calendar Example
+
+```
+2024 MAINTENANCE SCHEDULE:
+
+Monthly Windows (All times ET):
+  Small:      Saturdays 2-4 AM
+  Medium:     Saturdays 10 PM - 2 AM
+  Enterprise: 2nd & 4th Saturday (each region rotates)
+
+NO MAINTENANCE (Blackout Periods):
+  - 9 AM - 6 PM weekdays
+  - Month-end: 25-EOM
+  - Quarter-end: 25-EOM + 7 days before
+  - Black Friday: Nov 24-27
+  - Holidays: Dec 20 - Jan 2
+  - Peak season: [Business defined]
+
+Quarterly Reviews:
+  - Success/failure rate of maintenance windows
+  - Customer feedback on notifications
+  - Disaster recovery test results
 ```
 
 ---
