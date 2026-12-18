@@ -4,6 +4,8 @@
 
 This guide defines testing phases, validation criteria, and sign-off procedures aligned with the ITIL 4 project flowchart.
 
+> **NEW:** See [Testing Milestones Framework (Comprehensive)](testing-milestones-framework.md) for detailed client-owned testing methodology with PM-driven execution tracking, 8 test types, templates, and sign-off procedures.
+
 ---
 
 ## 1. Testing Phases & Timeline
