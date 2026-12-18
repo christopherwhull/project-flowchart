@@ -68,7 +68,28 @@ Generate a Claude Doc with these sections:
 - Performance and security requirements
 - Disaster recovery / rollback strategy
 
-**C. Vendor/Manufacturer Selection** (for infrastructure projects)
+**C. Architecture & Design Development** (for complex/infrastructure projects)
+- **AIA (Application Integration Architecture):** 
+  - Which applications need to communicate?
+  - What are the data flows and integration points?
+  - How many platforms/environments? (on-prem, cloud, branch)
+  - Is AIA development needed? (100% timeline/cost factor)
+  - Who is responsible for app connectivity validation?
+
+- **LLD (Low Level Design):**
+  - Is detailed component specification required?
+  - Scope: Entire network vs. specific segment/component?
+  - Is LLD development needed? (80% timeline/cost factor)
+  - Configuration template reuse possible?
+
+- **Change Complexity Assessment:**
+  - Estimated number of changes: ?
+  - Number of supporting platforms affected: ?
+  - Complexity multiplier: Changes × Platforms (impacts timeline/cost)
+  - Are changes interdependent?
+  - Parallel or sequential implementation?
+
+**D. Vendor/Manufacturer Selection** (for infrastructure projects)
 - Required vendor categories (routers, switches, firewalls, load balancers, etc.)
 - Vendor evaluation criteria (cost, performance, support, compliance)
 - Preferred vendors and alternatives
@@ -76,7 +97,7 @@ Generate a Claude Doc with these sections:
 - Vendor lock-in risks and mitigation
 - Support and maintenance SLAs
 
-**D. Approval & Compliance Requirements**
+**E. Approval & Compliance Requirements**
 - Regulatory/compliance needs (HIPAA, SOC2, PCI-DSS, etc.)
 - Required approvals and sign-offs
 - Security review requirements
@@ -199,3 +220,21 @@ Include gate labels (e.g., "Design & security approved?" → Yes continues, No l
 - Include vendor lock-in assessment as part of the risk assessment
 - Emphasize that vendor selection is part of the "Govern & Design" phase and should be approved before moving to "Authorize Change"
 - For network modernization or infrastructure refresh projects, offer to create a vendor comparison spreadsheet alongside the project plan
+
+### For AIA/LLD Development:
+- **AIA (Application Integration Architecture):** Needed when multiple applications must communicate across different platforms (on-prem, cloud, branch). Increases timeline/cost by 100%.
+- **LLD (Low Level Design):** Needed for detailed component specifications. Increases timeline/cost by 80% vs. standard upgrade.
+- **Change Complexity:** Calculate as `Number of Changes × Number of Supporting Platforms`. This multiplies timeline and cost:
+  - 10 changes × 3 platforms = 30 complexity units
+  - 20 changes × 5 platforms = 100 complexity units
+  - Each unit adds ~0.5% to timeline and cost
+- Ask about:
+  - Are applications involved? (triggers AIA consideration)
+  - How many environments/platforms affected?
+  - How many individual network changes required?
+  - Are changes interdependent or independent?
+  - Can changes be done in parallel?
+- Reference the **Advanced Project Types** guide (`docs/networking/project-types-advanced.md`) for cost/timeline factors:
+  - Branch: 50% of full project
+  - DMZ/VPN: 80% of full project
+  - AIA/LLD: 85-100% of full project
