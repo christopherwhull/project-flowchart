@@ -37,6 +37,43 @@ This Claude skill helps teams establish clear project governance by generating:
 3. **Cloud Migration** — On-prem to cloud, infrastructure refactoring, multi-cloud strategies
 4. **Organizational Change** — Process redesign, tool rollout, training programs, compliance initiatives
 
+## Project Flowchart Visualization
+
+```
+START
+  ↓
+Authorize Project (Gate 0)
+  ↓
+Assess Services & Dependencies
+  ↓
+Design High-Level Solution (AIA) ← DESIGN GATE 1: AIA Approved
+  ↓
+Design Detailed Solution (LLD) ← DESIGN GATE 2: LLD Approved
+  ↓
+Create Change Request
+  ↓
+CAB Review & Authorization ← GATE 2: Change Authorization Approved
+  ↓
+Readiness Assessment
+  ↓
+Implement Approved Scope
+  ↓
+Run Acceptance Tests
+  ↓
+Operational Handover
+  ↓
+END: Project Complete
+```
+
+**[📊 Download Professional Flowchart (SVG)](docs/examples/ITIL4-DataCenter-Flowchart.svg)**
+
+This flowchart shows the complete ITIL 4-aligned project governance with:
+- 4 Major Phases with decision gates
+- Two-phase design approval (AIA → LLD)
+- Change Authorization before procurement
+- Readiness & acceptance checkpoints
+- Failure/rollback paths with feedback loops
+
 ## Usage
 
 Invoke the skill with a project description. For example:
