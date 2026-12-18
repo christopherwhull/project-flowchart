@@ -68,6 +68,8 @@ nav:
       - Organizational Change: templates/organizational-change.md
   - Networking:
       - Networking Projects: networking/overview.md
+      - Network Skills Framework: networking/skills-framework.md
+      - Skills & Project Flowchart: networking/skills-and-flowchart.md
       - Vendor Selection Guide: networking/vendor-selection.md
       - Device Categories: networking/device-categories.md
       - Vendor Comparison: networking/vendor-comparison.md
