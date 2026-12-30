@@ -209,7 +209,7 @@ This example walks through an end-to-end enterprise workload migration from an o
 - **Change:** Submit CRQ with step-by-step cutover runbook, pre-checks (`show ip bgp summary`, TGW route propagation), and explicit backout steps (restore on-prem DNS/GTM weights and withdraw/deprioritize AWS prefixes).
 - **Gate:** CAB approval and scheduled maintenance window.
 
-### 4. Cutover & Validation
+### 4. Cutover & Functional Testing &amp; Validation
 - **Cutover:** Execute DNS/F5 GTM traffic shift from on-prem to AWS ALB/NLB targets.
-- **Validation:** Confirm active sessions, TLS handshake integrity, CloudWatch/Flow Logs, and application smoke tests.
+- **Functional Testing &amp; Validation:** Confirm active sessions, TLS handshake integrity, CloudWatch/Flow Logs, and application smoke tests.
 - **Closure:** Decommission legacy on-prem VIPs/rules after soak period, update IPAM/CMDB, and complete operational handover.

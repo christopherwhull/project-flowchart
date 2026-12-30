@@ -16,7 +16,7 @@ A complete example of planning, procuring, racking, configuring, and validating 
 <div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;">
   <svg viewBox="0 0 960 324" width="100%" style="max-width:960px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
     <text x="16" y="24" fill="#4ea1ff" font-size="14" font-weight="700">12-Week Rack &amp; Stack Implementation Timeline</text>
-    <text x="16" y="42" fill="#94a3b8" font-size="11">Site Assessment · Structured Wiring &amp; Power · Measure Consumption · Final Rack &amp; Stack · NPM Onboarding · Validation &amp; Handover</text>
+    <text x="16" y="42" fill="#94a3b8" font-size="11">Site Assessment · Structured Wiring &amp; Power · Measure Consumption · Final Rack &amp; Stack · NPM Onboarding · Functional Testing &amp; Validation &amp; Handover</text>
     <line x1="210" y1="62" x2="940" y2="62" stroke="#1e293b" stroke-width="1"/>
     <text x="210" y="56" fill="#94a3b8" font-size="10">W1</text>
     <text x="392" y="56" fill="#94a3b8" font-size="10">W3</text>
@@ -160,7 +160,7 @@ A complete example of planning, procuring, racking, configuring, and validating 
 
     <rect x="1126" y="96" width="96" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="1174" y="118" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">L1/L2</text>
-    <text x="1174" y="131" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Validation</text>
+    <text x="1174" y="131" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Functional Testing &amp; Validation</text>
     <text x="1174" y="145" text-anchor="middle" fill="#94a3b8" font-size="7.5">Optics &amp; CDP/LLDP</text>
     <line x1="1222" y1="126" x2="1244" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
 
@@ -275,7 +275,7 @@ A complete example of planning, procuring, racking, configuring, and validating 
 - Disk I/O testing
 - Thermal monitoring and validation
 
-**Validation Testing**
+**Functional Testing &amp; Validation Testing**
 - Application deployment and testing
 - Network performance testing
 - Security scanning (vulnerability assessment)
@@ -308,7 +308,7 @@ A complete example of planning, procuring, racking, configuring, and validating 
 3. **Burn-in Testing**: 72-hour stress testing catches 80% of early hardware failures
 4. **Team Coordination**: Facilities, Network, and Systems teams must stay aligned
 5. **Documentation**: As-built docs created during deployment, not after
-6. **Testing Protocol**: Validation before handover prevents production incidents
+6. **Testing Protocol**: Functional Testing &amp; Validation before handover prevents production incidents
 
 ## Common Risks & Mitigations
 

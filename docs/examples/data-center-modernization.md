@@ -35,8 +35,8 @@ Current data center network is reaching capacity and running outdated equipment.
 - **VP Infrastructure** — Executive Sponsor
 - **Network Architecture Team** — Design Lead
 - **Security Team** — Security Approval
-- **Cloud Operations** — End User Validation
-- **Application Teams** — Integration Validation
+- **Cloud Operations** — End User Functional Testing &amp; Validation
+- **Application Teams** — Integration Functional Testing &amp; Validation
 
 ---
 
@@ -408,9 +408,9 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
 
   <line x1="546" y1="106" x2="578" y2="106" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-c1)"/>
 
-  <!-- 4. Validation -->
+  <!-- 4. Functional Testing &amp; Validation -->
   <rect x="582" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
-  <text x="657" y="101" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">Validation</text>
+  <text x="657" y="101" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">Functional Testing &amp; Validation</text>
   <text x="657" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">&lt;1ms Latency &amp; UAT</text>
 
   <line x1="732" y1="106" x2="764" y2="106" stroke="#38d9a9" stroke-width="1.8" marker-end="url(#arr-c2)"/>
@@ -628,7 +628,7 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
 - Performance baseline establishment
 - Pilot acceptance testing
 
-### Weeks 12-16: Production Build & Validation
+### Weeks 12-16: Production Build & Functional Testing &amp; Validation
 - Production build execution (parallel with pilot support)
 - Integration testing (on-prem ↔ AWS)
 - Acceptance testing completion
@@ -648,7 +648,7 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
 
 ✅ **Early AIA Assessment** — Start application integration architecture review in Week 1  
 ✅ **Vendor Engagement** — Establish vendor TAM relationships and support contracts  
-✅ **Pilot Validation** — Use pilot to verify design and catch issues before production  
+✅ **Pilot Functional Testing &amp; Validation** — Use pilot to verify design and catch issues before production  
 ✅ **Team Preparation** — Complete training before production build phase  
 ✅ **Communication** — Weekly stakeholder updates and risk reviews  
 ✅ **Documentation** — Maintain runbooks and architecture diagrams throughout  

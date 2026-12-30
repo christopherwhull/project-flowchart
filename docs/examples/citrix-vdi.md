@@ -127,7 +127,7 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     </div>
     <div style="display:flex;gap:12px;font-size:11px;color:#cbd5e1;">
       <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#4ea1ff;margin-right:4px;"></span>Planning &amp; Design</span>
-      <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#38d9a9;margin-right:4px;"></span>Build &amp; Validation</span>
+      <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#38d9a9;margin-right:4px;"></span>Build &amp; Functional Testing &amp; Validation</span>
       <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#ffd43b;margin-right:4px;"></span>Gates &amp; Cutover</span>
     </div>
   </div>
@@ -158,7 +158,7 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <text x="16" y="192" fill="#e2e8f0" font-size="12" font-weight="600">Citrix &amp; Net</text>
     <text x="16" y="208" fill="#94a3b8" font-size="11">F5 / FW / Testing</text>
     <rect x="328" y="174" width="236" height="34" rx="6" fill="#38d9a9" fill-opacity="0.22" stroke="#38d9a9" stroke-width="1.5" />
-    <text x="446" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">StoreFront / VDA + F5 &amp; FW Validation</text>
+    <text x="446" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">StoreFront / VDA + F5 &amp; FW Functional Testing &amp; Validation</text>
     <rect x="570" y="174" width="84" height="34" rx="6" fill="#38d9a9" fill-opacity="0.32" stroke="#38d9a9" stroke-width="1.5" />
     <text x="612" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">Testing</text>
     <!-- Track 4 -->
@@ -189,7 +189,7 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
 
 ### Phase 3: Phased Rollout (Weeks 10-15)
 - Wave 1 (200-300 users): Initial rollout, monitor performance, Help Desk support
-- Wave 1 Validation: Infrastructure stable, Help Desk confident
+- Wave 1 Functional Testing &amp; Validation: Infrastructure stable, Help Desk confident
 - Wave 2 (500+ users): Broader rollout, scale infrastructure
 - Wave 2 Completion: Full migration, infrastructure scaled, legacy desktops decommissioned
 

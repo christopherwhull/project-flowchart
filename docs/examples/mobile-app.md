@@ -209,7 +209,7 @@ This example illustrates an end-to-end mobile application release (new API versi
 - **Pre-Checks:** Run `openssl s_client` / `curl` against staged VIPs to confirm certificate chain, ALPN, and expected API status codes.
 - **Gate:** CAB approval with canary/blue-green rollback criteria (instant pool/ratio revert).
 
-### 4. Cutover & Validation
+### 4. Cutover & Functional Testing &amp; Validation
 - **Cutover:** Enable canary traffic (e.g., 5% -> 25% -> 100%) via CDN origin weighting or F5 traffic-splitting iRule.
-- **Validation:** Monitor F5 pool member health, SNAT port utilization, CDN cache hit ratio, TLS handshake error rates, and mobile API p95 latency / 5xx rates.
+- **Functional Testing &amp; Validation:** Monitor F5 pool member health, SNAT port utilization, CDN cache hit ratio, TLS handshake error rates, and mobile API p95 latency / 5xx rates.
 - **Closure:** Lock in production configuration, archive pre/post-change snapshots, and hand over monitoring dashboards to Operations.

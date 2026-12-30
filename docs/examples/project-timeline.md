@@ -324,14 +324,14 @@ The correct approach:
 
 **What Happens**
 - Burn-in testing completed (72 hours)
-- Validation testing passed
+- Functional Testing &amp; Validation testing passed
 - Operations team trained
 
 **Documentation Deliverables**
 1. **Test Results &amp; Reports** (Week 11-12)
    - Burn-in test logs (temperature, CPU, memory, disk)
    - Performance baseline measurements
-   - Validation test results (network, application, security)
+   - Functional Testing &amp; Validation test results (network, application, security)
    - Any issues found and resolved
 
 2. **Operations Runbooks** (Week 12)
@@ -415,7 +415,7 @@ The correct approach:
 ### Phase 4: Test &amp; Handover
 - [ ] Burn-in Test Results
 - [ ] Performance Baseline Report
-- [ ] Validation Test Results
+- [ ] Functional Testing &amp; Validation Test Results
 - [ ] Operations Runbooks
 - [ ] Monitoring Setup Guide
 - [ ] Training Materials
