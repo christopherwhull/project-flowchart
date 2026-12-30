@@ -112,21 +112,20 @@ nav:
       - WiFi Assessment Questionnaire: networking/WiFi-Assessment-Questionnaire.md
       - Guest Portal & ISP Guide: networking/Guest-Portal-ISP-Guide.md
   - Examples:
-      - SVG Cutsheet (All Charts): examples/svg-cutsheet.md
-      - RFP/RFQ to Handoff: examples/rfp-to-handoff.md
       - Audit Comparison Timeline: examples/audit-comparison-timeline.md
-      - Data Center Modernization: examples/data-center-modernization.md
-      - Rack and Stack Implementation: examples/rack-and-stack.md
-      - Citrix VDI Rollout: examples/citrix-vdi.md
-      - Project Timeline: examples/project-timeline.md
-      - Project Timeline Chart: examples/timeline-chart.md
-      - Bill of Materials & Procurement: examples/procurement-bom.md
-      - Citrix VDI Rollout: examples/citrix-vdi.md
-      # TODO: Missing pages - added to TODO-NEXT-SESSION.md
       - AWS Migration: examples/aws-migration.md
-      - Mobile App Release: examples/mobile-app.md
+      - Bill of Materials & Procurement: examples/procurement-bom.md
       - Capacity Report: examples/capacity-report.md
+      - Citrix VDI Rollout: examples/citrix-vdi.md
+      - Citrix VDI Rollout: examples/citrix-vdi.md
+      - Data Center Modernization: examples/data-center-modernization.md
+      - Mobile App Release: examples/mobile-app.md
       - Project Checklist: examples/project-checklist.md
+      - Project Timeline Chart: examples/timeline-chart.md
+      - Project Timeline: examples/project-timeline.md
+      - Rack and Stack Implementation: examples/rack-and-stack.md
+      - RFP/RFQ to Handoff: examples/rfp-to-handoff.md
+      - SVG Cutsheet (All Charts): examples/svg-cutsheet.md
   - Reference:
       - ITIL 4 Framework: reference/itil-framework.md
       - Glossary: reference/glossary.md
