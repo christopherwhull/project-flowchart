@@ -25,7 +25,7 @@ flowchart TD
 ## Phase Breakdown
 
 ### 1. Initiation & Intake
-- **Inputs:** Completed [PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md](../../PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md) with on-prem source subnets, target AWS region/account, and latency/throughput SLAs.
+- **Inputs:** Completed [PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md](../guide/PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md) with on-prem source subnets, target AWS region/account, and latency/throughput SLAs.
 - **Gate:** Confirm no IP overlap with existing corporate/AWS CIDRs and assign risk tier (typically Moderate–High for hybrid WAN changes).
 
 ### 2. Design & Planning (AIA / LLD)

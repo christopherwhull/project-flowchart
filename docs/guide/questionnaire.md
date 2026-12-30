@@ -2,7 +2,7 @@
 
 The project intake questionnaire is the single source of truth for translating a business or PM request into an executable, 4-phase ITIL network engineering workflow.
 
-For the full fillable handoff template, see [PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md](../../PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md).
+For the full fillable handoff template, see [PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md](PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md).
 
 ## Mapping to the 4 ITIL Phases
 
