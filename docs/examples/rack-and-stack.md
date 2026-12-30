@@ -282,13 +282,13 @@ A complete example of planning, procuring, racking, configuring, and validating 
 - Backup/restore testing
 - DR failover testing
 
-**Monitoring, Inventory & NPM Onboarding (Before Data Center Sign-off)**
+**Monitoring, Inventory & NPM Onboarding (Before DC Sign-off (Enterprise Testing Approval &amp; Release to Prod))**
 - Onboard devices into **SolarWinds NPM** (SNMPv3 polling, interface/CPU/memory/hardware health)
 - Update **CMDB** / DCIM with serial numbers, asset tags, management IPs, and rack U-positions
 - Enable **NetFlow / IPFIX** export and **Syslog** forwarding to central collectors
 - Configure **Alerts** (interface down, BGP/OSPF neighbor flap, PSU/fan/optical DOM thresholds) and verify test traps
 
-**Gate 4: Testing Completion & Data Center Sign-off**
+**Gate 4: Testing Completion & DC Sign-off (Enterprise Testing Approval &amp; Release to Prod)**
 - All tests passed without critical failures
 - Performance meets requirements
 - No unresolved issues
