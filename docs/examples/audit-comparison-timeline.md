@@ -215,7 +215,7 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <rect x="442" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Automated Diff</text>
     <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">&amp; Project Owner</text>
-    <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">Testing Signoff</text>
+    <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5" font-size="8.5">Testing</text>
     <line x1="566" y1="126" x2="588" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-aud)"/>
     <!-- Gate 2: CAB -->
     <polygon points="626,90 662,126 626,162 590,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>

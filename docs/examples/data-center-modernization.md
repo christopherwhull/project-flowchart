@@ -157,8 +157,8 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <text x="676" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Cancel Cutover</text>
     <!-- Project Owner Testing Signoff -->
     <polygon points="792,88 832,126 792,164 752,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="792" y="118" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Project Owner</text>
-    <text x="792" y="131" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Testing Signoff</text>
+    <text x="792" y="118" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700" font-size="9">PO Signoff</text>
+    <text x="792" y="131" text-anchor="middle" fill="#e2e8f0" font-size="8.5" font-size="8.5">Testing</text>
     <line x1="832" y1="126" x2="876" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-dc)"/>
     <text x="854" y="118" text-anchor="middle" fill="#38d9a9" font-size="8.5">Approve</text>
     <path d="M 792 88 L 792 58 L 580 58 L 580 93" fill="none" stroke="#ffd43b" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arr-y-dc)"/>

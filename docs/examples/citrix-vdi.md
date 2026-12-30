@@ -74,7 +74,7 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <rect x="442" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Golden Image &amp;</text>
     <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">Pilot UAT &amp; PO</text>
-    <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">Testing Signoff</text>
+    <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5" font-size="8.5">Testing</text>
     <line x1="566" y1="126" x2="588" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-vdi)"/>
     <!-- Gate 2: CAB -->
     <polygon points="626,90 662,126 626,162 590,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
@@ -157,8 +157,8 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <text x="16" y="252" fill="#e2e8f0" font-size="12" font-weight="600">Signoff, CAB</text>
     <text x="16" y="268" fill="#94a3b8" font-size="11">&amp; Pilot Cutover</text>
     <rect x="600" y="234" width="118" height="34" rx="6" fill="#ffd43b" fill-opacity="0.22" stroke="#ffd43b" stroke-width="1.5" />
-    <text x="659" y="248" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Project Owner</text>
-    <text x="659" y="261" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Testing Signoff</text>
+    <text x="659" y="248" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle" font-size="9">PO Signoff</text>
+    <text x="659" y="261" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle" font-size="8.5">Testing</text>
     <rect x="724" y="234" width="98" height="34" rx="6" fill="#ffd43b" fill-opacity="0.32" stroke="#ffd43b" stroke-width="1.5" />
     <text x="773" y="248" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Gate 2 CAB &amp;</text>
     <text x="773" y="261" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Pilot Cutover</text>
