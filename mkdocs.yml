@@ -61,6 +61,7 @@ nav:
       - Governance Checklist (Master): guide/GOVERNANCE-CHECKLIST-MASTER.md
       - Risk Management Guide: guide/RISK-MANAGEMENT-GUIDE.md
       - Stakeholder Engagement Plan: guide/STAKEHOLDER-ENGAGEMENT-PLAN.md
+      - PM-to-Engineering Handoff Questionnaire: guide/PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md
   - Project Templates:
       - Rack Build: templates/rack-build.md
       - Data Center Redo: templates/data-center-redo.md
