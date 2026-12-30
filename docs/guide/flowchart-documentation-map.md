@@ -77,7 +77,7 @@ Establish clear requirements, design the solution architecture, and obtain stake
   - Gate 1 auto-reject conditions
 - [AIA Skill Set Development](../networking/aia-skill-set.md) - Team composition and deliverables for AIA
 - [Performance Targets & Metrics](./project-performance-targets.md) - Reference SLA targets and architecture patterns
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md) - How teams review and approve AIA
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md) - How teams review and approve AIA
 
 **Key Decision:** Does the high-level architecture align with business requirements and constraints?
 - ✅ YES → Proceed to Detailed Design (LLD)
@@ -100,16 +100,16 @@ Establish clear requirements, design the solution architecture, and obtain stake
   - Gate 2 approval criteria
   - Gate 2 auto-reject conditions
 - [LLD Skill Set Development](../networking/lld-skill-set.md) - Team composition and deliverables for LLD
-- [Infrastructure Tier Configuration Guide](../../../TIER_CONFIGURATION_GUIDE.md) - Reference specific configurations (F5, database, TLS, caching) by tier
+- [Infrastructure Tier Configuration Guide](TIER_CONFIGURATION_GUIDE.md) - Reference specific configurations (F5, database, TLS, caching) by tier
 - [Performance Targets & Metrics](./project-performance-targets.md) - Reference performance targets and load testing scenarios
-- [Procurement & Deployment Delays Guide](../../../Procurement-Deployment-Delays.md) - Timeline management and contingency planning
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md) - Multi-team approval process
+- [Procurement & Deployment Delays Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md) - Timeline management and contingency planning
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md) - Multi-team approval process
 
 **Deliverables Required:**
 - ✓ Detailed component design (network diagram, IPs, hostnames, models)
 - ✓ Bill of Materials (BOM) with costs
 - ✓ Resource and personnel plan
-- ✓ Detailed timeline with contingency (reference [Procurement Guide](../../../Procurement-Deployment-Delays.md))
+- ✓ Detailed timeline with contingency (reference [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md))
 - ✓ Testing procedures (reference [Load Testing](./project-performance-targets.md#load-testing-scenarios) and [DR Testing](./project-performance-targets.md#disaster-recovery-testing))
 - ✓ Rollback strategy
 - ✓ All stakeholder approvals and sign-offs
@@ -138,18 +138,18 @@ Plan the implementation work, obtain change approvals, and align all teams befor
 **Change Planning & Approval**
 
 📋 **What Happens:**
-- Procurement team schedules vendor orders (lead times from [Procurement Guide](../../../Procurement-Deployment-Delays.md))
+- Procurement team schedules vendor orders (lead times from [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md))
 - Cross-functional teams (LB/Firewall, Application, Server, Security) review implementation plan
 - Change Advisory Board (CAB) approves the change request
 - Resource allocation and team responsibilities confirmed
 
 📄 **Supporting Documentation:**
-- [Procurement & Deployment Delays Guide](../../../Procurement-Deployment-Delays.md)
+- [Procurement & Deployment Delays Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md)
   - 6-phase deployment cycle
   - Delay cascade analysis
   - Timeline management
   - Cost impact calculation
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md)
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md)
   - Change management workflows
   - Multi-team coordination during planning
   - Conflict resolution
@@ -186,7 +186,7 @@ Execute the implementation, validate the solution meets requirements, and prepar
 **Step 1: Procurement & Delivery**
 
 📄 **Supporting Documentation:**
-- [Procurement & Deployment Delays Guide](../../../Procurement-Deployment-Delays.md)
+- [Procurement & Deployment Delays Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md)
   - Delivery tracking procedures
   - Receiving and inspection procedures
   - Delay mitigation if delivery slips
@@ -201,12 +201,12 @@ Execute the implementation, validate the solution meets requirements, and prepar
 
 📋 **What Happens:**
 - Build test environment matching production topology (from LLD)
-- Configure each component to spec (reference [Tier Configuration Guide](../../../TIER_CONFIGURATION_GUIDE.md))
+- Configure each component to spec (reference [Tier Configuration Guide](TIER_CONFIGURATION_GUIDE.md))
 - Validate individual components work as designed
 - Document any design adjustments needed
 
 📄 **Supporting Documentation:**
-- [Infrastructure Tier Configuration Guide](../../../TIER_CONFIGURATION_GUIDE.md)
+- [Infrastructure Tier Configuration Guide](TIER_CONFIGURATION_GUIDE.md)
   - F5 Load Balancer configurations (health checks, session affinity)
   - Database connection pooling setup
   - TLS/Certificate configuration
@@ -242,7 +242,7 @@ Execute the implementation, validate the solution meets requirements, and prepar
   - Performance baselines for each tier (Small/Medium/Enterprise)
   - Acceptance criteria thresholds
   - Success metrics
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md)
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md)
   - Multi-team testing coordination
   - Incident response during testing
   - Sign-offs by each team
@@ -275,7 +275,7 @@ Execute the implementation, validate the solution meets requirements, and prepar
 - [Performance Targets & Metrics](./project-performance-targets.md)
   - RTO and RPO targets by tier
   - Disaster recovery success criteria
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md)
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md)
   - Multi-team coordination during DR testing
 
 **Outcomes:**
@@ -313,7 +313,7 @@ Hand off to operations, establish ongoing support, and optimize performance base
 
 📄 **Supporting Documentation:**
 - [Design Approval Gate: Post-Implementation](./design-approval-gate.md) - Reference implementation procedures and handoff requirements
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md)
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md)
   - Operational procedures and checklists
   - Escalation procedures
   - On-call responsibilities
@@ -345,7 +345,7 @@ Hand off to operations, establish ongoing support, and optimize performance base
   - Vulnerability response timelines (CVSS-based)
   - Emergency patching procedures
   - Zero-downtime deployment techniques
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md)
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md)
   - Multi-team coordination during maintenance
 
 **Outcomes:**
@@ -369,7 +369,7 @@ Hand off to operations, establish ongoing support, and optimize performance base
   - Performance baselines and targets
   - Monitoring metrics and thresholds
   - Capacity planning decision trees
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md)
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md)
   - Performance collaboration procedures
   - Optimization workflow
   - Root cause analysis for performance issues
@@ -396,12 +396,12 @@ Hand off to operations, establish ongoing support, and optimize performance base
 ### Infrastructure Planning for Specific Technologies
 
 **Wireless Infrastructure (Multi-Branch Deployment)**
-- [WiFi Infrastructure Assessment Questionnaire](../../../WiFi-Assessment-Questionnaire.md)
+- [WiFi Infrastructure Assessment Questionnaire](../networking/WiFi-Assessment-Questionnaire.md)
   - 13-section questionnaire with automated scoring
   - AP capacity calculator
   - Budget estimation tool
   - Used BEFORE design phase to establish requirements
-- [Wireless WAP Deployment Guide](../../../Wireless-WAP-Deployment-Guide.md)
+- [Wireless WAP Deployment Guide](../networking/Wireless-WAP-Deployment-Guide.md)
   - Site survey procedures (mobile app-based: Ekahau Eye, WiFi Sweet Spots)
   - Contractor coordination and man lift scheduling
   - Multi-branch rollout scheduling
@@ -415,7 +415,7 @@ Hand off to operations, establish ongoing support, and optimize performance base
 ---
 
 **Guest Services & Network Failover**
-- [Guest Portal Testing & ISP Failover Guide](../../../Guest-Portal-ISP-Guide.md)
+- [Guest Portal Testing & ISP Failover Guide](../networking/Guest-Portal-ISP-Guide.md)
   - Guest portal testing procedures
   - ISP selection questionnaire
   - Failover configuration options
@@ -436,19 +436,19 @@ Hand off to operations, establish ongoing support, and optimize performance base
 | **PHASE 1: GOVERN & DESIGN** | | |
 | Govern & Design | Gate 0: Requirements | [Project Questionnaire](./project-planning.md), [Performance Targets](./project-performance-targets.md) |
 | | Design Gate 1: AIA | [Design Approval Gate - AIA](./design-approval-gate.md#gate-1), [AIA Skill Set](../networking/aia-skill-set.md), [Performance Targets](./project-performance-targets.md) |
-| | Design Gate 2: LLD | [Design Approval Gate - LLD](./design-approval-gate.md#gate-2), [LLD Skill Set](../networking/lld-skill-set.md), [Tier Configuration](../../../TIER_CONFIGURATION_GUIDE.md), [Procurement Guide](../../../Procurement-Deployment-Delays.md) |
+| | Design Gate 2: LLD | [Design Approval Gate - LLD](./design-approval-gate.md#gate-2), [LLD Skill Set](../networking/lld-skill-set.md), [Tier Configuration](TIER_CONFIGURATION_GUIDE.md), [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md) |
 | | Gate 1: Design Complete | All design documentation approved |
 | **PHASE 2: AUTHORIZE CHANGE** | | |
-| Authorize Change | Planning & Approval | [Procurement Guide](../../../Procurement-Deployment-Delays.md), [Cross-Team Coordination](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md), [Performance Targets](./project-performance-targets.md) |
+| Authorize Change | Planning & Approval | [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md), [Cross-Team Coordination](CROSS-TEAM-COORDINATION-GUIDE.md), [Performance Targets](./project-performance-targets.md) |
 | | Gate 2: Change Authorized | All approvals obtained |
 | **PHASE 3: IMPLEMENT & VALIDATE** | | |
-| Implement & Validate | Step 1: Procurement | [Procurement Guide](../../../Procurement-Deployment-Delays.md) |
-| | Step 2: Lab Setup | [Tier Configuration](../../../TIER_CONFIGURATION_GUIDE.md) |
-| | Step 3: Staged Deployment | [Load Testing Scenarios](./project-performance-targets.md#load-testing-scenarios), [Performance Targets](./project-performance-targets.md), [Cross-Team Coordination](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md) |
+| Implement & Validate | Step 1: Procurement | [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md) |
+| | Step 2: Lab Setup | [Tier Configuration](TIER_CONFIGURATION_GUIDE.md) |
+| | Step 3: Staged Deployment | [Load Testing Scenarios](./project-performance-targets.md#load-testing-scenarios), [Performance Targets](./project-performance-targets.md), [Cross-Team Coordination](CROSS-TEAM-COORDINATION-GUIDE.md) |
 | | Step 4: DR Testing | [DR Testing Procedures](./project-performance-targets.md#disaster-recovery-testing), [Performance Targets](./project-performance-targets.md) |
 | | Gate 3: Implementation Complete | All validation passed |
 | **PHASE 4: TRANSITION & IMPROVE** | | |
-| Transition & Improve | Step 1: Operational Handoff | [Cross-Team Coordination](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md) |
+| Transition & Improve | Step 1: Operational Handoff | [Cross-Team Coordination](CROSS-TEAM-COORDINATION-GUIDE.md) |
 | | Step 2: Maintenance Windows | [Maintenance Procedures](./project-performance-targets.md#infrastructure-maintenance-windows--planned-outages), [Security Patching](./project-performance-targets.md#emergency-security-patching--vulnerability-response) |
 | | Step 3: Performance Optimization | [Performance Targets](./project-performance-targets.md) |
 | | Gate 4: Project Close-Out | All procedures documented and operating |

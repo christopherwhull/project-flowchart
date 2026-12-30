@@ -243,7 +243,7 @@ Plans fail. What matters is how quickly you detect failure and decide what to do
 | Performance degradation post-go-live | Optimize or revert? | Operations + Infrastructure | Optimization plan or rollback? |
 
 **Contingency Budget:**
-- Include 10-15% contingency in timeline (reference [Procurement Guide](../../../Procurement-Deployment-Delays.md))
+- Include 10-15% contingency in timeline (reference [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md))
 - Include 10-15% contingency in budget (extra funds for expediting/fixing)
 - Document what contingency budget is for (surprises, escalation, fixes)
 - Get approval on contingency usage authority (who can approve using it)
@@ -433,5 +433,5 @@ Projects succeed not because everything goes perfectly—they succeed because wh
 - [Project Flowchart](./phase-mapping-guide.md)
 - [Design Approval Gates](./design-approval-gate.md)
 - [Flowchart Documentation Map](./flowchart-documentation-map.md)
-- [Cross-Team Coordination Guide](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md)
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md)
 - [Performance Targets](./project-performance-targets.md)

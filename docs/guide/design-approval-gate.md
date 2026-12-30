@@ -104,7 +104,7 @@ The Design Approval Gates ensure that:
 **Timeline Estimate**
 - Overall project phases (AIA → LLD → Procurement → Implementation → Testing)
 - Rough estimates (weeks/months, not detailed schedule)
-- Reference to [Procurement & Deployment Delays](../../../Procurement-Deployment-Delays.md) for timeline factors
+- Reference to [Procurement & Deployment Delays](PROCUREMENT-DEPLOYMENT-GUIDE.md) for timeline factors
 
 **Recommendation for LLD Scope**
 - Which components need detailed design?
@@ -180,7 +180,7 @@ The Design Approval Gates ensure that:
 - Failover and redundancy strategy (detailed procedures)
 - Security architecture (access control lists, encryption, monitoring)
 - Configuration details for each component type
-- Reference to [Infrastructure Tier Configuration](../../../TIER_CONFIGURATION_GUIDE.md) for specific configs
+- Reference to [Infrastructure Tier Configuration](TIER_CONFIGURATION_GUIDE.md) for specific configs
 
 **Bill of Materials (BOM)**
 - Hardware: specific model, quantity, cost per unit, total cost
@@ -199,7 +199,7 @@ The Design Approval Gates ensure that:
   - Staged deployment (dev → stg → prod)
   - Cutover & validation
   - Optimization & handoff
-- Reference: [Procurement & Deployment Delays](../../../Procurement-Deployment-Delays.md) for timeline management
+- Reference: [Procurement & Deployment Delays](PROCUREMENT-DEPLOYMENT-GUIDE.md) for timeline management
 
 **Comprehensive Risk Assessment**
 - Identified risks (technical, schedule, budget, resource, compliance)
@@ -341,7 +341,7 @@ PROCUREMENT & IMPLEMENTATION PHASE
    - Timeline doesn't include adequate testing (minimum 20% of implementation time)
    - Resource count insufficient for scope (reference staffing models)
    - Budget missing contingency (minimum 10-15%)
-   - No procurement time included (see [Procurement Guide](../../../Procurement-Deployment-Delays.md))
+   - No procurement time included (see [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md))
    - Delivery timeline violates procurement lead times for critical components
 
 3. **Incomplete Testing Plan:**
@@ -723,7 +723,7 @@ Phase 4: TRANSITION & IMPROVE
 - Designer overestimates team capability
 - Results in: missed deadlines, rushed testing, production issues
 
-✅ **DO:** Add 20-30% contingency, include procurement time (see [Procurement Guide](../../../Procurement-Deployment-Delays.md))
+✅ **DO:** Add 20-30% contingency, include procurement time (see [Procurement Guide](PROCUREMENT-DEPLOYMENT-GUIDE.md))
 
 ❌ **Missing Risk Mitigation**
 - "We'll deal with failures if they happen"
@@ -736,24 +736,24 @@ Phase 4: TRANSITION & IMPROVE
 ## Related Documentation
 
 - [Project Performance Targets](./project-performance-targets.md) — Performance metrics and SLA definitions to reference in design
-- [Infrastructure Tier Configuration](../../../TIER_CONFIGURATION_GUIDE.md) — Specific configurations for dev/stg/prod
+- [Infrastructure Tier Configuration](TIER_CONFIGURATION_GUIDE.md) — Specific configurations for dev/stg/prod
 - [Load Testing Scenarios](./project-performance-targets.md#load-testing-scenarios) — Must be in design testing plan
 - [DR Testing Procedures](./project-performance-targets.md#disaster-recovery-testing) — Must be in design testing plan
-- [Procurement & Deployment Delays](../../../Procurement-Deployment-Delays.md) — Must be referenced in timeline
-- [Cross-Team Coordination](../../../docs/CROSS-TEAM-COORDINATION-GUIDE.md) — Multi-team coordination during design review
+- [Procurement & Deployment Delays](PROCUREMENT-DEPLOYMENT-GUIDE.md) — Must be referenced in timeline
+- [Cross-Team Coordination](CROSS-TEAM-COORDINATION-GUIDE.md) — Multi-team coordination during design review
 
 ---
 
 ## Templates
 
 ### Request for Design Template
-[Download RFD Template](./templates/request-for-design-template.docx)
+[Infrastructure Deployment Template](../templates/infrastructure-deployment.md)
 
 ### Design Response Template
-[Download DR Template](./templates/design-response-template.docx)
+[Infrastructure Deployment Template](../templates/infrastructure-deployment.md)
 
 ### Design Review Checklist
-[Download Checklist](./templates/design-review-checklist.xlsx)
+[Project Checklist Example](../examples/project-checklist.md)
 
 ---
 

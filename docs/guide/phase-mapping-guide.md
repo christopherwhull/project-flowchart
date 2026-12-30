@@ -12,7 +12,7 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  ├─ Project Questionnaire & Planning                           │
-│  │  └─ [SKILL.md](../SKILL.md) — Project intake & planning    │
+│  │  └─ [Project Planning](project-planning.md) — Project intake & planning    │
 │  │                                                              │
 │  ├─ Architecture & Design Development                          │
 │  │  ├─ [LLD Skill Set](lld-skill-set.md)                      │
@@ -233,7 +233,7 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 ## Quick Reference by Document
 
 ### **Project Management & Planning**
-- [SKILL.md](../SKILL.md) — **Phase 1** (Govern & Design) — Project questionnaire and framework
+- [Project Planning](project-planning.md) — **Phase 1** (Govern & Design) — Project questionnaire and framework
 - [Critical Path Analysis](critical-path-analysis-draft.md) — **Phase 1-4** — Timeline, resources, budget
 
 ### **Architecture & Design**
@@ -279,4 +279,4 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 
 - [Project Flowchart ITIL 4 Framework](../reference/itil-framework.md) — High-level project phases
 - [Network Skills Framework](../networking/skills-framework.md) — Skills by phase
-- [All Guides & Procedures](index.md) — Complete documentation index
+- [All Guides & Procedures](../index.md) — Complete documentation index

@@ -10453,9 +10453,9 @@ DURING FAILOVER (CRITICAL):
 ## Related Documentation
 
 **Core Planning & Coordination:**
-- [Cross-Team Coordination Guide](../../docs/CROSS-TEAM-COORDINATION-GUIDE.md) — How LB/firewall and app/server teams coordinate around these targets
-- [Infrastructure Tier Configuration Guide](../../TIER_CONFIGURATION_GUIDE.md) — Specific configurations implementing these performance targets
-- [Procurement & Deployment Delays](../../Procurement-Deployment-Delays.md) — Managing timeline impacts on performance testing
+- [Cross-Team Coordination Guide](CROSS-TEAM-COORDINATION-GUIDE.md) — How LB/firewall and app/server teams coordinate around these targets
+- [Infrastructure Tier Configuration Guide](TIER_CONFIGURATION_GUIDE.md) — Specific configurations implementing these performance targets
+- [Procurement & Deployment Delays](PROCUREMENT-DEPLOYMENT-GUIDE.md) — Managing timeline impacts on performance testing
 
 **Testing & Validation:**
 - [Testing Milestones Framework](testing-milestones-framework.md) — Load testing procedures based on these metrics
@@ -10464,6 +10464,6 @@ DURING FAILOVER (CRITICAL):
 
 **Infrastructure Planning:**
 - [Interconnect Deployment](interconnect-deployment-skill.md) — Multi-region connectivity and failover
-- [Wireless WAP Deployment Guide](../../Wireless-WAP-Deployment-Guide.md) — WiFi infrastructure planning with performance targets
-- [WiFi Infrastructure Assessment](../../WiFi-Assessment-Questionnaire.md) — Pre-deployment assessment for wireless infrastructure
-- [Guest Portal & ISP Failover Guide](../../Guest-Portal-ISP-Guide.md) — Guest service performance and ISP failover testing
+- [Wireless WAP Deployment Guide](../networking/Wireless-WAP-Deployment-Guide.md) — WiFi infrastructure planning with performance targets
+- [WiFi Infrastructure Assessment](../networking/WiFi-Assessment-Questionnaire.md) — Pre-deployment assessment for wireless infrastructure
+- [Guest Portal & ISP Failover Guide](../networking/Guest-Portal-ISP-Guide.md) — Guest service performance and ISP failover testing
