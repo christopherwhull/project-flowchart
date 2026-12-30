@@ -6,8 +6,8 @@ End-to-end ITIL 4-aligned project governance lifecycle from **RFP/RFQ** through 
 
 ## 1. Gated Governance Flowchart
 
-<div style="background:#0b1020;border:1px solid #26314d;border-radius:12px;padding:16px;margin:16px 0;overflow-x:auto;">
-  <svg viewBox="0 0 1180 640" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:Roboto,Segoe UI,Arial,sans-serif;display:block;min-width:920px;">
+<div style="background:#0b1020;border:1px solid #26314d;border-radius:12px;padding:16px;margin:16px 0;">
+  <svg viewBox="0 0 1180 640" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:Roboto,Segoe UI,Arial,sans-serif;display:block;">
     <defs>
       <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
         <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ea1ff"/>
@@ -177,9 +177,9 @@ End-to-end ITIL 4-aligned project governance lifecycle from **RFP/RFQ** through 
 
 ## 2. Parallel Delivery Timeline / Gantt
 
-<div style="background:#0b1020;border:1px solid #26314d;border-radius:12px;padding:16px;margin:16px 0;overflow-x:auto;">
-  <svg viewBox="0 0 1180 420" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:Roboto,Segoe UI,Arial,sans-serif;display:block;min-width:920px;">
-    <rect x="0" y="0" width="1180" height="420" rx="10" fill="#0b1020"/>
+<div style="background:#0b1020;border:1px solid #26314d;border-radius:12px;padding:16px;margin:16px 0;">
+  <svg viewBox="0 0 1180 460" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:Roboto,Segoe UI,Arial,sans-serif;display:block;">
+    <rect x="0" y="0" width="1180" height="460" rx="10" fill="#0b1020"/>
 
     <text x="24" y="34" fill="#e6edf7" font-size="18" font-weight="700">RFP/RFQ to Handoff — Parallel Delivery Timeline (12-Week Model)</text>
     <text x="24" y="54" fill="#8b9bb8" font-size="12">Overlapping workstreams accelerate delivery while preserving mandatory governance gates</text>
@@ -204,17 +204,17 @@ End-to-end ITIL 4-aligned project governance lifecycle from **RFP/RFQ** through 
 
     <!-- Vertical Grid Lines -->
     <g stroke="#1e2944" stroke-width="1">
-      <line x1="334" y1="100" x2="334" y2="390"/>
-      <line x1="408" y1="100" x2="408" y2="390"/>
-      <line x1="482" y1="100" x2="482" y2="390"/>
-      <line x1="556" y1="100" x2="556" y2="390"/>
-      <line x1="630" y1="100" x2="630" y2="390"/>
-      <line x1="704" y1="100" x2="704" y2="390"/>
-      <line x1="778" y1="100" x2="778" y2="390"/>
-      <line x1="852" y1="100" x2="852" y2="390"/>
-      <line x1="926" y1="100" x2="926" y2="390"/>
-      <line x1="1000" y1="100" x2="1000" y2="390"/>
-      <line x1="1074" y1="100" x2="1074" y2="390"/>
+      <line x1="334" y1="100" x2="334" y2="430"/>
+      <line x1="408" y1="100" x2="408" y2="430"/>
+      <line x1="482" y1="100" x2="482" y2="430"/>
+      <line x1="556" y1="100" x2="556" y2="430"/>
+      <line x1="630" y1="100" x2="630" y2="430"/>
+      <line x1="704" y1="100" x2="704" y2="430"/>
+      <line x1="778" y1="100" x2="778" y2="430"/>
+      <line x1="852" y1="100" x2="852" y2="430"/>
+      <line x1="926" y1="100" x2="926" y2="430"/>
+      <line x1="1000" y1="100" x2="1000" y2="430"/>
+      <line x1="1074" y1="100" x2="1074" y2="430"/>
     </g>
 
     <!-- Track 1: RFP / RFQ -->
@@ -239,19 +239,24 @@ End-to-end ITIL 4-aligned project governance lifecycle from **RFP/RFQ** through 
     <rect x="556" y="230" width="185" height="24" rx="5" fill="#38d9a9" opacity="0.85"/>
     <text x="648" y="246" text-anchor="middle" fill="#0b1020" font-size="11" font-weight="700">W5 – W7</text>
 
-    <!-- Track 5: Detailed Documentation & Build -->
-    <text x="24" y="288" fill="#e6edf7" font-size="12" font-weight="700">5. Detailed Docs &amp; Build</text>
-    <rect x="667" y="270" width="259" height="24" rx="5" fill="#4ea1ff" opacity="0.88"/>
-    <text x="796" y="286" text-anchor="middle" fill="#0b1020" font-size="11" font-weight="700">W6.5 – W9.5</text>
+    <!-- Track 5: Detailed Docs -->
+    <text x="24" y="288" fill="#e6edf7" font-size="12" font-weight="700">5. Detailed Docs</text>
+    <rect x="667" y="270" width="148" height="24" rx="5" fill="#4ea1ff" opacity="0.88"/>
+    <text x="741" y="286" text-anchor="middle" fill="#0b1020" font-size="11" font-weight="700">W6.5 – W8.5 (As-Built / SOPs)</text>
 
-    <!-- Track 6: Testing & PO Signoff -->
-    <text x="24" y="328" fill="#e6edf7" font-size="12" font-weight="700">6. Testing &amp; PO Signoff</text>
-    <rect x="852" y="310" width="185" height="24" rx="5" fill="#ffd43b" opacity="0.9"/>
-    <text x="944" y="326" text-anchor="middle" fill="#0b1020" font-size="11" font-weight="700">W9 – W11 (CAB)</text>
+    <!-- Track 6: Build (Highly Variable) -->
+    <text x="24" y="328" fill="#e6edf7" font-size="12" font-weight="700">6. Build (Highly Variable)</text>
+    <rect x="704" y="310" width="222" height="24" rx="5" fill="#4ea1ff" opacity="0.65" stroke="#4ea1ff" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="815" y="326" text-anchor="middle" fill="#e6edf7" font-size="11" font-weight="700">W7 – W9.5 (Lead Times / Staging / Scope)</text>
 
-    <!-- Track 7: Handoff & Operations -->
-    <text x="24" y="368" fill="#e6edf7" font-size="12" font-weight="700">7. Handoff &amp; Operations</text>
-    <rect x="1000" y="350" width="150" height="24" rx="5" fill="#38d9a9" opacity="0.92"/>
-    <text x="1075" y="366" text-anchor="middle" fill="#0b1020" font-size="11" font-weight="700">W11 – W12</text>
+    <!-- Track 7: Testing & PO Signoff -->
+    <text x="24" y="368" fill="#e6edf7" font-size="12" font-weight="700">7. Testing &amp; PO Signoff</text>
+    <rect x="852" y="350" width="185" height="24" rx="5" fill="#ffd43b" opacity="0.9"/>
+    <text x="944" y="366" text-anchor="middle" fill="#0b1020" font-size="11" font-weight="700">W9 – W11 (CAB)</text>
+
+    <!-- Track 8: Handoff & Operations -->
+    <text x="24" y="408" fill="#e6edf7" font-size="12" font-weight="700">8. Handoff &amp; Operations</text>
+    <rect x="1000" y="390" width="150" height="24" rx="5" fill="#38d9a9" opacity="0.92"/>
+    <text x="1075" y="406" text-anchor="middle" fill="#0b1020" font-size="11" font-weight="700">W11 – W12</text>
   </svg>
 </div>
