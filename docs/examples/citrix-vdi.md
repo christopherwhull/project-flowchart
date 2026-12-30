@@ -20,7 +20,6 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
       <marker id="arr-y-vdi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ffd43b"/></marker>
       <marker id="arr-r-vdi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ff6b6b"/></marker>
     </defs>
-
     <!-- Legend -->
     <rect x="12" y="10" width="12" height="12" rx="2" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="30" y="20" fill="#94a3b8" font-size="10.5">Stage / Build</text>
@@ -32,14 +31,12 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <text x="350" y="20" fill="#ffd43b" font-size="10.5">Rework</text>
     <line x1="408" y1="16" x2="430" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-vdi)"/>
     <text x="436" y="20" fill="#ff6b6b" font-size="10.5">Reject</text>
-
     <!-- 1. Requirement Building -->
     <rect x="10" y="96" width="104" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="62" y="118" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Requirement</text>
     <text x="62" y="132" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Building</text>
     <text x="62" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">VDI &amp; Apps</text>
     <line x1="114" y1="126" x2="134" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-vdi)"/>
-
     <!-- Gate 0 -->
     <polygon points="172,90 208,126 172,162 136,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="172" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 0</text>
@@ -51,7 +48,6 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <line x1="172" y1="162" x2="172" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
     <rect x="132" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="172" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Defer VDI</text>
-
     <!-- Design Gate 1: AIA -->
     <polygon points="274,90 310,126 274,162 238,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="274" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G1</text>
@@ -63,7 +59,6 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <line x1="274" y1="162" x2="274" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
     <rect x="234" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="274" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Redesign Pod</text>
-
     <!-- Design Gate 2: LLD -->
     <polygon points="376,90 412,126 376,162 340,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="376" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G2</text>
@@ -75,14 +70,12 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <line x1="376" y1="162" x2="376" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
     <rect x="336" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="376" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Halt Image</text>
-
     <!-- Build/Test & Project Owner Testing Signoff -->
     <rect x="442" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Golden Image &amp;</text>
     <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">Pilot UAT &amp; PO</text>
     <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">Testing Signoff</text>
     <line x1="566" y1="126" x2="588" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-vdi)"/>
-
     <!-- Gate 2: CAB -->
     <polygon points="626,90 662,126 626,162 590,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="626" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 2</text>
@@ -94,7 +87,6 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <line x1="626" y1="162" x2="626" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
     <rect x="586" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="626" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Cancel Window</text>
-
     <!-- Readiness Gate -->
     <polygon points="728,90 764,126 728,162 692,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="728" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Readiness</text>
@@ -106,7 +98,6 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <line x1="728" y1="162" x2="728" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
     <rect x="688" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="728" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Revert Wave 1</text>
-
     <!-- Acceptance -->
     <rect x="802" y="96" width="114" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
     <text x="859" y="118" text-anchor="middle" fill="#38d9a9" font-size="10.5" font-weight="700">Acceptance</text>

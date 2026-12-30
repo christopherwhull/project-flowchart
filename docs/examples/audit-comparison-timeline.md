@@ -27,16 +27,13 @@ Two separate operational timelines comparing traditional **manual** network & pl
         <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff6b6b"/>
       </marker>
     </defs>
-
     <rect x="0" y="0" width="960" height="220" rx="10" fill="url(#bgGradManual)" stroke="#1e2a4a" stroke-width="1"/>
-
     <!-- Timeline Axis -->
     <line x1="40" y1="32" x2="920" y2="32" stroke="#253358" stroke-width="2"/>
     <text x="40" y="22" fill="#9fb0d0" font-size="11" font-weight="600">DAY 1</text>
     <text x="275" y="22" fill="#9fb0d0" font-size="11" font-weight="600">DAYS 2–5</text>
     <text x="515" y="22" fill="#9fb0d0" font-size="11" font-weight="600">DAYS 6–10</text>
     <text x="760" y="22" fill="#ffd43b" font-size="11" font-weight="700">WEEKS 2+ (SIGNOFF)</text>
-
     <!-- Step 1 -->
     <rect x="20" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#ff6b6b" stroke-opacity="0.55"/>
     <text x="34" y="72" fill="#4ea1ff" font-size="11" font-weight="700">1. PLATFORM VERSION</text>
@@ -45,9 +42,7 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <text x="34" y="132" fill="#d0d7e2" font-size="11">• Copy/paste into Excel</text>
     <text x="34" y="150" fill="#d0d7e2" font-size="11">• Risk of missed hosts</text>
     <text x="34" y="178" fill="#ff6b6b" font-size="11" font-weight="700">Duration: 2–5 Days</text>
-
     <line x1="230" y1="121" x2="254" y2="121" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arrowRed)"/>
-
     <!-- Step 2 -->
     <rect x="256" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#ff6b6b" stroke-opacity="0.55"/>
     <text x="270" y="72" fill="#4ea1ff" font-size="11" font-weight="700">2. PLATFORM SUPPORT</text>
@@ -56,9 +51,7 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <text x="270" y="132" fill="#d0d7e2" font-size="11">• Manual EoL/EoS flagging</text>
     <text x="270" y="150" fill="#d0d7e2" font-size="11">• Static point-in-time sheet</text>
     <text x="270" y="178" fill="#ff6b6b" font-size="11" font-weight="700">Duration: 1–3 Days</text>
-
     <line x1="466" y1="121" x2="490" y2="121" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arrowRed)"/>
-
     <!-- Step 3 -->
     <rect x="492" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#ff6b6b" stroke-opacity="0.55"/>
     <text x="506" y="72" fill="#4ea1ff" font-size="11" font-weight="700">3. PLATFORM DOCS</text>
@@ -67,9 +60,7 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <text x="506" y="132" fill="#d0d7e2" font-size="11">• Manual CMDB CI updates</text>
     <text x="506" y="150" fill="#d0d7e2" font-size="11">• High drift &amp; broken links</text>
     <text x="506" y="178" fill="#ff6b6b" font-size="11" font-weight="700">Duration: 2–4 Days</text>
-
     <line x1="702" y1="121" x2="726" y2="121" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arrowRed)"/>
-
     <!-- Step 4 -->
     <rect x="728" y="48" width="212" height="146" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-opacity="0.7"/>
     <text x="742" y="72" fill="#ffd43b" font-size="11" font-weight="700">4. TESTING &amp; SIGNOFF</text>
@@ -106,16 +97,13 @@ Two separate operational timelines comparing traditional **manual** network & pl
         <path d="M 0 1 L 10 5 L 0 9 z" fill="#38d9a9"/>
       </marker>
     </defs>
-
     <rect x="0" y="0" width="960" height="220" rx="10" fill="url(#bgGradAuto)" stroke="#1e2a4a" stroke-width="1"/>
-
     <!-- Timeline Axis -->
     <line x1="40" y1="32" x2="920" y2="32" stroke="#253358" stroke-width="2"/>
     <text x="40" y="22" fill="#38d9a9" font-size="11" font-weight="600">T+0–5 MIN</text>
     <text x="275" y="22" fill="#38d9a9" font-size="11" font-weight="600">T+5–7 MIN</text>
     <text x="515" y="22" fill="#38d9a9" font-size="11" font-weight="600">T+7–17 MIN</text>
     <text x="760" y="22" fill="#ffd43b" font-size="11" font-weight="700">&lt; 1 HOUR (SIGNOFF)</text>
-
     <!-- Step 1 -->
     <rect x="20" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-opacity="0.55"/>
     <text x="34" y="72" fill="#4ea1ff" font-size="11" font-weight="700">1. PLATFORM VERSION</text>
@@ -124,9 +112,7 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <text x="34" y="132" fill="#d0d7e2" font-size="11">• Normalized JSON/CSV</text>
     <text x="34" y="150" fill="#d0d7e2" font-size="11">• Instant baseline drift check</text>
     <text x="34" y="178" fill="#38d9a9" font-size="11" font-weight="700">Duration: &lt; 5 Minutes</text>
-
     <line x1="230" y1="121" x2="254" y2="121" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrowGreen)"/>
-
     <!-- Step 2 -->
     <rect x="256" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-opacity="0.55"/>
     <text x="270" y="72" fill="#4ea1ff" font-size="11" font-weight="700">2. PLATFORM SUPPORT</text>
@@ -135,9 +121,7 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <text x="270" y="132" fill="#d0d7e2" font-size="11">• Flags EoS &amp; PSIRT/CVEs</text>
     <text x="270" y="150" fill="#d0d7e2" font-size="11">• Continuous risk scoring</text>
     <text x="270" y="178" fill="#38d9a9" font-size="11" font-weight="700">Duration: &lt; 2 Minutes</text>
-
     <line x1="466" y1="121" x2="490" y2="121" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrowGreen)"/>
-
     <!-- Step 3 -->
     <rect x="492" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-opacity="0.55"/>
     <text x="506" y="72" fill="#4ea1ff" font-size="11" font-weight="700">3. PLATFORM DOCS</text>
@@ -146,9 +130,7 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <text x="506" y="132" fill="#d0d7e2" font-size="11">• network-audit-and-inventory</text>
     <text x="506" y="150" fill="#d0d7e2" font-size="11">• check_nav.py link/nav check</text>
     <text x="506" y="178" fill="#38d9a9" font-size="11" font-weight="700">Duration: &lt; 10 Minutes</text>
-
     <line x1="702" y1="121" x2="726" y2="121" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrowGreen)"/>
-
     <!-- Step 4 -->
     <rect x="728" y="48" width="212" height="146" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-opacity="0.7"/>
     <text x="742" y="72" fill="#ffd43b" font-size="11" font-weight="700">4. TESTING &amp; SIGNOFF</text>
@@ -179,7 +161,6 @@ Two separate operational timelines comparing traditional **manual** network & pl
       <marker id="arr-y-aud" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ffd43b"/></marker>
       <marker id="arr-r-aud" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ff6b6b"/></marker>
     </defs>
-
     <!-- Legend -->
     <rect x="12" y="10" width="12" height="12" rx="2" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="30" y="20" fill="#94a3b8" font-size="10.5">Stage / Build</text>
@@ -191,14 +172,12 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <text x="350" y="20" fill="#ffd43b" font-size="10.5">Rework</text>
     <line x1="408" y1="16" x2="430" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-aud)"/>
     <text x="436" y="20" fill="#ff6b6b" font-size="10.5">Reject</text>
-
     <!-- 1. Audit Scope & Targets -->
     <rect x="10" y="96" width="104" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="62" y="118" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Audit Scope</text>
     <text x="62" y="132" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">&amp; Targets</text>
     <text x="62" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">Fleet &amp; EoL</text>
     <line x1="114" y1="126" x2="134" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-aud)"/>
-
     <!-- Gate 0 -->
     <polygon points="172,90 208,126 172,162 136,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="172" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 0</text>
@@ -210,7 +189,6 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <line x1="172" y1="162" x2="172" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-aud)"/>
     <rect x="132" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="172" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <!-- Design Gate 1: AIA -->
     <polygon points="274,90 310,126 274,162 238,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="274" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 1</text>
@@ -222,7 +200,6 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <line x1="274" y1="162" x2="274" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-aud)"/>
     <rect x="234" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="274" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <!-- Design Gate 2: LLD -->
     <polygon points="376,90 412,126 376,162 340,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="376" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 2</text>
@@ -234,14 +211,12 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <line x1="376" y1="162" x2="376" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-aud)"/>
     <rect x="336" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="376" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <!-- Automated Diff & Project Owner Testing Signoff -->
     <rect x="442" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Automated Diff</text>
     <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">&amp; Project Owner</text>
     <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">Testing Signoff</text>
     <line x1="566" y1="126" x2="588" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-aud)"/>
-
     <!-- Gate 2: CAB -->
     <polygon points="626,90 662,126 626,162 590,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="626" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 3</text>
@@ -253,7 +228,6 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <line x1="626" y1="162" x2="626" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-aud)"/>
     <rect x="586" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="626" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <!-- Readiness Gate -->
     <polygon points="728,90 764,126 728,162 692,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="728" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Readiness</text>
@@ -265,7 +239,6 @@ Two separate operational timelines comparing traditional **manual** network & pl
     <line x1="728" y1="162" x2="728" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-aud)"/>
     <rect x="688" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="728" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <!-- Audit Closed -->
     <rect x="802" y="96" width="114" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
     <text x="859" y="118" text-anchor="middle" fill="#38d9a9" font-size="10.5" font-weight="700">Audit Closed</text>

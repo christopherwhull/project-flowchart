@@ -22,19 +22,15 @@
     <text x="575" y="56" fill="#94a3b8" font-size="10">W10</text>
     <text x="757" y="56" fill="#94a3b8" font-size="10">W15</text>
     <text x="920" y="56" fill="#94a3b8" font-size="10">W20</text>
-
     <text x="16" y="88" fill="#e2e8f0" font-size="11.5">1. BOM &amp; LLD Signoff</text>
     <rect x="210" y="72" width="146" height="22" rx="5" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="283" y="87" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">W1–W4 (G1/G2)</text>
-
     <text x="16" y="122" fill="#e2e8f0" font-size="11.5">2. POs &amp; Lead Time</text>
     <rect x="356" y="106" width="292" height="22" rx="5" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="502" y="121" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">W4–W12 (8–12w Vendor Lead)</text>
-
     <text x="16" y="156" fill="#e2e8f0" font-size="11.5">3. Staging &amp; CAB</text>
     <rect x="611" y="140" width="182" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
     <text x="702" y="155" text-anchor="middle" fill="#38d9a9" font-size="10" font-weight="700">W11–W16 (Burn-in)</text>
-
     <text x="16" y="190" fill="#e2e8f0" font-size="11.5">4. Cutover &amp; Close</text>
     <rect x="793" y="174" width="147" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
     <text x="866" y="189" text-anchor="middle" fill="#38d9a9" font-size="10" font-weight="700">W16–W20 (Acceptance)</text>
@@ -59,13 +55,11 @@
     <text x="350" y="20" fill="#ffd43b" font-size="10.5">Rework</text>
     <line x1="408" y1="16" x2="430" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-bom)"/>
     <text x="436" y="20" fill="#ff6b6b" font-size="10.5">Reject</text>
-
     <rect x="10" y="96" width="104" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="62" y="118" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">BOM &amp; Specs</text>
     <text x="62" y="132" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">$320K CapEx</text>
     <text x="62" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">+10% Cont.</text>
     <line x1="114" y1="126" x2="134" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-bom)"/>
-
     <polygon points="172,90 208,126 172,162 136,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="172" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 0</text>
     <text x="172" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Budget/CapEx</text>
@@ -76,7 +70,6 @@
     <line x1="172" y1="162" x2="172" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-bom)"/>
     <rect x="132" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="172" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <polygon points="274,90 310,126 274,162 238,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="274" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G1</text>
     <text x="274" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">BOM / Vendor</text>
@@ -87,7 +80,6 @@
     <line x1="274" y1="162" x2="274" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-bom)"/>
     <rect x="234" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="274" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <polygon points="376,90 412,126 376,162 340,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="376" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G2</text>
     <text x="376" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">PO &amp; Lead</text>
@@ -98,13 +90,11 @@
     <line x1="376" y1="162" x2="376" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-bom)"/>
     <rect x="336" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="376" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <rect x="442" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Staging, Burn-in</text>
     <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">&amp; Owner Testing</text>
     <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">W11–W16 QA</text>
     <line x1="566" y1="126" x2="588" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-bom)"/>
-
     <polygon points="626,90 662,126 626,162 590,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="626" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 2</text>
     <text x="626" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">CAB Cutover</text>
@@ -115,7 +105,6 @@
     <line x1="626" y1="162" x2="626" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-bom)"/>
     <rect x="586" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="626" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <polygon points="728,90 764,126 728,162 692,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="728" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Readiness</text>
     <text x="728" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Spares &amp; RMA</text>
@@ -126,7 +115,6 @@
     <line x1="728" y1="162" x2="728" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-bom)"/>
     <rect x="688" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="728" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <rect x="802" y="96" width="114" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
     <text x="859" y="118" text-anchor="middle" fill="#38d9a9" font-size="10.5" font-weight="700">Asset Handover</text>
     <text x="859" y="132" text-anchor="middle" fill="#e2e8f0" font-size="9">CMDB &amp; Warranty</text>

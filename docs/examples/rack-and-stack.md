@@ -23,31 +23,24 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <text x="575" y="56" fill="#94a3b8" font-size="10">W6</text>
     <text x="757" y="56" fill="#94a3b8" font-size="10">W9</text>
     <text x="920" y="56" fill="#94a3b8" font-size="10">W12</text>
-
     <text x="16" y="88" fill="#e2e8f0" font-size="11.5">1. Plan &amp; Design</text>
     <rect x="210" y="72" width="182" height="22" rx="5" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="301" y="87" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">W1–W3 (AIA &amp; LLD)</text>
-
     <text x="16" y="122" fill="#e2e8f0" font-size="11.5">2. BOM &amp; Staging</text>
     <rect x="332" y="106" width="182" height="22" rx="5" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.5"/>
     <text x="423" y="121" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">W3–W5 (BOM Gap · Spares / Expedite)</text>
-
     <text x="16" y="156" fill="#e2e8f0" font-size="11.5">3. Wire &amp; Power</text>
     <rect x="392" y="140" width="183" height="22" rx="5" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="483" y="155" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">W4–W6 (Structured Wiring &amp; PDU First)</text>
-
     <text x="16" y="190" fill="#e2e8f0" font-size="11.5">4. Measure &amp; Order</text>
     <rect x="514" y="174" width="152" height="22" rx="5" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="590" y="189" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">W6–W7 (Audit · Final Orders)</text>
-
     <text x="16" y="224" fill="#e2e8f0" font-size="11.5">5. Rack &amp; Power On</text>
     <rect x="636" y="208" width="152" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
     <text x="712" y="223" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">W7–W9 (Place · Power On)</text>
-
     <text x="16" y="258" fill="#e2e8f0" font-size="11.5">6. Monitoring &amp; NPM</text>
     <rect x="757" y="242" width="122" height="22" rx="5" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="818" y="257" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">W10–W11 (SolarWinds · CMDB)</text>
-
     <text x="16" y="292" fill="#e2e8f0" font-size="11.5">7. Test &amp; Handover</text>
     <rect x="818" y="276" width="122" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
     <text x="879" y="291" text-anchor="middle" fill="#38d9a9" font-size="9" font-weight="700">W11–W12 (L1/L2 · DC Sign-off)</text>
@@ -72,13 +65,11 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <text x="350" y="20" fill="#ffd43b" font-size="10.5">Rework</text>
     <line x1="408" y1="16" x2="430" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-rns)"/>
     <text x="436" y="20" fill="#ff6b6b" font-size="10.5">Reject</text>
-
     <rect x="10" y="96" width="104" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="62" y="118" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Site &amp; Power</text>
     <text x="62" y="132" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Survey</text>
     <text x="62" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">RU &amp; Cooling</text>
     <line x1="114" y1="126" x2="134" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <polygon points="172,90 208,126 172,162 136,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="172" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 0</text>
     <text x="172" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Space/Power</text>
@@ -89,7 +80,6 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <line x1="172" y1="162" x2="172" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
     <rect x="132" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="172" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <polygon points="274,90 310,126 274,162 238,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="274" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G1</text>
     <text x="274" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Rack Elev.</text>
@@ -100,7 +90,6 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <line x1="274" y1="162" x2="274" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
     <rect x="234" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="274" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <polygon points="376,90 412,126 376,162 340,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="376" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G2</text>
     <text x="376" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Cabling/Port</text>
@@ -111,7 +100,6 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <line x1="376" y1="162" x2="376" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
     <rect x="336" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="376" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <polygon points="478,90 514,126 478,162 442,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="478" y="120" text-anchor="middle" fill="#ffd43b" font-size="9" font-weight="700">BOM Gap</text>
     <text x="478" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8">Check</text>
@@ -127,49 +115,41 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <rect x="414" y="266" width="128" height="34" rx="6" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.4"/>
     <text x="478" y="287" text-anchor="middle" fill="#4ea1ff" font-size="8.5" font-weight="700">Staging Re-verify</text>
     <path d="M 414 283 L 400 283 L 400 126 L 440 126" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
-
     <rect x="544" y="96" width="110" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="599" y="116" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Structured Wiring</text>
     <text x="599" y="129" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">&amp; Power First</text>
     <text x="599" y="144" text-anchor="middle" fill="#94a3b8" font-size="7.5">PDU · Cat6A · Fiber</text>
     <line x1="654" y1="126" x2="668" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <rect x="670" y="96" width="108" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="724" y="116" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Measure</text>
     <text x="724" y="129" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Consumption</text>
     <text x="724" y="144" text-anchor="middle" fill="#94a3b8" font-size="7.5">Audit Port/Fiber/RU</text>
     <line x1="778" y1="126" x2="792" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <rect x="794" y="96" width="106" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="847" y="116" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Final Rack &amp;</text>
     <text x="847" y="129" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Stack Orders</text>
     <text x="847" y="144" text-anchor="middle" fill="#94a3b8" font-size="7.5">To Network Team</text>
     <line x1="900" y1="126" x2="914" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <rect x="916" y="96" width="96" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="964" y="116" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Rack Installer</text>
     <text x="964" y="129" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Device Placement</text>
     <text x="964" y="144" text-anchor="middle" fill="#94a3b8" font-size="7.5">Mount &amp; Rails</text>
     <line x1="1012" y1="126" x2="1026" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <rect x="1028" y="96" width="82" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="1069" y="118" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Power On</text>
     <text x="1069" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8.5">PDU &amp; POST</text>
     <text x="1069" y="145" text-anchor="middle" fill="#94a3b8" font-size="8">Burn-in</text>
     <line x1="1110" y1="126" x2="1124" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <rect x="1126" y="96" width="96" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="1174" y="118" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">L1/L2</text>
     <text x="1174" y="131" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Functional Testing &amp; Validation</text>
     <text x="1174" y="145" text-anchor="middle" fill="#94a3b8" font-size="7.5">Optics &amp; CDP/LLDP</text>
     <line x1="1222" y1="126" x2="1244" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <rect x="1246" y="96" width="108" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="1300" y="116" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Monitoring &amp;</text>
     <text x="1300" y="129" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">NPM Onboarding</text>
     <text x="1300" y="144" text-anchor="middle" fill="#94a3b8" font-size="7.5">NPM · CMDB · Syslog</text>
     <line x1="1354" y1="126" x2="1374" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
-
     <polygon points="1412,90 1448,126 1412,162 1376,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="1412" y="122" text-anchor="middle" fill="#ffd43b" font-size="8.5" font-weight="700">Data Center</text>
     <text x="1412" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8">Sign-off</text>
@@ -180,7 +160,6 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <line x1="1412" y1="162" x2="1412" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
     <rect x="1376" y="228" width="72" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="1412" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
-
     <rect x="1484" y="96" width="90" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
     <text x="1529" y="118" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">Handover</text>
     <text x="1529" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8.5">As-Built</text>

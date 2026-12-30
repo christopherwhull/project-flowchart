@@ -25,52 +25,42 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
     <text x="95" y="62" text-anchor="middle" fill="#e2e8f0" font-size="10.5">Intake &amp; Stakeholder Reqs</text>
     <text x="95" y="79" text-anchor="middle" fill="#94a3b8" font-size="10.5">Capacity SLAs &amp; NFRs</text>
     <line x1="180" y1="64" x2="202" y2="64" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-cap)"/>
-
     <rect x="204" y="18" width="170" height="92" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="289" y="42" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">2. Collect Metrics</text>
     <text x="289" y="62" text-anchor="middle" fill="#e2e8f0" font-size="10.5">Peak CPU, Memory &amp; Disk</text>
     <text x="289" y="79" text-anchor="middle" fill="#94a3b8" font-size="10.5">us-central1 Prod</text>
     <line x1="374" y1="64" x2="396" y2="64" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-cap)"/>
-
     <rect x="398" y="18" width="170" height="92" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="483" y="42" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">3. Threshold Check</text>
     <text x="483" y="62" text-anchor="middle" fill="#e2e8f0" font-size="10.5">Utilization &gt;= 80%?</text>
     <text x="483" y="79" text-anchor="middle" fill="#94a3b8" font-size="10.5">analytics-worker: 86%</text>
     <line x1="568" y1="64" x2="590" y2="64" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-cap)"/>
-
     <rect x="592" y="18" width="170" height="92" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
     <text x="677" y="42" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">4. Remediate</text>
     <text x="677" y="62" text-anchor="middle" fill="#e2e8f0" font-size="10.5">Scale 2Gi -&gt; 4Gi</text>
     <text x="677" y="79" text-anchor="middle" fill="#94a3b8" font-size="10.5">Archive &gt;180d Partitions</text>
     <line x1="762" y1="64" x2="784" y2="64" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrow-cap)"/>
-
     <rect x="786" y="18" width="164" height="92" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
     <text x="868" y="42" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">5. Verify Headroom</text>
     <text x="868" y="62" text-anchor="middle" fill="#e2e8f0" font-size="10.5">Re-Run Load Test</text>
     <text x="868" y="79" text-anchor="middle" fill="#94a3b8" font-size="10.5">Confirm 40% Tier 1</text>
-
     <!-- Governance Gates Row -->
     <text x="10" y="142" fill="#ffd43b" font-size="11" font-weight="700">GOVERNANCE GATES:</text>
     <rect x="10" y="152" width="148" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="84" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Gate 0: Business Case</text>
     <text x="84" y="188" text-anchor="middle" fill="#94a3b8" font-size="9.5">Headroom &amp; NFR Scope</text>
-
     <rect x="168" y="152" width="148" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="242" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Design Gate 1: AIA</text>
     <text x="242" y="188" text-anchor="middle" fill="#94a3b8" font-size="9.5">Cluster &amp; Tiering</text>
-
     <rect x="326" y="152" width="148" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="400" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Design Gate 2: LLD</text>
     <text x="400" y="188" text-anchor="middle" fill="#94a3b8" font-size="9.5">2Gi-&gt;4Gi &amp; Retention</text>
-
     <rect x="484" y="152" width="148" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="558" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Gate 2: CAB</text>
     <text x="558" y="188" text-anchor="middle" fill="#94a3b8" font-size="9.5">Scaling Window CRQ</text>
-
     <rect x="642" y="152" width="148" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="716" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Testing &amp; PO Signoff</text>
     <text x="716" y="188" text-anchor="middle" fill="#94a3b8" font-size="9">Project Owner Testing Signoff</text>
-
     <rect x="800" y="152" width="150" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="875" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Acceptance / Handover</text>
     <text x="875" y="188" text-anchor="middle" fill="#94a3b8" font-size="9.5">Report &amp; Ops Sign-Off</text>
@@ -87,7 +77,6 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
       <marker id="arr-y-cap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ffd43b"/></marker>
       <marker id="arr-r-cap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ff6b6b"/></marker>
     </defs>
-
     <!-- Legend -->
     <rect x="12" y="10" width="12" height="12" rx="2" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="30" y="20" fill="#94a3b8" font-size="10.5">Stage / Build</text>
@@ -99,14 +88,12 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
     <text x="350" y="20" fill="#ffd43b" font-size="10.5">Conditional / Rework</text>
     <line x1="472" y1="16" x2="494" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-cap)"/>
     <text x="500" y="20" fill="#ff6b6b" font-size="10.5">Reject / Rollback</text>
-
     <!-- 1. Requirement Building -->
     <rect x="12" y="95" width="112" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="68" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Requirement</text>
     <text x="68" y="133" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Building</text>
     <text x="68" y="148" text-anchor="middle" fill="#94a3b8" font-size="9">Headroom SLAs</text>
     <line x1="124" y1="126" x2="146" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-cap)"/>
-
     <!-- Gate 0 -->
     <polygon points="188,88 228,126 188,164 148,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="188" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Gate 0</text>
@@ -118,7 +105,6 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
     <line x1="188" y1="164" x2="188" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-cap)"/>
     <rect x="140" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="188" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Defer Scaling</text>
-
     <!-- Design Gate 1 (AIA) -->
     <polygon points="304,88 344,126 304,164 264,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="304" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Design G1</text>
@@ -130,7 +116,6 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
     <line x1="304" y1="164" x2="304" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-cap)"/>
     <rect x="256" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="304" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Redesign Tiering</text>
-
     <!-- Design Gate 2 (LLD) -->
     <polygon points="420,88 460,126 420,164 380,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="420" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Design G2</text>
@@ -142,14 +127,12 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
     <line x1="420" y1="164" x2="420" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-cap)"/>
     <rect x="372" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="420" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Halt Change</text>
-
     <!-- Build & Testing -->
     <rect x="496" y="95" width="110" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="551" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build &amp; Testing</text>
     <text x="551" y="133" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Scale 2Gi -&gt; 4Gi</text>
     <text x="551" y="147" text-anchor="middle" fill="#94a3b8" font-size="9">Archive &gt;180d</text>
     <line x1="606" y1="126" x2="634" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-cap)"/>
-
     <!-- Gate 2 (CAB) -->
     <polygon points="676,88 716,126 676,164 636,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="676" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Gate 2</text>
@@ -161,7 +144,6 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
     <line x1="676" y1="164" x2="676" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-cap)"/>
     <rect x="628" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="676" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Cancel Window</text>
-
     <!-- Project Owner Testing Signoff -->
     <polygon points="792,88 832,126 792,164 752,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="792" y="118" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Project Owner</text>
@@ -173,7 +155,6 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
     <line x1="792" y1="164" x2="792" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-cap)"/>
     <rect x="744" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="792" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Revert Pod Spec</text>
-
     <!-- Acceptance -->
     <rect x="878" y="95" width="122" height="62" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
     <text x="939" y="118" text-anchor="middle" fill="#38d9a9" font-size="11" font-weight="700">Acceptance</text>

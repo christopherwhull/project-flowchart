@@ -88,7 +88,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
       <marker id="arr-y-dc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ffd43b"/></marker>
       <marker id="arr-r-dc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ff6b6b"/></marker>
     </defs>
-
     <!-- Legend -->
     <rect x="12" y="10" width="12" height="12" rx="2" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="30" y="20" fill="#94a3b8" font-size="10.5">Stage / Build</text>
@@ -100,14 +99,12 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <text x="350" y="20" fill="#ffd43b" font-size="10.5">Conditional / Rework</text>
     <line x1="472" y1="16" x2="494" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-dc)"/>
     <text x="500" y="20" fill="#ff6b6b" font-size="10.5">Reject / Rollback</text>
-
     <!-- 1. Requirement Building -->
     <rect x="12" y="95" width="112" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="68" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Requirement</text>
     <text x="68" y="133" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Building</text>
     <text x="68" y="148" text-anchor="middle" fill="#94a3b8" font-size="9">EOL &amp; 100G NFRs</text>
     <line x1="124" y1="126" x2="146" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-dc)"/>
-
     <!-- Gate 0 -->
     <polygon points="188,88 228,126 188,164 148,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="188" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Gate 0</text>
@@ -119,7 +116,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <line x1="188" y1="164" x2="188" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-dc)"/>
     <rect x="140" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="188" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Defer Project</text>
-
     <!-- Design Gate 1 (AIA) -->
     <polygon points="304,88 344,126 304,164 264,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="304" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Design G1</text>
@@ -131,7 +127,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <line x1="304" y1="164" x2="304" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-dc)"/>
     <rect x="256" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="304" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Redesign Fabric</text>
-
     <!-- Design Gate 2 (LLD) -->
     <polygon points="420,88 460,126 420,164 380,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="420" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Design G2</text>
@@ -143,14 +138,12 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <line x1="420" y1="164" x2="420" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-dc)"/>
     <rect x="372" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="420" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Halt Procurement</text>
-
     <!-- Build & Testing -->
     <rect x="496" y="95" width="110" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
     <text x="551" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build &amp; Testing</text>
     <text x="551" y="133" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Arista, F5 &amp; PA</text>
     <text x="551" y="147" text-anchor="middle" fill="#94a3b8" font-size="9">Lab &amp; Pilot</text>
     <line x1="606" y1="126" x2="634" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-dc)"/>
-
     <!-- Gate 2 (CAB) -->
     <polygon points="676,88 716,126 676,164 636,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="676" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Gate 2</text>
@@ -162,7 +155,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <line x1="676" y1="164" x2="676" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-dc)"/>
     <rect x="628" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="676" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Cancel Cutover</text>
-
     <!-- Project Owner Testing Signoff -->
     <polygon points="792,88 832,126 792,164 752,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="792" y="118" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Project Owner</text>
@@ -174,7 +166,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <line x1="792" y1="164" x2="792" y2="232" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-dc)"/>
     <rect x="744" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="792" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Revert to N7K</text>
-
     <!-- Acceptance -->
     <rect x="878" y="95" width="122" height="62" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
     <text x="939" y="118" text-anchor="middle" fill="#38d9a9" font-size="11" font-weight="700">Acceptance</text>
@@ -240,66 +231,51 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
   <rect width="960" height="260" rx="10" fill="#0b1020"/>
   <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">End-to-End Governance &amp; Stage-Gate Flow</text>
   <text x="24" y="48" fill="#94a3b8" font-size="11">ITIL 4 + Architecture &amp; Change Control Gates (Weeks 1–20)</text>
-
   <!-- Row 1: 4 nodes -->
   <!-- 1: Requirement Building -->
   <rect x="24" y="72" width="190" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
   <text x="119" y="97" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">1. Requirement Building</text>
   <text x="119" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">Business Case &amp; Scope</text>
   <text x="119" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 1–2</text>
-
   <line x1="214" y1="103" x2="248" y2="103" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-
   <!-- 2: Gate 0 -->
   <rect x="252" y="72" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
   <text x="347" y="97" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Gate 0: Charter</text>
   <text x="347" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">Sponsor &amp; Budget Sign-off</text>
   <text x="347" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Week 2</text>
-
   <line x1="442" y1="103" x2="476" y2="103" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-
   <!-- 3: Design Gate 1: AIA -->
   <rect x="480" y="72" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
   <text x="575" y="97" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Design Gate 1: AIA</text>
   <text x="575" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">App Integration &amp; AWS</text>
   <text x="575" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 3–5</text>
-
   <line x1="670" y1="103" x2="704" y2="103" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-
   <!-- 4: Design Gate 2: LLD -->
   <rect x="708" y="72" width="224" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
   <text x="820" y="97" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Design Gate 2: LLD</text>
   <text x="820" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">Low-Level Design &amp; Security</text>
   <text x="820" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Week 6</text>
-
   <!-- Connector Row 1 -> Row 2 -->
   <path d="M820,134 L820,154 L119,154 L119,170" fill="none" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-
   <!-- Row 2: 4 nodes -->
   <!-- 5: Build/Rack & Stack -->
   <rect x="24" y="174" width="190" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
   <text x="119" y="199" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build / Rack &amp; Stack</text>
   <text x="119" y="216" text-anchor="middle" fill="#cbd5e1" font-size="10">Pilot &amp; Prod Hardware</text>
   <text x="119" y="229" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 9–14</text>
-
   <line x1="214" y1="205" x2="248" y2="205" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-
   <!-- 6: Gate 2: CAB -->
   <rect x="252" y="174" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
   <text x="347" y="199" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Gate 2: CAB</text>
   <text x="347" y="216" text-anchor="middle" fill="#cbd5e1" font-size="10">RFC &amp; Change Authorization</text>
   <text x="347" y="229" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 7–8</text>
-
   <line x1="442" y1="205" x2="476" y2="205" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
-
   <!-- 7: Readiness Gate -->
   <rect x="480" y="174" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
   <text x="575" y="199" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Readiness Gate</text>
   <text x="575" y="216" text-anchor="middle" fill="#cbd5e1" font-size="10">UAT, Failover &amp; Runbooks</text>
   <text x="575" y="229" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 15–16</text>
-
   <line x1="670" y1="205" x2="704" y2="205" stroke="#38d9a9" stroke-width="1.8" marker-end="url(#arr-teal)"/>
-
   <!-- 8: Cutover & Acceptance -->
   <rect x="708" y="174" width="224" height="62" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
   <text x="820" y="199" text-anchor="middle" fill="#38d9a9" font-size="11" font-weight="700">Cutover &amp; Acceptance</text>
@@ -315,7 +291,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
   <rect width="960" height="270" rx="10" fill="#0b1020"/>
   <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">12-Week Implementation Timeline (Parallel Execution Tracks)</text>
   <text x="24" y="48" fill="#94a3b8" font-size="11">Execution window from hardware order through production cutover</text>
-
   <!-- Week headers W1..W12 -->
   <!-- Chart area x=260..932 (672px / 12 = 56px per week) -->
   <g fill="#94a3b8" font-size="11" font-weight="600" text-anchor="middle">
@@ -324,7 +299,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <text x="624" y="72">W7</text><text x="680" y="72">W8</text><text x="736" y="72">W9</text>
     <text x="792" y="72">W10</text><text x="848" y="72">W11</text><text x="904" y="72">W12</text>
   </g>
-
   <!-- Vertical gridlines -->
   <g stroke="#1e293b" stroke-width="1">
     <line x1="260" y1="80" x2="260" y2="246"/><line x1="316" y1="80" x2="316" y2="246"/>
@@ -335,31 +309,26 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <line x1="820" y1="80" x2="820" y2="246"/><line x1="876" y1="80" x2="876" y2="246"/>
     <line x1="932" y1="80" x2="932" y2="246"/>
   </g>
-
   <!-- Track 1: Procurement / Lead Times (W1-W4) -->
   <rect x="20" y="88" width="228" height="26" rx="6" fill="#131a2e"/>
   <text x="32" y="105" fill="#e2e8f0" font-size="11" font-weight="600">Procurement / Lead Times</text>
   <rect x="262" y="90" width="220" height="22" rx="5" fill="#ffd43b" fill-opacity="0.88"/>
   <text x="372" y="105" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W1–W4: Arista, F5, PA-5440</text>
-
   <!-- Track 2: Rack & Stack / Cabling (W3-W6) -->
   <rect x="20" y="122" width="228" height="26" rx="6" fill="#131a2e"/>
   <text x="32" y="139" fill="#e2e8f0" font-size="11" font-weight="600">Rack &amp; Stack / Cabling</text>
   <rect x="374" y="124" width="220" height="22" rx="5" fill="#4ea1ff" fill-opacity="0.88"/>
   <text x="484" y="139" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W3–W6: Power, Fiber, Labeling</text>
-
   <!-- Track 3: Core/Leaf-Spine & F5 Config (W5-W9) -->
   <rect x="20" y="156" width="228" height="26" rx="6" fill="#131a2e"/>
   <text x="32" y="173" fill="#e2e8f0" font-size="11" font-weight="600">Core/Leaf-Spine &amp; F5 Config</text>
   <rect x="486" y="158" width="276" height="22" rx="5" fill="#4ea1ff" fill-opacity="0.95"/>
   <text x="624" y="173" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W5–W9: EOS, BGP, vCMP, PA-HA</text>
-
   <!-- Track 4: Testing / Failover (W8-W11) -->
   <rect x="20" y="190" width="228" height="26" rx="6" fill="#131a2e"/>
   <text x="32" y="207" fill="#e2e8f0" font-size="11" font-weight="600">Testing / Failover</text>
   <rect x="654" y="192" width="220" height="22" rx="5" fill="#38d9a9" fill-opacity="0.85"/>
   <text x="764" y="207" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W8–W11: HA, &lt;1ms, AWS BGP</text>
-
   <!-- Track 5: Cutover (W11-W12) -->
   <rect x="20" y="224" width="228" height="26" rx="6" fill="#131a2e"/>
   <text x="32" y="241" fill="#e2e8f0" font-size="11" font-weight="600">Cutover</text>
@@ -386,45 +355,34 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
   <rect width="960" height="230" rx="10" fill="#0b1020"/>
   <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">Cutover &amp; Rollback Decision Flow</text>
   <text x="24" y="48" fill="#94a3b8" font-size="11">Zero-downtime migration sequence with deterministic Go/No-Go rollback</text>
-
   <!-- 1. Pre-checks -->
   <rect x="24" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
   <text x="99" y="101" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">Pre-checks</text>
   <text x="99" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">Backups, Optics, BGP</text>
-
   <line x1="174" y1="106" x2="206" y2="106" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-c1)"/>
-
   <!-- 2. Parallel Build -->
   <rect x="210" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
   <text x="285" y="101" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">Parallel Build</text>
   <text x="285" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">Spine/Leaf + F5 + PA</text>
-
   <line x1="360" y1="106" x2="392" y2="106" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-c1)"/>
-
   <!-- 3. Traffic Shift -->
   <rect x="396" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
   <text x="471" y="101" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">Traffic Shift</text>
   <text x="471" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">Weighted BGP / VIPs</text>
-
   <line x1="546" y1="106" x2="578" y2="106" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-c1)"/>
-
   <!-- 4. Functional Testing &amp; Validation -->
   <rect x="582" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
   <text x="657" y="101" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">Functional Testing &amp; Validation</text>
   <text x="657" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">&lt;1ms Latency &amp; UAT</text>
-
   <line x1="732" y1="106" x2="764" y2="106" stroke="#38d9a9" stroke-width="1.8" marker-end="url(#arr-c2)"/>
-
   <!-- 5. Go / No-Go -->
   <rect x="768" y="76" width="168" height="60" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="2"/>
   <text x="852" y="101" text-anchor="middle" fill="#ffd43b" font-size="12" font-weight="700">Go / No-Go Gate</text>
   <text x="852" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">All KPIs Green?</text>
-
   <!-- GO branch -->
   <line x1="852" y1="136" x2="852" y2="164" stroke="#38d9a9" stroke-width="1.8" marker-end="url(#arr-c2)"/>
   <rect x="768" y="168" width="168" height="42" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
   <text x="852" y="193" text-anchor="middle" fill="#38d9a9" font-size="11" font-weight="700">GO: Decommission Legacy</text>
-
   <!-- NO-GO Rollback branch -->
   <path d="M768,190 L520,190 L520,190" fill="none" stroke="#ffd43b" stroke-width="1.8"/>
   <rect x="360" y="168" width="240" height="42" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
@@ -440,12 +398,10 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
   <rect width="960" height="270" rx="10" fill="#0b1020"/>
   <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">Resource &amp; Budget S-Curve / FTE Allocation</text>
   <text x="24" y="48" fill="#94a3b8" font-size="11">Cumulative Spend ($600K Total) &amp; Peak FTEs across the 4 ITIL 4 Phases</text>
-
   <!-- Axes -->
   <line x1="80" y1="210" x2="880" y2="210" stroke="#334155" stroke-width="1.5"/>
   <line x1="80" y1="70" x2="80" y2="210" stroke="#334155" stroke-width="1.5"/>
   <line x1="880" y1="70" x2="880" y2="210" stroke="#334155" stroke-width="1.5"/>
-
   <!-- Y-axis Left: Spend -->
   <g fill="#94a3b8" font-size="10" text-anchor="end">
     <text x="72" y="213">$0</text>
@@ -454,27 +410,21 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <text x="72" y="108">$450K</text>
     <text x="72" y="75">$600K</text>
   </g>
-
   <!-- Y-axis Right: FTE -->
   <g fill="#94a3b8" font-size="10" text-anchor="start">
     <text x="888" y="213">0 FTE</text>
     <text x="888" y="143">3.5 FTE</text>
     <text x="888" y="75">6.5 FTE</text>
   </g>
-
   <!-- FTE Bars per Phase -->
   <rect x="130" y="145" width="120" height="65" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
   <text x="190" y="182" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">3.0 FTE</text>
-
   <rect x="330" y="155" width="120" height="55" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
   <text x="390" y="186" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">2.5 FTE</text>
-
   <rect x="530" y="80" width="120" height="130" rx="4" fill="#4ea1ff" fill-opacity="0.45" stroke="#4ea1ff" stroke-width="1.2"/>
   <text x="590" y="148" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">6.5 FTE (Peak)</text>
-
   <rect x="730" y="135" width="120" height="75" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
   <text x="790" y="176" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">3.5 FTE</text>
-
   <!-- S-Curve Cumulative Spend -->
   <path d="M 80,210 C 200,202 300,185 390,175 C 480,160 540,105 590,95 C 670,80 750,74 850,72" fill="none" stroke="#38d9a9" stroke-width="3"/>
   <circle cx="190" cy="196" r="5" fill="#ffd43b"/>
@@ -485,7 +435,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
   <text x="590" y="86" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">$490K</text>
   <circle cx="790" cy="73" r="5" fill="#38d9a9"/>
   <text x="790" y="64" text-anchor="middle" fill="#38d9a9" font-size="10" font-weight="700">$600K</text>
-
   <!-- Phase Labels -->
   <g fill="#cbd5e1" font-size="11" font-weight="600" text-anchor="middle">
     <text x="190" y="230">Phase 1: Govern &amp; Design</text>
@@ -493,7 +442,6 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <text x="590" y="230">Phase 3: Implement &amp; Validate</text>
     <text x="790" y="230">Phase 4: Transition &amp; Improve</text>
   </g>
-
   <!-- Legend -->
   <rect x="640" y="24" width="12" height="12" rx="2" fill="#4ea1ff" fill-opacity="0.45" stroke="#4ea1ff"/>
   <text x="658" y="34" fill="#cbd5e1" font-size="11">FTE Allocation</text>
