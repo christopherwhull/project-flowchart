@@ -10,18 +10,9 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   palette:
-    - scheme: dark
-      primary: blue
-      accent: indigo
-      toggle:
-        icon: material/lightbulb
-        name: Switch to light mode
-    - scheme: light
-      primary: blue
-      accent: indigo
-      toggle:
-        icon: material/lightbulb-outline
-        name: Switch to dark mode
+    scheme: slate
+    primary: indigo
+    accent: cyan
   font:
     text: Roboto
     code: Roboto Mono
@@ -55,7 +46,9 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Getting Started: getting-started.md
+  - Getting Started:
+      - Overview: getting-started.md
+      - Quick Start: getting-started/QUICK-START.md
   - User Guide:
       - Flowchart Templates: guide/flowchart-templates.md
       - Resources & Requirements: guide/resources-requirements.md
@@ -65,6 +58,9 @@ nav:
       - Project Types: guide/project-types.md
       - Creating a Project Plan: guide/creating-project-plan.md
       - Questionnaire Structure: guide/questionnaire.md
+      - Governance Checklist (Master): guide/GOVERNANCE-CHECKLIST-MASTER.md
+      - Risk Management Guide: guide/RISK-MANAGEMENT-GUIDE.md
+      - Stakeholder Engagement Plan: guide/STAKEHOLDER-ENGAGEMENT-PLAN.md
   - Project Templates:
       - Infrastructure Deployment: templates/infrastructure-deployment.md
       - Software Release: templates/software-release.md
@@ -95,6 +91,9 @@ nav:
       - Glossary: reference/glossary.md
       - FAQ: reference/faq.md
   - About: about.md
+
+extra_css:
+  - stylesheets/extra.css
 
 extra:
   social:
