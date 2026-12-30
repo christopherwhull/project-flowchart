@@ -64,7 +64,16 @@ show lldp neighbors detail
 
 ---
 
-## 6. Phase 5: Handover & Sign-Off
+## 6. Phase 5: Monitoring, Inventory & NPM Onboarding (Before Sign-Off)
+
+- [ ] **SolarWinds NPM:** Onboard device into SolarWinds NPM with SNMPv3 polling (CPU, memory, PSU/fan hardware health, and uplink/downlink interface statistics).
+- [ ] **CMDB / DCIM:** Record chassis serial numbers, asset tags, management IPs, and exact rack U-positions in CMDB.
+- [ ] **NetFlow & Syslog:** Enable NetFlow/IPFIX export and Syslog forwarding to central collectors; verify log receipt.
+- [ ] **Alerts & Thresholds:** Configure alerting for interface down, BGP/OSPF neighbor state changes, PSU/fan failures, and optical DOM/DDM warnings; validate test alerts.
+
+---
+
+## 7. Phase 6: Handover & Sign-Off
 
 - [ ] **As-Built Documentation:** Update DCIM/IPAM, Visio rack elevation, and cable matrix with actual serial numbers and MACs.
 - [ ] **Monitoring & Backups:** Add device to SolarWinds/SNMP, Syslog, NTP, TACACS+/RADIUS, and config backup (Oxidized/RANCID).

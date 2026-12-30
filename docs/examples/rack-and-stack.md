@@ -14,9 +14,9 @@ A complete example of planning, procuring, racking, configuring, and validating 
 ## Project Flowchart
 
 <div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;">
-  <svg viewBox="0 0 960 290" width="100%" style="max-width:960px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
+  <svg viewBox="0 0 960 324" width="100%" style="max-width:960px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
     <text x="16" y="24" fill="#4ea1ff" font-size="14" font-weight="700">12-Week Rack &amp; Stack Implementation Timeline</text>
-    <text x="16" y="42" fill="#94a3b8" font-size="11">Site Assessment · Structured Wiring &amp; Power · Measure Consumption · Final Rack &amp; Stack · Validation &amp; Handover</text>
+    <text x="16" y="42" fill="#94a3b8" font-size="11">Site Assessment · Structured Wiring &amp; Power · Measure Consumption · Final Rack &amp; Stack · NPM Onboarding · Validation &amp; Handover</text>
     <line x1="210" y1="62" x2="940" y2="62" stroke="#1e293b" stroke-width="1"/>
     <text x="210" y="56" fill="#94a3b8" font-size="10">W1</text>
     <text x="392" y="56" fill="#94a3b8" font-size="10">W3</text>
@@ -44,14 +44,18 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <rect x="636" y="208" width="152" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
     <text x="712" y="223" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">W7–W9 (Place · Power On)</text>
 
-    <text x="16" y="258" fill="#e2e8f0" font-size="11.5">6. Test &amp; Handover</text>
-    <rect x="757" y="242" width="183" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
-    <text x="848" y="257" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">W10–W12 (L1/L2 · DC Sign-off)</text>
+    <text x="16" y="258" fill="#e2e8f0" font-size="11.5">6. Monitoring &amp; NPM</text>
+    <rect x="757" y="242" width="122" height="22" rx="5" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="818" y="257" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">W10–W11 (SolarWinds · CMDB)</text>
+
+    <text x="16" y="292" fill="#e2e8f0" font-size="11.5">7. Test &amp; Handover</text>
+    <rect x="818" y="276" width="122" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
+    <text x="879" y="291" text-anchor="middle" fill="#38d9a9" font-size="9" font-weight="700">W11–W12 (L1/L2 · DC Sign-off)</text>
   </svg>
 </div>
 
 <div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;">
-  <svg viewBox="0 0 1460 330" width="100%" style="max-width:1460px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
+  <svg viewBox="0 0 1590 330" width="100%" style="max-width:1590px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
     <defs>
       <marker id="arr-b-rns" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#4ea1ff"/></marker>
       <marker id="arr-g-rns" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38d9a9"/></marker>
@@ -160,21 +164,27 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <text x="1174" y="145" text-anchor="middle" fill="#94a3b8" font-size="7.5">Optics &amp; CDP/LLDP</text>
     <line x1="1222" y1="126" x2="1244" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
 
-    <polygon points="1282,90 1318,126 1282,162 1246,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="1282" y="122" text-anchor="middle" fill="#ffd43b" font-size="8.5" font-weight="700">Data Center</text>
-    <text x="1282" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8">Sign-off</text>
-    <line x1="1318" y1="126" x2="1352" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-rns)"/>
-    <text x="1335" y="118" text-anchor="middle" fill="#38d9a9" font-size="7.5">Approve</text>
-    <path d="M 1282 90 L 1282 60 L 1174 60 L 1174 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
-    <text x="1228" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
-    <line x1="1282" y1="162" x2="1282" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
-    <rect x="1246" y="228" width="72" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
-    <text x="1282" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+    <rect x="1246" y="96" width="108" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="1300" y="116" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">Monitoring &amp;</text>
+    <text x="1300" y="129" text-anchor="middle" fill="#4ea1ff" font-size="9" font-weight="700">NPM Onboarding</text>
+    <text x="1300" y="144" text-anchor="middle" fill="#94a3b8" font-size="7.5">NPM · CMDB · Syslog</text>
+    <line x1="1354" y1="126" x2="1374" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
 
-    <rect x="1354" y="96" width="90" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
-    <text x="1399" y="118" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">Handover</text>
-    <text x="1399" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8.5">As-Built</text>
-    <text x="1399" y="146" text-anchor="middle" fill="#94a3b8" font-size="8">W12 QA</text>
+    <polygon points="1412,90 1448,126 1412,162 1376,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="1412" y="122" text-anchor="middle" fill="#ffd43b" font-size="8.5" font-weight="700">Data Center</text>
+    <text x="1412" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8">Sign-off</text>
+    <line x1="1448" y1="126" x2="1482" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-rns)"/>
+    <text x="1465" y="118" text-anchor="middle" fill="#38d9a9" font-size="7.5">Approve</text>
+    <path d="M 1412 90 L 1412 60 L 1300 60 L 1300 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
+    <text x="1356" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="1412" y1="162" x2="1412" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
+    <rect x="1376" y="228" width="72" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="1412" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <rect x="1484" y="96" width="90" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
+    <text x="1529" y="118" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">Handover</text>
+    <text x="1529" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8.5">As-Built</text>
+    <text x="1529" y="146" text-anchor="middle" fill="#94a3b8" font-size="8">W12 QA</text>
   </svg>
 </div>
 
@@ -272,7 +282,13 @@ A complete example of planning, procuring, racking, configuring, and validating 
 - Backup/restore testing
 - DR failover testing
 
-**Gate 4: Testing Completion**
+**Monitoring, Inventory & NPM Onboarding (Before Data Center Sign-off)**
+- Onboard devices into **SolarWinds NPM** (SNMPv3 polling, interface/CPU/memory/hardware health)
+- Update **CMDB** / DCIM with serial numbers, asset tags, management IPs, and rack U-positions
+- Enable **NetFlow / IPFIX** export and **Syslog** forwarding to central collectors
+- Configure **Alerts** (interface down, BGP/OSPF neighbor flap, PSU/fan/optical DOM thresholds) and verify test traps
+
+**Gate 4: Testing Completion & Data Center Sign-off**
 - All tests passed without critical failures
 - Performance meets requirements
 - No unresolved issues
