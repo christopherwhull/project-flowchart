@@ -215,6 +215,9 @@ Use this checklist to validate a project before moving from development to produ
 - [ ] Key SLIs (latency, error rate, saturation) have dashboards and alerts.
 - [ ] On-call runbook exists with escalation contacts and rollback steps.
 
-## 5. Sign-Off
-- **Project Owner:** ______________________  **Date:** __________
-- **Platform / SRE Reviewer:** _____________  **Date:** __________
+## 5. Stakeholder Sign-Off
+- **Business / Stakeholder Sponsor:** ______________________  **Date:** __________
+- **Network / Infrastructure Lead:** ______________________  **Date:** __________
+- **Security / Compliance Reviewer:** ____________________  **Date:** __________
+- **Platform / SRE Reviewer:** ___________________________  **Date:** __________
+- **Operations / Day-2 Owner:** __________________________  **Date:** __________
