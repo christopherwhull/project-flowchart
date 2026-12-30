@@ -62,10 +62,9 @@ nav:
       - Risk Management Guide: guide/RISK-MANAGEMENT-GUIDE.md
       - Stakeholder Engagement Plan: guide/STAKEHOLDER-ENGAGEMENT-PLAN.md
   - Project Templates:
-      - Infrastructure Deployment: templates/infrastructure-deployment.md
-      - Software Release: templates/software-release.md
-      - Cloud Migration: templates/cloud-migration.md
-      - Organizational Change: templates/organizational-change.md
+      - Rack Build: templates/rack-build.md
+      - Data Center Redo: templates/data-center-redo.md
+      - Install an F5 VIP and iRule: templates/f5-vip-irule.md
   - Networking:
       - Networking Projects: networking/overview.md
       - Project Types (AIA, LLD, DMZ, VPN, Branch): networking/project-types-advanced.md
