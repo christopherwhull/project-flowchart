@@ -300,3 +300,16 @@
 ---
 
 **Ready to start next session! 🎯**
+
+
+---
+
+## 🔍 Missing `mkdocs.yml` Navigation Pages (Commented out on 2026-12-30 to prevent 404s)
+
+- `docs/guide/questionnaire.md` (Questionnaire Structure)
+- `docs/networking/vendor-selection.md` (Vendor Selection Guide)
+- `docs/networking/device-categories.md` (Device Categories)
+- `docs/networking/vendor-comparison.md` (Vendor Comparison)
+- `docs/networking/deployment-checklist.md` (Deployment Checklist)
+- `docs/examples/aws-migration.md` (AWS Migration)
+- `docs/examples/mobile-app.md` (Mobile App Release)
