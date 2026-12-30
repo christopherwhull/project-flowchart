@@ -144,9 +144,9 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <rect x="372" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="420" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Halt Procurement</text>
 
-    <!-- Build / Test -->
+    <!-- Build & Testing -->
     <rect x="496" y="95" width="110" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
-    <text x="551" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build / Test</text>
+    <text x="551" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build &amp; Testing</text>
     <text x="551" y="133" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Arista, F5 &amp; PA</text>
     <text x="551" y="147" text-anchor="middle" fill="#94a3b8" font-size="9">Lab &amp; Pilot</text>
     <line x1="606" y1="126" x2="634" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-dc)"/>
@@ -163,10 +163,10 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <rect x="628" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="676" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Cancel Cutover</text>
 
-    <!-- Readiness Gate -->
+    <!-- Project Owner Testing Signoff -->
     <polygon points="792,88 832,126 792,164 752,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="792" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Readiness</text>
-    <text x="792" y="135" text-anchor="middle" fill="#e2e8f0" font-size="9">Gate</text>
+    <text x="792" y="118" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Project Owner</text>
+    <text x="792" y="131" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Testing Signoff</text>
     <line x1="832" y1="126" x2="876" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-dc)"/>
     <text x="854" y="118" text-anchor="middle" fill="#38d9a9" font-size="8.5">Approve</text>
     <path d="M 792 88 L 792 58 L 580 58 L 580 93" fill="none" stroke="#ffd43b" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arr-y-dc)"/>

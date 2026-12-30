@@ -31,9 +31,9 @@ This example illustrates an end-to-end mobile application release (new API versi
     <line x1="568" y1="64" x2="590" y2="64" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-mob)"/>
 
     <rect x="592" y="18" width="170" height="92" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
-    <text x="677" y="42" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">4. Build &amp; Change</text>
+    <text x="677" y="42" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">4. Build &amp; Testing</text>
     <text x="677" y="62" text-anchor="middle" fill="#e2e8f0" font-size="10.5">Stage VIPs &amp; Monitors</text>
-    <text x="677" y="79" text-anchor="middle" fill="#94a3b8" font-size="10.5">Synthetic TLS &amp; CAB</text>
+    <text x="677" y="79" text-anchor="middle" fill="#94a3b8" font-size="10.5">Testing, TLS &amp; CAB</text>
     <line x1="762" y1="64" x2="784" y2="64" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrow-mob)"/>
 
     <rect x="786" y="18" width="164" height="92" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
@@ -60,8 +60,8 @@ This example illustrates an end-to-end mobile application release (new API versi
     <text x="558" y="188" text-anchor="middle" fill="#94a3b8" font-size="9.5">Canary &amp; Rollback CRQ</text>
 
     <rect x="642" y="152" width="148" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
-    <text x="716" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Readiness Gate</text>
-    <text x="716" y="188" text-anchor="middle" fill="#94a3b8" font-size="9.5">Stage TLS &amp; Monitors</text>
+    <text x="716" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Testing &amp; PO Signoff</text>
+    <text x="716" y="188" text-anchor="middle" fill="#94a3b8" font-size="9">Project Owner Testing Signoff</text>
 
     <rect x="800" y="152" width="150" height="46" rx="6" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
     <text x="875" y="172" text-anchor="middle" fill="#ffd43b" font-size="10.5" font-weight="700">Acceptance / Handover</text>
@@ -135,9 +135,9 @@ This example illustrates an end-to-end mobile application release (new API versi
     <rect x="372" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="420" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Halt Build</text>
 
-    <!-- Build / Test -->
+    <!-- Build & Testing -->
     <rect x="496" y="95" width="110" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
-    <text x="551" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build / Test</text>
+    <text x="551" y="118" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build &amp; Testing</text>
     <text x="551" y="133" text-anchor="middle" fill="#e2e8f0" font-size="9.5">Stage VIPs &amp; TLS</text>
     <text x="551" y="147" text-anchor="middle" fill="#94a3b8" font-size="9">Synthetic Probes</text>
     <line x1="606" y1="126" x2="634" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-mob)"/>
@@ -154,10 +154,10 @@ This example illustrates an end-to-end mobile application release (new API versi
     <rect x="628" y="234" width="96" height="34" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="676" y="255" text-anchor="middle" fill="#ff6b6b" font-size="9.5" font-weight="700">Cancel Release</text>
 
-    <!-- Readiness Gate -->
+    <!-- Project Owner Testing Signoff -->
     <polygon points="792,88 832,126 792,164 752,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="792" y="122" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">Readiness</text>
-    <text x="792" y="135" text-anchor="middle" fill="#e2e8f0" font-size="9">Gate</text>
+    <text x="792" y="118" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Project Owner</text>
+    <text x="792" y="131" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Testing Signoff</text>
     <line x1="832" y1="126" x2="876" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-mob)"/>
     <text x="854" y="118" text-anchor="middle" fill="#38d9a9" font-size="8.5">Approve</text>
     <path d="M 792 88 L 792 58 L 580 58 L 580 93" fill="none" stroke="#ffd43b" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arr-y-mob)"/>
@@ -189,7 +189,7 @@ This example illustrates an end-to-end mobile application release (new API versi
     <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:80%;width:20%;height:100%;background:#38d9a9;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">3d</div></div>
   </div>
   <div style="margin-top:12px;padding-top:10px;border-top:1px solid #1e293b;font-size:11px;color:#ffd43b;">
-    <strong>Governance Gates:</strong> Gate 0: Business Case &rarr; Design Gate 1: AIA &rarr; Design Gate 2: LLD &rarr; Gate 2: CAB &rarr; Readiness Gate &rarr; Acceptance / Handover
+    <strong>Governance Gates:</strong> Gate 0: Business Case &rarr; Design Gate 1: AIA &rarr; Design Gate 2: LLD &rarr; Gate 2: CAB &rarr; Testing &amp; Project Owner Testing Signoff &rarr; Acceptance / Handover
   </div>
 </div>
 
