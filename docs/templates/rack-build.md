@@ -16,35 +16,34 @@ A practical, ITIL 4-aligned project template for physical **Rack & Stack**, powe
 
 ---
 
-## 2. Phase 1: Rack & Stack
+## 2. Phase 1: Structured Wiring & Power (Before Any Device Is Placed)
 
-- [ ] **Inspect rack & rails:** Verify 4-post/2-post rack squareness, cage nuts, and rail kits.
-- [ ] **Mount hardware:** Install heavy chassis/UPS at bottom U-positions; mount switches/firewalls per elevation.
+- [ ] **Inspect rack & rails:** Verify 4-post/2-post rack squareness, cage nuts, and ground busbar.
+- [ ] **Install PDUs & verify power:** Mount dual A+B PDUs, verify breaker capacity, receptacle types (C13/C19), and load balance *before* any device is placed.
+- [ ] **Install structured cabling:** Run and terminate structured fiber (OS2 single-mode / OM4 multimode) and copper (Cat6A) to patch panels.
+- [ ] **Clean & dress cabling:** Inspect/clean LC/MPO ferrules, use Velcro (never zip ties) on fiber, and respect minimum bend radius.
+
+---
+
+## 3. Phase 2: Measure Actual Structured Wire & Fiber Rack Consumption
+
+- [ ] **Audit actual consumption:** Measure and record actual patch panel port, fiber strand, PDU receptacle, and RU consumption *before* final rack-and-stack orders go to the network team.
+- [ ] **Reconcile against LLD:** Confirm no port/fiber/RU shortfalls exist; update port map if any structured runs shifted.
+- [ ] **Release final orders:** Issue final rack-and-stack orders to the network team and rack installer.
+
+---
+
+## 4. Phase 3: Rack Installer -> Device Placement -> Power On
+
+- [ ] **Mount hardware:** Rack installer places heavy chassis/UPS at bottom U-positions and mounts switches/firewalls per elevation.
 - [ ] **Install PSUs & fans:** Seat redundant power supplies and fan trays; verify airflow direction (front-to-back / port-side intake).
-- [ ] **Ground chassis:** Attach two-hole ground lug to rack ground busbar where required.
-
----
-
-## 3. Phase 2: Power & Environmental
-
-- [ ] **Dual-feed power:** Connect PSU-A to PDU-A and PSU-B to PDU-B (never both PSUs to the same PDU).
-- [ ] **Cable management:** Route power cords neatly on opposite side from data cabling; leave service loops.
-- [ ] **Power-on test:** Verify PSU LEDs, fan status, and initial boot on console.
-- [ ] **PDU load check:** Confirm balanced amp draw across A/B feeds and phases.
-
----
-
-## 4. Phase 3: Structured Cabling & Labeling
-
-- [ ] **Patch uplinks & downlinks:** Run fiber (OS2 single-mode / OM4 multimode) and copper (Cat6A) per port map.
-- [ ] **Clean fiber ferrules:** Inspect and clean LC/MPO connectors with a one-click cleaner before insertion.
-- [ ] **Bend radius & velco:** Use Velcro (never zip ties) on fiber; respect minimum bend radius.
-- [ ] **TIA-606-C / Site Labeling:** Label both ends of every cable (`<SrcDevice>:<Port> <-> <DstDevice>:<Port>`).
+- [ ] **Ground & dual-feed power:** Attach ground lug; connect PSU-A to PDU-A and PSU-B to PDU-B (never both PSUs to the same PDU).
+- [ ] **Power-on & patch:** Verify PSU LEDs, fan status, and initial boot on console; patch device ports to pre-terminated structured cabling with TIA-606-C labels (`<SrcDevice>:<Port> <-> <DstDevice>:<Port>`).
 - [ ] **Device asset tags:** Apply hostname, asset tag, and management IP labels to front/rear of chassis.
 
 ---
 
-## 5. Phase 4: Optics, CDP/LLDP & Layer 1/2 Verification
+## 5. Phase 4: L1/L2 Validation (Optics, CDP/LLDP)
 
 Run the following checks on each newly racked switch/router:
 
