@@ -465,8 +465,8 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
     <text x="880" y="238">W20</text>
   </g>
   <g fill="#94a3b8" font-size="10" text-anchor="middle">
-    <text x="140" y="258">Initiation / AIA &amp; LLD</text>
-    <text x="260" y="258">PO → Delivery → Invoice</text>
+    <text x="130" y="258">Initiation / AIA &amp; LLD</text>
+    <text x="275" y="258">PO → Delivery → Invoice</text>
     <text x="440" y="258">Rack &amp; Stack</text>
     <text x="640" y="258">Functional Testing</text>
     <text x="820" y="258">Cutover / Handover</text>

@@ -149,7 +149,8 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <text x="16" y="192" fill="#e2e8f0" font-size="12" font-weight="600">Citrix &amp; Net</text>
     <text x="16" y="208" fill="#94a3b8" font-size="11">F5 / FW / Testing</text>
     <rect x="328" y="174" width="236" height="34" rx="6" fill="#38d9a9" fill-opacity="0.22" stroke="#38d9a9" stroke-width="1.5" />
-    <text x="446" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">StoreFront / VDA + F5 &amp; FW Functional Testing &amp; Validation</text>
+    <text x="446" y="188" fill="#e2e8f0" font-size="10.5" font-weight="600" text-anchor="middle">StoreFront / VDA + F5 &amp; FW</text>
+    <text x="446" y="201" fill="#e2e8f0" font-size="10.5" font-weight="600" text-anchor="middle">Functional Testing &amp; Validation</text>
     <rect x="570" y="174" width="84" height="34" rx="6" fill="#38d9a9" fill-opacity="0.32" stroke="#38d9a9" stroke-width="1.5" />
     <text x="612" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">Testing</text>
     <!-- Track 4 -->
