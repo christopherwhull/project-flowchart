@@ -34,15 +34,15 @@ A complete example of planning, procuring, racking, configuring, and validating 
 
     <text x="16" y="156" fill="#e2e8f0" font-size="11.5">3. Rack &amp; Power</text>
     <rect x="392" y="140" width="183" height="22" rx="5" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
-    <text x="483" y="155" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">W4–W6 (Physical)</text>
+    <text x="483" y="155" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">W4–W6 (Rack Installer · Power On)</text>
 
     <text x="16" y="190" fill="#e2e8f0" font-size="11.5">4. Cable &amp; Config</text>
     <rect x="575" y="174" width="182" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
-    <text x="666" y="189" text-anchor="middle" fill="#38d9a9" font-size="10" font-weight="700">W7–W9 (CAB &amp; Build)</text>
+    <text x="666" y="189" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">W7–W9 (Structured Wiring · Build)</text>
 
     <text x="16" y="224" fill="#e2e8f0" font-size="11.5">5. Test &amp; Handover</text>
     <rect x="757" y="208" width="183" height="22" rx="5" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
-    <text x="848" y="223" text-anchor="middle" fill="#38d9a9" font-size="10" font-weight="700">W10–W12 (Acceptance)</text>
+    <text x="848" y="223" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">W10–W12 (DC Sign-off · Accept)</text>
   </svg>
 </div>
 
@@ -120,38 +120,50 @@ A complete example of planning, procuring, racking, configuring, and validating 
     <text x="478" y="287" text-anchor="middle" fill="#4ea1ff" font-size="8.5" font-weight="700">Staging Re-verify</text>
     <path d="M 414 283 L 400 283 L 400 126 L 440 126" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
 
-    <rect x="544" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
-    <text x="606" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Rack, Cable &amp;</text>
-    <text x="606" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">Owner Testing</text>
-    <text x="606" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">Burn-in &amp; L1/L2</text>
-    <line x1="668" y1="126" x2="690" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
+    <rect x="544" y="96" width="96" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="592" y="118" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Rack Installer</text>
+    <text x="592" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Mount &amp; Rails</text>
+    <text x="592" y="145" text-anchor="middle" fill="#94a3b8" font-size="8">Physical Build</text>
+    <line x1="640" y1="126" x2="654" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
 
-    <polygon points="728,90 764,126 728,162 692,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="728" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 2</text>
-    <text x="728" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">CAB Cutover</text>
-    <line x1="764" y1="126" x2="792" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-rns)"/>
-    <text x="778" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
-    <path d="M 728 90 L 728 60 L 606 60 L 606 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
-    <text x="667" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
-    <line x1="728" y1="162" x2="728" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
-    <rect x="688" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
-    <text x="728" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+    <rect x="656" y="96" width="84" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="698" y="118" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Power On</text>
+    <text x="698" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8.5">PDU &amp; POST</text>
+    <text x="698" y="145" text-anchor="middle" fill="#94a3b8" font-size="8">Burn-in</text>
+    <line x1="740" y1="126" x2="754" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
 
-    <polygon points="830,90 866,126 830,162 794,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="830" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Readiness</text>
-    <text x="830" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Label &amp; DCIM</text>
-    <line x1="866" y1="126" x2="902" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-rns)"/>
-    <text x="884" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
-    <path d="M 830 90 L 830 60 L 632 60 L 632 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
-    <text x="778" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
-    <line x1="830" y1="162" x2="830" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
-    <rect x="790" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
-    <text x="830" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+    <rect x="756" y="96" width="108" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="810" y="116" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Structured</text>
+    <text x="810" y="129" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="700">Wiring</text>
+    <text x="810" y="144" text-anchor="middle" fill="#94a3b8" font-size="8">Fiber, Cat6A &amp; L1/L2</text>
+    <line x1="864" y1="126" x2="876" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-rns)"/>
 
-    <rect x="904" y="96" width="114" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
-    <text x="961" y="118" text-anchor="middle" fill="#38d9a9" font-size="10.5" font-weight="700">Rack Handover</text>
-    <text x="961" y="132" text-anchor="middle" fill="#e2e8f0" font-size="9">As-Built &amp; QA</text>
-    <text x="961" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">W12 Signoff</text>
+    <polygon points="910,90 942,126 910,162 878,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="910" y="122" text-anchor="middle" fill="#ffd43b" font-size="9" font-weight="700">Gate 2</text>
+    <text x="910" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8">CAB Cutover</text>
+    <line x1="942" y1="126" x2="974" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-rns)"/>
+    <text x="958" y="118" text-anchor="middle" fill="#38d9a9" font-size="7.5">Approve</text>
+    <path d="M 910 90 L 910 60 L 810 60 L 810 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
+    <text x="860" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="910" y1="162" x2="910" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
+    <rect x="874" y="228" width="72" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="910" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <polygon points="1008,90 1040,126 1008,162 976,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="1008" y="122" text-anchor="middle" fill="#ffd43b" font-size="8.5" font-weight="700">Data Center</text>
+    <text x="1008" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8">Sign-off</text>
+    <line x1="1040" y1="126" x2="1072" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-rns)"/>
+    <text x="1056" y="118" text-anchor="middle" fill="#38d9a9" font-size="7.5">Approve</text>
+    <path d="M 1008 90 L 1008 60 L 826 60 L 826 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-rns)"/>
+    <text x="958" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="1008" y1="162" x2="1008" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-rns)"/>
+    <rect x="972" y="228" width="72" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="1008" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <rect x="1074" y="96" width="80" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
+    <text x="1114" y="118" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="700">Handover</text>
+    <text x="1114" y="132" text-anchor="middle" fill="#e2e8f0" font-size="8.5">As-Built</text>
+    <text x="1114" y="146" text-anchor="middle" fill="#94a3b8" font-size="8">W12 QA</text>
   </svg>
 </div>
 
