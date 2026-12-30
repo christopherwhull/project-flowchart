@@ -87,3 +87,7 @@ Use the following WBS template as a baseline for infrastructure and network proj
 - **Governance & Risk:**
   - [Governance Checklist (Master)](GOVERNANCE-CHECKLIST-MASTER.md)
   - [Risk Management Guide](RISK-MANAGEMENT-GUIDE.md)
+
+## Labor & Design Duration Estimation Rule
+- **Total Labor (Hardware Projects):** Typically **33% to 50%** of total spend involving hardware.
+- **AIA & LLD Duration:** Approximately **1 week per $50k** in total labor.

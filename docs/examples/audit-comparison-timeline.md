@@ -147,17 +147,17 @@ Side-by-side operational timeline comparing traditional **manual** network & pla
     <line x1="408" y1="16" x2="430" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-aud)"/>
     <text x="436" y="20" fill="#ff6b6b" font-size="10.5">Reject</text>
 
-    <!-- 1. Requirement Building -->
+    <!-- 1. Audit Scope & Targets -->
     <rect x="10" y="96" width="104" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
-    <text x="62" y="118" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Requirement</text>
-    <text x="62" y="132" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Building</text>
-    <text x="62" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">Audit Scope</text>
+    <text x="62" y="118" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Audit Scope</text>
+    <text x="62" y="132" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">&amp; Targets</text>
+    <text x="62" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">Fleet &amp; EoL</text>
     <line x1="114" y1="126" x2="134" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-aud)"/>
 
     <!-- Gate 0 -->
     <polygon points="172,90 208,126 172,162 136,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="172" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 0</text>
-    <text x="172" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Intake</text>
+    <text x="172" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Creds/Scope</text>
     <line x1="208" y1="126" x2="236" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-aud)"/>
     <text x="222" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
     <path d="M 172 90 L 172 60 L 62 60 L 62 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-aud)"/>
@@ -168,8 +168,8 @@ Side-by-side operational timeline comparing traditional **manual** network & pla
 
     <!-- Design Gate 1: AIA -->
     <polygon points="274,90 310,126 274,162 238,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="274" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G1</text>
-    <text x="274" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">AIA</text>
+    <text x="274" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 1</text>
+    <text x="274" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">SWQL/API</text>
     <line x1="310" y1="126" x2="338" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-aud)"/>
     <text x="324" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
     <path d="M 274 90 L 274 60 L 194 60 L 194 96" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-aud)"/>
@@ -180,8 +180,8 @@ Side-by-side operational timeline comparing traditional **manual** network & pla
 
     <!-- Design Gate 2: LLD -->
     <polygon points="376,90 412,126 376,162 340,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="376" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G2</text>
-    <text x="376" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">LLD</text>
+    <text x="376" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 2</text>
+    <text x="376" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">EoL &amp; Docs</text>
     <line x1="412" y1="126" x2="440" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-aud)"/>
     <text x="426" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
     <path d="M 376 90 L 376 60 L 296 60 L 296 96" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-aud)"/>
@@ -190,17 +190,17 @@ Side-by-side operational timeline comparing traditional **manual** network & pla
     <rect x="336" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="376" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
 
-    <!-- Build/Test & Project Owner Testing Signoff -->
+    <!-- Automated Diff & Project Owner Testing Signoff -->
     <rect x="442" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
-    <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Build/Test &amp;</text>
-    <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">Project Owner</text>
+    <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Automated Diff</text>
+    <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">&amp; Project Owner</text>
     <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">Testing Signoff</text>
     <line x1="566" y1="126" x2="588" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-aud)"/>
 
     <!-- Gate 2: CAB -->
     <polygon points="626,90 662,126 626,162 590,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
-    <text x="626" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 2</text>
-    <text x="626" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">CAB</text>
+    <text x="626" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 3</text>
+    <text x="626" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Remed. CAB</text>
     <line x1="662" y1="126" x2="690" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-aud)"/>
     <text x="676" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
     <path d="M 626 90 L 626 60 L 504 60 L 504 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-aud)"/>
@@ -212,7 +212,7 @@ Side-by-side operational timeline comparing traditional **manual** network & pla
     <!-- Readiness Gate -->
     <polygon points="728,90 764,126 728,162 692,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
     <text x="728" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Readiness</text>
-    <text x="728" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Gate</text>
+    <text x="728" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Audit Signoff</text>
     <line x1="764" y1="126" x2="800" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-aud)"/>
     <text x="782" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
     <path d="M 728 90 L 728 60 L 530 60 L 530 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-aud)"/>
@@ -221,9 +221,9 @@ Side-by-side operational timeline comparing traditional **manual** network & pla
     <rect x="688" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
     <text x="728" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
 
-    <!-- Acceptance -->
+    <!-- Audit Closed -->
     <rect x="802" y="96" width="114" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
-    <text x="859" y="118" text-anchor="middle" fill="#38d9a9" font-size="10.5" font-weight="700">Acceptance</text>
+    <text x="859" y="118" text-anchor="middle" fill="#38d9a9" font-size="10.5" font-weight="700">Audit Closed</text>
     <text x="859" y="132" text-anchor="middle" fill="#e2e8f0" font-size="9">Evidence Pack</text>
     <text x="859" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">Ops Handover</text>
   </svg>
