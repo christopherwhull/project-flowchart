@@ -32,17 +32,18 @@ Maintain a living Risk Register from Gate 0 through Operational Handover:
 
 Score **Probability (1–5)** and **Impact (1–5)**, then multiply (`Score = P × I`):
 
-| Impact \ Probability | 1 (Rare) | 2 (Unlikely) | 3 (Possible) | 4 (Likely) | 5 (Almost Certain) |
+| Probability \ Impact | 1 (Negligible) | 2 (Minor) | 3 (Moderate) | 4 (Major) | 5 (Catastrophic) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **5 (Catastrophic)** | 5 (Yellow) | 10 (Yellow) | 15 (Red) | 20 (Red) | 25 (Red) |
-| **4 (Major)** | 4 (Green) | 8 (Yellow) | 12 (Red) | 16 (Red) | 20 (Red) |
-| **3 (Moderate)** | 3 (Green) | 6 (Yellow) | 9 (Yellow) | 12 (Red) | 15 (Red) |
-| **2 (Minor)** | 2 (Green) | 4 (Green) | 6 (Yellow) | 8 (Yellow) | 10 (Yellow) |
-| **1 (Negligible)** | 1 (Green) | 2 (Green) | 3 (Green) | 4 (Green) | 5 (Yellow) |
+| **5 (Almost Certain)** | <span style="color:#ffd43b;font-weight:600">Medium (5)</span> | <span style="color:#ffd43b;font-weight:600">Medium (10)</span> | <span style="color:#ff922b;font-weight:600">High (15)</span> | <span style="color:#ff6b6b;font-weight:700">Critical (20)</span> | <span style="color:#ff6b6b;font-weight:700">Critical (25)</span> |
+| **4 (Likely)** | <span style="color:#38d9a9;font-weight:600">Low (4)</span> | <span style="color:#ffd43b;font-weight:600">Medium (8)</span> | <span style="color:#ff922b;font-weight:600">High (12)</span> | <span style="color:#ff922b;font-weight:600">High (16)</span> | <span style="color:#ff6b6b;font-weight:700">Critical (20)</span> |
+| **3 (Possible)** | <span style="color:#38d9a9;font-weight:600">Low (3)</span> | <span style="color:#ffd43b;font-weight:600">Medium (6)</span> | <span style="color:#ffd43b;font-weight:600">Medium (9)</span> | <span style="color:#ff922b;font-weight:600">High (12)</span> | <span style="color:#ff922b;font-weight:600">High (15)</span> |
+| **2 (Unlikely)** | <span style="color:#38d9a9;font-weight:600">Low (2)</span> | <span style="color:#38d9a9;font-weight:600">Low (4)</span> | <span style="color:#ffd43b;font-weight:600">Medium (6)</span> | <span style="color:#ffd43b;font-weight:600">Medium (8)</span> | <span style="color:#ffd43b;font-weight:600">Medium (10)</span> |
+| **1 (Rare)** | <span style="color:#38d9a9;font-weight:600">Low (1)</span> | <span style="color:#38d9a9;font-weight:600">Low (2)</span> | <span style="color:#38d9a9;font-weight:600">Low (3)</span> | <span style="color:#38d9a9;font-weight:600">Low (4)</span> | <span style="color:#ffd43b;font-weight:600">Medium (5)</span> |
 
-- **Green (1–4):** Low risk — monitor in routine project reviews.
-- **Yellow (5–10):** Moderate risk — assign owner, active mitigation plan, review weekly.
-- **Red (12–25):** High/Critical risk — immediate escalation, executive visibility, contingency plan required.
+- <span style="color:#38d9a9;font-weight:600">Low (1–4)</span>: Monitor in routine project reviews.
+- <span style="color:#ffd43b;font-weight:600">Medium (5–10)</span>: Assign owner, active mitigation plan, review weekly.
+- <span style="color:#ff922b;font-weight:600">High (12–16)</span>: Immediate escalation, executive visibility, contingency plan required.
+- <span style="color:#ff6b6b;font-weight:700">Critical (20–25)</span>: Emergency triage, Executive Sponsor & CAB Chair escalation, workstream hold until mitigated.
 
 ---
 
