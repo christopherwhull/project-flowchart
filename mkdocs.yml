@@ -71,7 +71,7 @@ nav:
       - Tier Configuration Guide: guide/TIER_CONFIGURATION_GUIDE.md
       - Load Testing Procedures: guide/LOAD-TESTING-PROCEDURES.md
       - DR Testing Procedures: guide/DR-TESTING-PROCEDURES.md
-        - CAB Meeting Framework: guide/CAB-MEETING-FRAMEWORK.md
+      - CAB Meeting Framework: guide/CAB-MEETING-FRAMEWORK.md
       - Contingency Scenario Playbooks: guide/CONTINGENCY-SCENARIO-PLAYBOOKS.md
       - AIA Designer Skill Set: guide/AIA-DESIGNER-SKILL-SET.md
       - LLD Designer Skill Set: guide/LLD-DESIGNER-SKILL-SET.md
