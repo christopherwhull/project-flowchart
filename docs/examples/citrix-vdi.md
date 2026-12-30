@@ -12,7 +12,108 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
 
 ## Project Flowchart
 
-![Citrix VDI Rollout Flowchart](citrix-vdi-flowchart.jpg)
+<div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;overflow-x:auto;">
+  <svg viewBox="0 0 1160 330" width="100%" style="max-width:1160px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
+    <defs>
+      <marker id="arr-b-vdi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#4ea1ff"/></marker>
+      <marker id="arr-g-vdi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38d9a9"/></marker>
+      <marker id="arr-y-vdi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ffd43b"/></marker>
+      <marker id="arr-r-vdi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#ff6b6b"/></marker>
+    </defs>
+
+    <!-- Legend -->
+    <rect x="12" y="10" width="12" height="12" rx="2" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="30" y="20" fill="#94a3b8" font-size="10.5">Stage / Build</text>
+    <polygon points="122,10 130,16 122,22 114,16" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
+    <text x="138" y="20" fill="#94a3b8" font-size="10.5">Decision Gate</text>
+    <line x1="230" y1="16" x2="252" y2="16" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-vdi)"/>
+    <text x="258" y="20" fill="#38d9a9" font-size="10.5">Approve</text>
+    <line x1="322" y1="16" x2="344" y2="16" stroke="#ffd43b" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr-y-vdi)"/>
+    <text x="350" y="20" fill="#ffd43b" font-size="10.5">Rework</text>
+    <line x1="408" y1="16" x2="430" y2="16" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arr-r-vdi)"/>
+    <text x="436" y="20" fill="#ff6b6b" font-size="10.5">Reject</text>
+
+    <!-- 1. Requirement Building -->
+    <rect x="10" y="96" width="104" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="62" y="118" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Requirement</text>
+    <text x="62" y="132" text-anchor="middle" fill="#4ea1ff" font-size="10.5" font-weight="700">Building</text>
+    <text x="62" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">VDI &amp; Apps</text>
+    <line x1="114" y1="126" x2="134" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-vdi)"/>
+
+    <!-- Gate 0 -->
+    <polygon points="172,90 208,126 172,162 136,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="172" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 0</text>
+    <text x="172" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Intake</text>
+    <line x1="208" y1="126" x2="236" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-vdi)"/>
+    <text x="222" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
+    <path d="M 172 90 L 172 60 L 62 60 L 62 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-vdi)"/>
+    <text x="117" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="172" y1="162" x2="172" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
+    <rect x="132" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="172" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <!-- Design Gate 1: AIA -->
+    <polygon points="274,90 310,126 274,162 238,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="274" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G1</text>
+    <text x="274" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">AIA</text>
+    <line x1="310" y1="126" x2="338" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-vdi)"/>
+    <text x="324" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
+    <path d="M 274 90 L 274 60 L 194 60 L 194 96" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-vdi)"/>
+    <text x="234" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="274" y1="162" x2="274" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
+    <rect x="234" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="274" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <!-- Design Gate 2: LLD -->
+    <polygon points="376,90 412,126 376,162 340,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="376" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Design G2</text>
+    <text x="376" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">LLD</text>
+    <line x1="412" y1="126" x2="440" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-vdi)"/>
+    <text x="426" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
+    <path d="M 376 90 L 376 60 L 296 60 L 296 96" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-vdi)"/>
+    <text x="336" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="376" y1="162" x2="376" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
+    <rect x="336" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="376" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <!-- Build/Test & Project Owner Testing Signoff -->
+    <rect x="442" y="96" width="124" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="504" y="116" text-anchor="middle" fill="#4ea1ff" font-size="10" font-weight="700">Build/Test &amp;</text>
+    <text x="504" y="130" text-anchor="middle" fill="#e2e8f0" font-size="9">Project Owner</text>
+    <text x="504" y="144" text-anchor="middle" fill="#94a3b8" font-size="8.5">Testing Signoff</text>
+    <line x1="566" y1="126" x2="588" y2="126" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arr-b-vdi)"/>
+
+    <!-- Gate 2: CAB -->
+    <polygon points="626,90 662,126 626,162 590,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="626" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Gate 2</text>
+    <text x="626" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">CAB</text>
+    <line x1="662" y1="126" x2="690" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-vdi)"/>
+    <text x="676" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
+    <path d="M 626 90 L 626 60 L 504 60 L 504 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-vdi)"/>
+    <text x="565" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="626" y1="162" x2="626" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
+    <rect x="586" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="626" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <!-- Readiness Gate -->
+    <polygon points="728,90 764,126 728,162 692,126" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+    <text x="728" y="122" text-anchor="middle" fill="#ffd43b" font-size="9.5" font-weight="700">Readiness</text>
+    <text x="728" y="134" text-anchor="middle" fill="#e2e8f0" font-size="8.5">Gate</text>
+    <line x1="764" y1="126" x2="800" y2="126" stroke="#38d9a9" stroke-width="2" marker-end="url(#arr-g-vdi)"/>
+    <text x="782" y="118" text-anchor="middle" fill="#38d9a9" font-size="8">Approve</text>
+    <path d="M 728 90 L 728 60 L 530 60 L 530 94" fill="none" stroke="#ffd43b" stroke-width="1.4" stroke-dasharray="4,2" marker-end="url(#arr-y-vdi)"/>
+    <text x="676" y="54" text-anchor="middle" fill="#ffd43b" font-size="8">Rework</text>
+    <line x1="728" y1="162" x2="728" y2="226" stroke="#ff6b6b" stroke-width="1.5" marker-end="url(#arr-r-vdi)"/>
+    <rect x="688" y="228" width="80" height="30" rx="6" fill="#131a2e" stroke="#ff6b6b" stroke-width="1.2"/>
+    <text x="728" y="247" text-anchor="middle" fill="#ff6b6b" font-size="9" font-weight="700">Reject</text>
+
+    <!-- Acceptance -->
+    <rect x="802" y="96" width="114" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
+    <text x="859" y="118" text-anchor="middle" fill="#38d9a9" font-size="10.5" font-weight="700">Acceptance</text>
+    <text x="859" y="132" text-anchor="middle" fill="#e2e8f0" font-size="9">Wave 1 &amp; 2</text>
+    <text x="859" y="146" text-anchor="middle" fill="#94a3b8" font-size="8.5">Ops Handover</text>
+  </svg>
+</div>
 
 ## 4-Week Implementation Timeline
 
