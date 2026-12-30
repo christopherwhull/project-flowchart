@@ -4,41 +4,53 @@ This example walks through an end-to-end enterprise workload migration from an o
 
 ## End-to-End Flowchart
 
-```mermaid
-flowchart TD
-    A[Phase 1: Initiation & Intake] --> A1[PM Handoff Questionnaire]
-    A1 --> A2[Score Complexity & Risk]
-    A2 --> B[Phase 2: AIA & LLD]
-    B --> B1[AWS Direct Connect / Transit Gateway Design]
-    B1 --> B2[VPC CIDR, Subnets & Route Tables]
-    B2 --> B3[Security Groups, NACLs & On-Prem Firewall Rules]
-    B3 --> C[Phase 3: Build & CAB]
-    C --> C1[Provision VPC, TGW & BGP Peering]
-    C1 --> C2[Stage Firewall & F5 GTM/LTM Pools]
-    C2 --> C3[CAB Approval & Backout Plan]
-    C3 --> D[Phase 4: Cutover & Validation]
-    D --> D1[Shift DNS / GTM Weight to AWS]
-    D1 --> D2[Verify BGP Routes, Flows & App Health]
-    D2 --> D3[Update CMDB/IPAM & Ops Handover]
-```
+<div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;overflow-x:auto;">
+  <svg viewBox="0 0 860 150" width="100%" style="max-width:860px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
+    <defs>
+      <marker id="arrow-aws" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ea1ff"/>
+      </marker>
+    </defs>
+    <rect x="10" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="102" y="50" text-anchor="middle" fill="#4ea1ff" font-size="13" font-weight="700">1. Initiation &amp; Intake</text>
+    <text x="102" y="72" text-anchor="middle" fill="#e2e8f0" font-size="11">PM Handoff Questionnaire</text>
+    <text x="102" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">Score Complexity &amp; Risk</text>
+    <line x1="195" y1="73" x2="225" y2="73" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-aws)"/>
+
+    <rect x="227" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="319" y="50" text-anchor="middle" fill="#4ea1ff" font-size="13" font-weight="700">2. AIA &amp; LLD</text>
+    <text x="319" y="72" text-anchor="middle" fill="#e2e8f0" font-size="11">DX / TGW &amp; VPC CIDRs</text>
+    <text x="319" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">SGs, NACLs &amp; FW Rules</text>
+    <line x1="412" y1="73" x2="442" y2="73" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-aws)"/>
+
+    <rect x="444" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
+    <text x="536" y="50" text-anchor="middle" fill="#38d9a9" font-size="13" font-weight="700">3. Build &amp; CAB</text>
+    <text x="536" y="72" text-anchor="middle" fill="#e2e8f0" font-size="11">Provision VPC, TGW &amp; BGP</text>
+    <text x="536" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">F5 GTM/LTM &amp; CAB Gate</text>
+    <line x1="629" y1="73" x2="659" y2="73" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-aws)"/>
+
+    <rect x="661" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
+    <text x="753" y="50" text-anchor="middle" fill="#38d9a9" font-size="13" font-weight="700">4. Cutover &amp; Ops</text>
+    <text x="753" y="72" text-anchor="middle" fill="#e2e8f0" font-size="11">Shift DNS / GTM Weight</text>
+    <text x="753" y="90" text-anchor="middle" fill="#94a3b8" font-size="11">Verify BGP &amp; Update CMDB</text>
+  </svg>
+</div>
 
 ## Migration Timeline
 
-```mermaid
-gantt
-    title AWS Migration Phase Timeline
-    dateFormat  YYYY-MM-DD
-    section Phase 1: Initiation
-    PM Handoff & Risk Scoring       :p1, 2026-01-05, 3d
-    section Phase 2: AIA & LLD
-    DX / TGW & VPC CIDR Design      :p2a, after p1, 5d
-    Security Groups & FW Rules      :p2b, after p2a, 4d
-    section Phase 3: Build & CAB
-    Provision VPC, TGW & BGP        :p3a, after p2b, 5d
-    Stage F5 GTM/LTM & CAB          :p3b, after p3a, 3d
-    section Phase 4: Cutover
-    DNS/GTM Shift & Validation      :p4, after p3b, 2d
-```
+<div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;font-family:Roboto,system-ui,sans-serif;color:#e2e8f0;">
+  <div style="font-size:13px;font-weight:700;color:#4ea1ff;margin-bottom:12px;">AWS Migration Phase Timeline (22 Days)</div>
+  <div style="display:grid;grid-template-columns:190px 1fr;gap:10px 14px;align-items:center;font-size:12px;">
+    <div>Phase 1: Intake &amp; Risk</div>
+    <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:0%;width:14%;height:100%;background:#4ea1ff;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">3d</div></div>
+    <div>Phase 2: DX / TGW &amp; SGs</div>
+    <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:14%;width:41%;height:100%;background:#4ea1ff;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">9d</div></div>
+    <div>Phase 3: Build &amp; CAB</div>
+    <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:55%;width:36%;height:100%;background:#38d9a9;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">8d</div></div>
+    <div>Phase 4: Cutover &amp; Verify</div>
+    <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:91%;width:9%;height:100%;background:#38d9a9;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">2d</div></div>
+  </div>
+</div>
 
 ## Phase Breakdown
 

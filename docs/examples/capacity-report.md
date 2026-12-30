@@ -12,27 +12,51 @@ Overall cluster utilization remains healthy at **54% CPU** and **61% memory** du
 
 ## Capacity Escalation Flowchart
 
-```mermaid
-flowchart TD
-    A[Collect Peak CPU/Mem & Storage Metrics] --> B{Utilization >= 80%?}
-    B -->|No| C[Status: Healthy - Continue Monitoring]
-    B -->|Yes| D[Status: Watch - Open Remediation CRQ]
-    D --> E[Vertical/Horizontal Scale or Archive]
-    E --> F[Re-Run Load Test & Verify Headroom]
-```
+<div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;overflow-x:auto;">
+  <svg viewBox="0 0 860 150" width="100%" style="max-width:860px;display:block;margin:auto;font-family:Roboto,system-ui,sans-serif;">
+    <defs>
+      <marker id="arrow-cap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ea1ff"/>
+      </marker>
+    </defs>
+    <rect x="10" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="102" y="55" text-anchor="middle" fill="#4ea1ff" font-size="13" font-weight="700">1. Collect Metrics</text>
+    <text x="102" y="77" text-anchor="middle" fill="#e2e8f0" font-size="11">Peak CPU, Memory &amp; Disk</text>
+    <text x="102" y="95" text-anchor="middle" fill="#94a3b8" font-size="11">us-central1 Prod</text>
+    <line x1="195" y1="73" x2="225" y2="73" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-cap)"/>
+
+    <rect x="227" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+    <text x="319" y="55" text-anchor="middle" fill="#4ea1ff" font-size="13" font-weight="700">2. Threshold Check</text>
+    <text x="319" y="77" text-anchor="middle" fill="#e2e8f0" font-size="11">Utilization &gt;= 80%?</text>
+    <text x="319" y="95" text-anchor="middle" fill="#94a3b8" font-size="11">analytics-worker: 86%</text>
+    <line x1="412" y1="73" x2="442" y2="73" stroke="#4ea1ff" stroke-width="2" marker-end="url(#arrow-cap)"/>
+
+    <rect x="444" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
+    <text x="536" y="55" text-anchor="middle" fill="#38d9a9" font-size="13" font-weight="700">3. Remediate</text>
+    <text x="536" y="77" text-anchor="middle" fill="#e2e8f0" font-size="11">Scale 2Gi -&gt; 4Gi</text>
+    <text x="536" y="95" text-anchor="middle" fill="#94a3b8" font-size="11">Archive &gt;180d Partitions</text>
+    <line x1="629" y1="73" x2="659" y2="73" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrow-cap)"/>
+
+    <rect x="661" y="25" width="185" height="96" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
+    <text x="753" y="55" text-anchor="middle" fill="#38d9a9" font-size="13" font-weight="700">4. Verify Headroom</text>
+    <text x="753" y="77" text-anchor="middle" fill="#e2e8f0" font-size="11">Re-Run Load Test</text>
+    <text x="753" y="95" text-anchor="middle" fill="#94a3b8" font-size="11">Confirm 40% Tier 1</text>
+  </svg>
+</div>
 
 ## Remediation Timeline
 
-```mermaid
-gantt
-    title Capacity Remediation Timeline
-    dateFormat  YYYY-MM-DD
-    section Compute
-    Scale analytics-worker 2Gi->4Gi :c1, 2027-01-04, 2d
-    Load Test checkout-api          :c2, after c1, 3d
-    section Storage
-    Archive events-warehouse >180d  :s1, 2027-01-04, 4d
-```
+<div style="background:#0b1020;border:1px solid #1e293b;border-radius:10px;padding:18px;margin:16px 0;font-family:Roboto,system-ui,sans-serif;color:#e2e8f0;">
+  <div style="font-size:13px;font-weight:700;color:#4ea1ff;margin-bottom:12px;">Capacity Remediation Timeline (5 Days)</div>
+  <div style="display:grid;grid-template-columns:190px 1fr;gap:10px 14px;align-items:center;font-size:12px;">
+    <div>Scale analytics-worker</div>
+    <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:0%;width:40%;height:100%;background:#4ea1ff;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">2d</div></div>
+    <div>Load Test checkout-api</div>
+    <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:40%;width:60%;height:100%;background:#38d9a9;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">3d</div></div>
+    <div>Archive events-warehouse</div>
+    <div style="background:#131a2e;border-radius:6px;height:20px;position:relative;"><div style="position:absolute;left:0%;width:80%;height:100%;background:#38d9a9;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#0b1020;font-weight:700;font-size:11px;">4d</div></div>
+  </div>
+</div>
 
 ## 2. Service-Level Utilization
 
