@@ -10,6 +10,30 @@
 
 Overall cluster utilization remains healthy at **54% CPU** and **61% memory** during peak business hours. One service (`analytics-worker`) is approaching its memory ceiling (86% peak) and is scheduled for vertical scaling in the next maintenance window.
 
+## Capacity Escalation Flowchart
+
+```mermaid
+flowchart TD
+    A[Collect Peak CPU/Mem & Storage Metrics] --> B{Utilization >= 80%?}
+    B -->|No| C[Status: Healthy - Continue Monitoring]
+    B -->|Yes| D[Status: Watch - Open Remediation CRQ]
+    D --> E[Vertical/Horizontal Scale or Archive]
+    E --> F[Re-Run Load Test & Verify Headroom]
+```
+
+## Remediation Timeline
+
+```mermaid
+gantt
+    title Capacity Remediation Timeline
+    dateFormat  YYYY-MM-DD
+    section Compute
+    Scale analytics-worker 2Gi->4Gi :c1, 2027-01-04, 2d
+    Load Test checkout-api          :c2, after c1, 3d
+    section Storage
+    Archive events-warehouse >180d  :s1, 2027-01-04, 4d
+```
+
 ## 2. Service-Level Utilization
 
 | Service | Tier | Replicas (Min/Max) | Peak CPU | Peak Memory | Status |

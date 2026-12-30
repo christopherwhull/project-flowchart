@@ -22,6 +22,24 @@ flowchart TD
     D2 --> D3[Update CMDB/IPAM & Ops Handover]
 ```
 
+## Migration Timeline
+
+```mermaid
+gantt
+    title AWS Migration Phase Timeline
+    dateFormat  YYYY-MM-DD
+    section Phase 1: Initiation
+    PM Handoff & Risk Scoring       :p1, 2026-01-05, 3d
+    section Phase 2: AIA & LLD
+    DX / TGW & VPC CIDR Design      :p2a, after p1, 5d
+    Security Groups & FW Rules      :p2b, after p2a, 4d
+    section Phase 3: Build & CAB
+    Provision VPC, TGW & BGP        :p3a, after p2b, 5d
+    Stage F5 GTM/LTM & CAB          :p3b, after p3a, 3d
+    section Phase 4: Cutover
+    DNS/GTM Shift & Validation      :p4, after p3b, 2d
+```
+
 ## Phase Breakdown
 
 ### 1. Initiation & Intake

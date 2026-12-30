@@ -22,6 +22,23 @@ flowchart TD
     D2 --> D3[Full Rollout & Ops Handover]
 ```
 
+## Release Timeline
+
+```mermaid
+gantt
+    title Mobile App Release Timeline
+    dateFormat  YYYY-MM-DD
+    section Phase 1: Initiation
+    Scope & TLS Requirements        :p1, 2026-02-02, 2d
+    section Phase 2: AIA & LLD
+    CDN & F5 BIG-IP Design          :p2, after p1, 4d
+    section Phase 3: Build & CAB
+    Stage VIPs, Monitors & WAF      :p3a, after p2, 4d
+    Synthetic TLS/API & CAB         :p3b, after p3a, 2d
+    section Phase 4: Cutover
+    Canary 5% -> 25% -> 100%        :p4, after p3b, 3d
+```
+
 ## Phase Breakdown
 
 ### 1. Initiation & Intake
