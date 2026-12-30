@@ -1,117 +1,162 @@
 # Manual Audit vs. Automated Audit Timeline
 
-Side-by-side operational timeline comparing traditional **manual** network & platform audits against an **automated** audit pipeline across four core phases: **Platform Version**, **Platform Support (EoL/EoS)**, **Platform Documentation**, and **Testing & Project Owner Testing Signoff**.
+Two separate operational timelines comparing traditional **manual** network & platform audits against an **automated** audit pipeline across four core phases: **Platform Version**, **Platform Support (EoL/EoS)**, **Platform Documentation**, and **Project Owner Testing Signoff**.
+
+## Timeline 1 — Manual Audit Timeline (Days/Weeks)
 
 <div class="audit-timeline-wrap" style="background:#0b1020;border:1px solid #1e2a4a;border-radius:12px;padding:20px;margin:16px 0;font-family:Roboto,system-ui,-apple-system,sans-serif;color:#e6edf3;">
   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
     <div>
-      <div style="font-size:18px;font-weight:700;color:#4ea1ff;letter-spacing:0.2px;">Manual Audit vs. Automated Audit Timeline</div>
-      <div style="font-size:12px;color:#9fb0d0;margin-top:2px;">4-Phase Comparison: Platform Version · Support (EoL/EoS) · Documentation · Testing &amp; Signoff</div>
+      <div style="font-size:18px;font-weight:700;color:#ff6b6b;letter-spacing:0.2px;">Timeline 1 — Manual Audit Timeline (Days / Weeks)</div>
+      <div style="font-size:12px;color:#9fb0d0;margin-top:2px;">Sequential manual effort across CLI collection, vendor portals, Visio/CMDB, and owner signoff</div>
     </div>
     <div style="display:flex;gap:14px;font-size:12px;align-items:center;">
-      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#ff6b6b;display:inline-block;"></span>Manual Audit (Days–Weeks)</span>
-      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#38d9a9;display:inline-block;"></span>Automated Pipeline (Minutes–Hours)</span>
-      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#ffd43b;display:inline-block;"></span>Gate / Signoff</span>
+      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#ff6b6b;display:inline-block;"></span>Manual Step</span>
+      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#4ea1ff;display:inline-block;"></span>Phase</span>
+      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#ffd43b;display:inline-block;"></span>Signoff Gate</span>
     </div>
   </div>
 
-  <svg viewBox="0 0 960 520" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Manual Audit vs Automated Audit Timeline">
+  <svg viewBox="0 0 960 220" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline 1: Manual Audit Timeline (Days/Weeks)">
     <defs>
-      <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <linearGradient id="bgGradManual" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0%" stop-color="#131a2e"/>
         <stop offset="100%" stop-color="#0b1020"/>
       </linearGradient>
+      <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff6b6b"/>
+      </marker>
     </defs>
 
-    <!-- Background -->
-    <rect x="0" y="0" width="960" height="520" rx="10" fill="url(#bgGrad)" stroke="#1e2a4a" stroke-width="1"/>
+    <rect x="0" y="0" width="960" height="220" rx="10" fill="url(#bgGradManual)" stroke="#1e2a4a" stroke-width="1"/>
 
-    <!-- Column Headers -->
-    <rect x="16" y="14" width="210" height="34" rx="6" fill="#0b1020" stroke="#253358"/>
-    <text x="121" y="36" text-anchor="middle" fill="#4ea1ff" font-size="13" font-weight="700">AUDIT PHASE</text>
+    <!-- Timeline Axis -->
+    <line x1="40" y1="32" x2="920" y2="32" stroke="#253358" stroke-width="2"/>
+    <text x="40" y="22" fill="#9fb0d0" font-size="11" font-weight="600">DAY 1</text>
+    <text x="275" y="22" fill="#9fb0d0" font-size="11" font-weight="600">DAYS 2–5</text>
+    <text x="515" y="22" fill="#9fb0d0" font-size="11" font-weight="600">DAYS 6–10</text>
+    <text x="760" y="22" fill="#ffd43b" font-size="11" font-weight="700">WEEKS 2+ (SIGNOFF)</text>
 
-    <rect x="238" y="14" width="346" height="34" rx="6" fill="#23141b" stroke="#ff6b6b" stroke-opacity="0.5"/>
-    <text x="411" y="36" text-anchor="middle" fill="#ff6b6b" font-size="13" font-weight="700">MANUAL AUDIT WORKFLOW</text>
+    <!-- Step 1 -->
+    <rect x="20" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#ff6b6b" stroke-opacity="0.55"/>
+    <text x="34" y="72" fill="#4ea1ff" font-size="11" font-weight="700">1. PLATFORM VERSION</text>
+    <text x="34" y="92" fill="#ff6b6b" font-size="13" font-weight="700">Manual CLI / Spreadsheet</text>
+    <text x="34" y="114" fill="#d0d7e2" font-size="11">• SSH per device (show ver)</text>
+    <text x="34" y="132" fill="#d0d7e2" font-size="11">• Copy/paste into Excel</text>
+    <text x="34" y="150" fill="#d0d7e2" font-size="11">• Risk of missed hosts</text>
+    <text x="34" y="178" fill="#ff6b6b" font-size="11" font-weight="700">Duration: 2–5 Days</text>
 
-    <rect x="596" y="14" width="348" height="34" rx="6" fill="#102521" stroke="#38d9a9" stroke-opacity="0.5"/>
-    <text x="770" y="36" text-anchor="middle" fill="#38d9a9" font-size="13" font-weight="700">AUTOMATED PIPELINE WORKFLOW</text>
+    <line x1="230" y1="121" x2="254" y2="121" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arrowRed)"/>
 
-    <!-- Phase 1: Platform Version -->
-    <rect x="16" y="62" width="210" height="96" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-opacity="0.45"/>
-    <text x="30" y="88" fill="#4ea1ff" font-size="13" font-weight="700">1. Platform Version</text>
-    <text x="30" y="108" fill="#9fb0d0" font-size="11">OS / IOS-XE / NX-OS /</text>
-    <text x="30" y="124" fill="#9fb0d0" font-size="11">BIG-IP TMOS &amp; firmware</text>
-    <text x="30" y="144" fill="#ffd43b" font-size="11" font-weight="600">Baseline Inventory</text>
+    <!-- Step 2 -->
+    <rect x="256" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#ff6b6b" stroke-opacity="0.55"/>
+    <text x="270" y="72" fill="#4ea1ff" font-size="11" font-weight="700">2. PLATFORM SUPPORT</text>
+    <text x="270" y="92" fill="#ff6b6b" font-size="13" font-weight="700">Manual Vendor Portals</text>
+    <text x="270" y="114" fill="#d0d7e2" font-size="11">• Lookup PIDs on Cisco/F5</text>
+    <text x="270" y="132" fill="#d0d7e2" font-size="11">• Manual EoL/EoS flagging</text>
+    <text x="270" y="150" fill="#d0d7e2" font-size="11">• Static point-in-time sheet</text>
+    <text x="270" y="178" fill="#ff6b6b" font-size="11" font-weight="700">Duration: 1–3 Days</text>
 
-    <rect x="238" y="62" width="346" height="96" rx="8" fill="#181526" stroke="#ff6b6b" stroke-opacity="0.45"/>
-    <text x="252" y="86" fill="#ff6b6b" font-size="12" font-weight="700">Manual CLI &amp; Spreadsheet Collection</text>
-    <text x="252" y="105" fill="#d0d7e2" font-size="11">• SSH into each device; run show version / tmsh</text>
-    <text x="252" y="122" fill="#d0d7e2" font-size="11">• Copy/paste into Excel; high risk of stale or</text>
-    <text x="252" y="138" fill="#d0d7e2" font-size="11">  missed hosts (2–5 days across large fleets)</text>
+    <line x1="466" y1="121" x2="490" y2="121" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arrowRed)"/>
 
-    <rect x="596" y="62" width="348" height="96" rx="8" fill="#102027" stroke="#38d9a9" stroke-opacity="0.45"/>
-    <text x="610" y="86" fill="#38d9a9" font-size="12" font-weight="700">Automated SolarWinds / API / Inventory Pull</text>
-    <text x="610" y="105" fill="#d0d7e2" font-size="11">• Scheduled SWQL / REST API / Netmiko pull</text>
-    <text x="610" y="122" fill="#d0d7e2" font-size="11">• Normalized JSON/CSV snapshot with timestamps</text>
-    <text x="610" y="138" fill="#d0d7e2" font-size="11">• Instant drift detection vs. golden baseline (&lt; 5 min)</text>
+    <!-- Step 3 -->
+    <rect x="492" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#ff6b6b" stroke-opacity="0.55"/>
+    <text x="506" y="72" fill="#4ea1ff" font-size="11" font-weight="700">3. PLATFORM DOCS</text>
+    <text x="506" y="92" fill="#ff6b6b" font-size="13" font-weight="700">Manual Visio / CMDB</text>
+    <text x="506" y="114" fill="#d0d7e2" font-size="11">• Hand-edit Visio &amp; racks</text>
+    <text x="506" y="132" fill="#d0d7e2" font-size="11">• Manual CMDB CI updates</text>
+    <text x="506" y="150" fill="#d0d7e2" font-size="11">• High drift &amp; broken links</text>
+    <text x="506" y="178" fill="#ff6b6b" font-size="11" font-weight="700">Duration: 2–4 Days</text>
 
-    <!-- Phase 2: Platform Support (EoL/EoS) -->
-    <rect x="16" y="172" width="210" height="96" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-opacity="0.45"/>
-    <text x="30" y="198" fill="#4ea1ff" font-size="13" font-weight="700">2. Platform Support</text>
-    <text x="30" y="216" fill="#9fb0d0" font-size="11">End-of-Life (EoL) &amp;</text>
-    <text x="30" y="232" fill="#9fb0d0" font-size="11">End-of-Support (EoS)</text>
-    <text x="30" y="252" fill="#ffd43b" font-size="11" font-weight="600">Lifecycle Risk Check</text>
+    <line x1="702" y1="121" x2="726" y2="121" stroke="#ff6b6b" stroke-width="2" marker-end="url(#arrowRed)"/>
 
-    <rect x="238" y="172" width="346" height="96" rx="8" fill="#181526" stroke="#ff6b6b" stroke-opacity="0.45"/>
-    <text x="252" y="196" fill="#ff6b6b" font-size="12" font-weight="700">Manual Vendor Portal Lookups</text>
-    <text x="252" y="215" fill="#d0d7e2" font-size="11">• Cross-check PIDs/serials on Cisco &amp; F5 portals</text>
-    <text x="252" y="232" fill="#d0d7e2" font-size="11">• Manually flag EoL/EoS dates &amp; PSIRT advisories</text>
-    <text x="252" y="248" fill="#d0d7e2" font-size="11">• Point-in-time snapshot; quickly outdated (1–3 days)</text>
+    <!-- Step 4 -->
+    <rect x="728" y="48" width="212" height="146" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-opacity="0.7"/>
+    <text x="742" y="72" fill="#ffd43b" font-size="11" font-weight="700">4. TESTING &amp; SIGNOFF</text>
+    <text x="742" y="92" fill="#ffd43b" font-size="13" font-weight="700">Manual Reconciliation</text>
+    <text x="742" y="114" fill="#d0d7e2" font-size="11">• Ad-hoc ping/traceroute</text>
+    <text x="742" y="132" fill="#d0d7e2" font-size="11">• Email threads for signoff</text>
+    <text x="742" y="150" fill="#d0d7e2" font-size="11">• Project Owner Testing</text>
+    <text x="742" y="178" fill="#ff6b6b" font-size="11" font-weight="700">Total: ~1–2+ Weeks</text>
+  </svg>
+</div>
 
-    <rect x="596" y="172" width="348" height="96" rx="8" fill="#102027" stroke="#38d9a9" stroke-opacity="0.45"/>
-    <text x="610" y="196" fill="#38d9a9" font-size="12" font-weight="700">Automated EoL/EoS Reconciliation</text>
-    <text x="610" y="215" fill="#d0d7e2" font-size="11">• Automated vendor API / EoL feed matching</text>
-    <text x="610" y="232" fill="#d0d7e2" font-size="11">• Flags hardware/software nearing EoS &amp; CVEs</text>
-    <text x="610" y="248" fill="#d0d7e2" font-size="11">• Continuous compliance scoring &amp; alerts (&lt; 2 min)</text>
+## Timeline 2 — Automated Audit Timeline (Minutes/Hours)
 
-    <!-- Phase 3: Platform Documentation -->
-    <rect x="16" y="282" width="210" height="96" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-opacity="0.45"/>
-    <text x="30" y="308" fill="#4ea1ff" font-size="13" font-weight="700">3. Platform Docs</text>
-    <text x="30" y="326" fill="#9fb0d0" font-size="11">Topologies, Racks, CMDB</text>
-    <text x="30" y="342" fill="#9fb0d0" font-size="11">&amp; Navigation Integrity</text>
-    <text x="30" y="362" fill="#ffd43b" font-size="11" font-weight="600">Source-of-Truth Sync</text>
+<div class="audit-timeline-wrap" style="background:#0b1020;border:1px solid #1e2a4a;border-radius:12px;padding:20px;margin:16px 0;font-family:Roboto,system-ui,-apple-system,sans-serif;color:#e6edf3;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+    <div>
+      <div style="font-size:18px;font-weight:700;color:#38d9a9;letter-spacing:0.2px;">Timeline 2 — Automated Audit Timeline (Minutes / Hours)</div>
+      <div style="font-size:12px;color:#9fb0d0;margin-top:2px;">Repeatable pipeline from API/SolarWinds pull through cisco-visio, network-audit-and-inventory, and check_nav.py</div>
+    </div>
+    <div style="display:flex;gap:14px;font-size:12px;align-items:center;">
+      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#38d9a9;display:inline-block;"></span>Automated Step</span>
+      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#4ea1ff;display:inline-block;"></span>Phase</span>
+      <span style="display:inline-flex;align-items:center;gap:6px;"><span style="width:10px;height:10px;border-radius:2px;background:#ffd43b;display:inline-block;"></span>Signoff Gate</span>
+    </div>
+  </div>
 
-    <rect x="238" y="282" width="346" height="96" rx="8" fill="#181526" stroke="#ff6b6b" stroke-opacity="0.45"/>
-    <text x="252" y="306" fill="#ff6b6b" font-size="12" font-weight="700">Manual Visio &amp; CMDB Updates</text>
-    <text x="252" y="325" fill="#d0d7e2" font-size="11">• Hand-edit Visio diagrams &amp; rack elevations</text>
-    <text x="252" y="342" fill="#d0d7e2" font-size="11">• Manual CMDB CI updates; broken links/drift</text>
-    <text x="252" y="358" fill="#d0d7e2" font-size="11">• High labor overhead; lags behind changes (2–4 days)</text>
+  <svg viewBox="0 0 960 220" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline 2: Automated Audit Timeline (Minutes/Hours)">
+    <defs>
+      <linearGradient id="bgGradAuto" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#131a2e"/>
+        <stop offset="100%" stop-color="#0b1020"/>
+      </linearGradient>
+      <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#38d9a9"/>
+      </marker>
+    </defs>
 
-    <rect x="596" y="282" width="348" height="96" rx="8" fill="#102027" stroke="#38d9a9" stroke-opacity="0.45"/>
-    <text x="610" y="306" fill="#38d9a9" font-size="12" font-weight="700">cisco-visio / network-audit-and-inventory / check_nav.py</text>
-    <text x="610" y="325" fill="#d0d7e2" font-size="11">• Auto-generate .vsdx topologies &amp; rack elevations</text>
-    <text x="610" y="342" fill="#d0d7e2" font-size="11">• Reconcile CMDB vs. live inventory automatically</text>
-    <text x="610" y="358" fill="#d0d7e2" font-size="11">• Validate docs &amp; nav with check_nav.py (&lt; 10 min)</text>
+    <rect x="0" y="0" width="960" height="220" rx="10" fill="url(#bgGradAuto)" stroke="#1e2a4a" stroke-width="1"/>
 
-    <!-- Phase 4: Testing & Project Owner Testing Signoff -->
-    <rect x="16" y="392" width="210" height="106" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-opacity="0.65"/>
-    <text x="30" y="418" fill="#ffd43b" font-size="13" font-weight="700">4. Testing &amp; Signoff</text>
-    <text x="30" y="436" fill="#9fb0d0" font-size="11">Validation, Evidence &amp;</text>
-    <text x="30" y="452" fill="#9fb0d0" font-size="11">Project Owner Testing</text>
-    <text x="30" y="468" fill="#9fb0d0" font-size="11">Signoff Gate</text>
-    <text x="30" y="486" fill="#ffd43b" font-size="11" font-weight="600">CAB / Release Gate</text>
+    <!-- Timeline Axis -->
+    <line x1="40" y1="32" x2="920" y2="32" stroke="#253358" stroke-width="2"/>
+    <text x="40" y="22" fill="#38d9a9" font-size="11" font-weight="600">T+0–5 MIN</text>
+    <text x="275" y="22" fill="#38d9a9" font-size="11" font-weight="600">T+5–7 MIN</text>
+    <text x="515" y="22" fill="#38d9a9" font-size="11" font-weight="600">T+7–17 MIN</text>
+    <text x="760" y="22" fill="#ffd43b" font-size="11" font-weight="700">&lt; 1 HOUR (SIGNOFF)</text>
 
-    <rect x="238" y="392" width="346" height="106" rx="8" fill="#181526" stroke="#ff6b6b" stroke-opacity="0.45"/>
-    <text x="252" y="416" fill="#ff6b6b" font-size="12" font-weight="700">Manual Test &amp; Email Signoff</text>
-    <text x="252" y="435" fill="#d0d7e2" font-size="11">• Ad-hoc ping/traceroute &amp; manual screenshots</text>
-    <text x="252" y="452" fill="#d0d7e2" font-size="11">• Email threads chasing Project Owner signoff</text>
-    <text x="252" y="468" fill="#d0d7e2" font-size="11">• Total Manual Cycle: ~1–2+ Weeks</text>
+    <!-- Step 1 -->
+    <rect x="20" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-opacity="0.55"/>
+    <text x="34" y="72" fill="#4ea1ff" font-size="11" font-weight="700">1. PLATFORM VERSION</text>
+    <text x="34" y="92" fill="#38d9a9" font-size="13" font-weight="700">SolarWinds / API Pull</text>
+    <text x="34" y="114" fill="#d0d7e2" font-size="11">• Scheduled SWQL / REST pull</text>
+    <text x="34" y="132" fill="#d0d7e2" font-size="11">• Normalized JSON/CSV</text>
+    <text x="34" y="150" fill="#d0d7e2" font-size="11">• Instant baseline drift check</text>
+    <text x="34" y="178" fill="#38d9a9" font-size="11" font-weight="700">Duration: &lt; 5 Minutes</text>
 
-    <rect x="596" y="392" width="348" height="106" rx="8" fill="#102027" stroke="#38d9a9" stroke-opacity="0.45"/>
-    <text x="610" y="416" fill="#38d9a9" font-size="12" font-weight="700">Automated Validation &amp; Owner Signoff</text>
-    <text x="610" y="435" fill="#d0d7e2" font-size="11">• Automated pre/post-change diff &amp; health checks</text>
-    <text x="610" y="452" fill="#d0d7e2" font-size="11">• Structured evidence pack for Project Owner signoff</text>
-    <text x="610" y="468" fill="#38d9a9" font-size="11" font-weight="700">• Total Automated Cycle: &lt; 1 Hour (Repeatable)</text>
+    <line x1="230" y1="121" x2="254" y2="121" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+    <!-- Step 2 -->
+    <rect x="256" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-opacity="0.55"/>
+    <text x="270" y="72" fill="#4ea1ff" font-size="11" font-weight="700">2. PLATFORM SUPPORT</text>
+    <text x="270" y="92" fill="#38d9a9" font-size="13" font-weight="700">Auto EoL/EoS Reconcile</text>
+    <text x="270" y="114" fill="#d0d7e2" font-size="11">• Vendor API / EoL feed match</text>
+    <text x="270" y="132" fill="#d0d7e2" font-size="11">• Flags EoS &amp; PSIRT/CVEs</text>
+    <text x="270" y="150" fill="#d0d7e2" font-size="11">• Continuous risk scoring</text>
+    <text x="270" y="178" fill="#38d9a9" font-size="11" font-weight="700">Duration: &lt; 2 Minutes</text>
+
+    <line x1="466" y1="121" x2="490" y2="121" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+    <!-- Step 3 -->
+    <rect x="492" y="48" width="210" height="146" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-opacity="0.55"/>
+    <text x="506" y="72" fill="#4ea1ff" font-size="11" font-weight="700">3. PLATFORM DOCS</text>
+    <text x="506" y="92" fill="#38d9a9" font-size="13" font-weight="700">Automated Docs Pipeline</text>
+    <text x="506" y="114" fill="#d0d7e2" font-size="11">• cisco-visio (.vsdx/racks)</text>
+    <text x="506" y="132" fill="#d0d7e2" font-size="11">• network-audit-and-inventory</text>
+    <text x="506" y="150" fill="#d0d7e2" font-size="11">• check_nav.py link/nav check</text>
+    <text x="506" y="178" fill="#38d9a9" font-size="11" font-weight="700">Duration: &lt; 10 Minutes</text>
+
+    <line x1="702" y1="121" x2="726" y2="121" stroke="#38d9a9" stroke-width="2" marker-end="url(#arrowGreen)"/>
+
+    <!-- Step 4 -->
+    <rect x="728" y="48" width="212" height="146" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-opacity="0.7"/>
+    <text x="742" y="72" fill="#ffd43b" font-size="11" font-weight="700">4. TESTING &amp; SIGNOFF</text>
+    <text x="742" y="92" fill="#ffd43b" font-size="13" font-weight="700">Auto Diff &amp; Signoff</text>
+    <text x="742" y="114" fill="#d0d7e2" font-size="11">• Pre/post-change diff</text>
+    <text x="742" y="132" fill="#d0d7e2" font-size="11">• Structured evidence pack</text>
+    <text x="742" y="150" fill="#d0d7e2" font-size="11">• Project Owner Testing</text>
+    <text x="742" y="178" fill="#38d9a9" font-size="11" font-weight="700">Total: &lt; 1 Hour</text>
   </svg>
 </div>
 
