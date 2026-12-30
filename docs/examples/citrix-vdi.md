@@ -55,14 +55,20 @@ A complete example of planning, building, testing, and rolling out Citrix Virtua
     <text x="361" y="135" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">HLD/LLD, Gate 1 &amp; Gate 2 Prep</text>
     <!-- Track 3 -->
     <text x="16" y="192" fill="#e2e8f0" font-size="12" font-weight="600">Citrix &amp; Net</text>
-    <text x="16" y="208" fill="#94a3b8" font-size="11">F5 / FW Validation</text>
-    <rect x="328" y="174" width="324" height="34" rx="6" fill="#38d9a9" fill-opacity="0.22" stroke="#38d9a9" stroke-width="1.5" />
-    <text x="490" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">StoreFront / VDA Build + F5 &amp; Firewall Validation</text>
+    <text x="16" y="208" fill="#94a3b8" font-size="11">F5 / FW / Testing</text>
+    <rect x="328" y="174" width="236" height="34" rx="6" fill="#38d9a9" fill-opacity="0.22" stroke="#38d9a9" stroke-width="1.5" />
+    <text x="446" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">StoreFront / VDA + F5 &amp; FW Validation</text>
+    <rect x="570" y="174" width="84" height="34" rx="6" fill="#38d9a9" fill-opacity="0.32" stroke="#38d9a9" stroke-width="1.5" />
+    <text x="612" y="195" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle">Testing</text>
     <!-- Track 4 -->
-    <text x="16" y="252" fill="#e2e8f0" font-size="12" font-weight="600">CAB, Readiness</text>
+    <text x="16" y="252" fill="#e2e8f0" font-size="12" font-weight="600">Signoff, CAB</text>
     <text x="16" y="268" fill="#94a3b8" font-size="11">&amp; Pilot Cutover</text>
-    <rect x="668" y="234" width="154" height="34" rx="6" fill="#ffd43b" fill-opacity="0.22" stroke="#ffd43b" stroke-width="1.5" />
-    <text x="745" y="255" fill="#f8fafc" font-size="11" font-weight="600" text-anchor="middle">Gate 2 CAB, Pilot &amp; Cutover</text>
+    <rect x="600" y="234" width="118" height="34" rx="6" fill="#ffd43b" fill-opacity="0.22" stroke="#ffd43b" stroke-width="1.5" />
+    <text x="659" y="248" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Project Owner</text>
+    <text x="659" y="261" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Testing Signoff</text>
+    <rect x="724" y="234" width="98" height="34" rx="6" fill="#ffd43b" fill-opacity="0.32" stroke="#ffd43b" stroke-width="1.5" />
+    <text x="773" y="248" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Gate 2 CAB &amp;</text>
+    <text x="773" y="261" fill="#f8fafc" font-size="10" font-weight="600" text-anchor="middle">Pilot Cutover</text>
     <!-- Footer note -->
     <text x="16" y="296" fill="#ffd43b" font-size="11">Note: Missing F5, Firewall, or Security signoffs at Week 1 kickoff will slip downstream build &amp; cutover dates.</text>
   </svg>
