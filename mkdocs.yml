@@ -62,18 +62,18 @@ nav:
       - Governance Checklist (Master): guide/GOVERNANCE-CHECKLIST-MASTER.md
       - Risk Management Guide: guide/RISK-MANAGEMENT-GUIDE.md
       - Stakeholder Engagement Plan: guide/STAKEHOLDER-ENGAGEMENT-PLAN.md
-    - Procurement & Deployment Guide: guide/PROCUREMENT-DEPLOYMENT-GUIDE.md
-    - Cross-Team Coordination Guide: guide/CROSS-TEAM-COORDINATION-GUIDE.md
-    - Tier Configuration Guide: guide/TIER_CONFIGURATION_GUIDE.md
-    - Load Testing Procedures: guide/LOAD-TESTING-PROCEDURES.md
-    - DR Testing Procedures: guide/DR-TESTING-PROCEDURES.md
-    - CAB Meeting Framework: guide/CAB-MEETING-FRAMEWORK.md
-    - Post-Implementation Review: guide/POST-IMPLEMENTATION-REVIEW.md
-    - Operational Handover Checklist: guide/OPERATIONAL-HANDOVER-CHECKLIST.md
-    - CMDB Integration: guide/CMDB-INTEGRATION.md
-    - Change Communication Templates: guide/CHANGE-COMMUNICATION-TEMPLATES.md
-    - Wireless WAP Deployment: guide/WIRELESS-WAP-DEPLOYMENT.md
-    - Guest Portal & ISP Failover: guide/GUEST-PORTAL-ISP-FAILOVER-GUIDE.md
+      - Procurement & Deployment Guide: guide/PROCUREMENT-DEPLOYMENT-GUIDE.md
+      - Cross-Team Coordination Guide: guide/CROSS-TEAM-COORDINATION-GUIDE.md
+      - Tier Configuration Guide: guide/TIER_CONFIGURATION_GUIDE.md
+      - Load Testing Procedures: guide/LOAD-TESTING-PROCEDURES.md
+      - DR Testing Procedures: guide/DR-TESTING-PROCEDURES.md
+      - CAB Meeting Framework: guide/CAB-MEETING-FRAMEWORK.md
+      - Post-Implementation Review: guide/POST-IMPLEMENTATION-REVIEW.md
+      - Operational Handover Checklist: guide/OPERATIONAL-HANDOVER-CHECKLIST.md
+      - CMDB Integration: guide/CMDB-INTEGRATION.md
+      - Change Communication Templates: guide/CHANGE-COMMUNICATION-TEMPLATES.md
+      - Wireless WAP Deployment: guide/WIRELESS-WAP-DEPLOYMENT.md
+      - Guest Portal & ISP Failover: guide/GUEST-PORTAL-ISP-FAILOVER-GUIDE.md
       - PM-to-Engineering Handoff Questionnaire: guide/PM-TO-ENGINEERING-HANDOFF-QUESTIONNAIRE.md
   - Project Templates:
       - Rack Build: templates/rack-build.md
