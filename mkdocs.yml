@@ -117,6 +117,7 @@ nav:
       - WiFi Assessment Questionnaire: networking/WiFi-Assessment-Questionnaire.md
       - Guest Portal & ISP Guide: networking/Guest-Portal-ISP-Guide.md
   - Examples:
+      - Audit Comparison Timeline: examples/audit-comparison-timeline.md
       - Data Center Modernization: examples/data-center-modernization.md
       - Rack and Stack Implementation: examples/rack-and-stack.md
       - Citrix VDI Rollout: examples/citrix-vdi.md
