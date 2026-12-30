@@ -1962,7 +1962,7 @@ Source: [data-center-modernization.md](data-center-modernization.md)
 <svg viewBox="0 0 960 290" xmlns="http://www.w3.org/2000/svg" width="100%" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
   <rect width="960" height="290" rx="10" fill="#0b1020"/>
   <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">Resource &amp; Budget S-Curve: Equipment Spend vs. Labor</text>
-  <text x="24" y="48" fill="#94a3b8" font-size="11">Equipment CapEx ($320K, sharp PO/Delivery step-up W4–W7) vs. Labor Spend ($160K–$220K, ~1 wk per $50K labor)</text>
+  <text x="24" y="48" fill="#94a3b8" font-size="11">Equipment CapEx ($320K, sharp PO → Delivery → Invoice step-up W4–W7) vs. Labor Spend ($160K–$220K, ~1 wk per $50K labor)</text>
   <!-- Legend -->
   <line x1="600" y1="28" x2="622" y2="28" stroke="#4ea1ff" stroke-width="3"/>
   <circle cx="611" cy="28" r="3.5" fill="#4ea1ff"/>
@@ -1997,9 +1997,9 @@ Source: [data-center-modernization.md](data-center-modernization.md)
     <text x="888" y="115">75%</text>
     <text x="888" y="79">100% CapEx</text>
   </g>
-  <!-- PO / Delivery Window Highlight (W4-W7) -->
+  <!-- PO → Delivery → Invoice Window Highlight (W4-W7) -->
   <rect x="200" y="76" width="120" height="144" fill="#4ea1ff" fill-opacity="0.07"/>
-  <text x="260" y="90" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="600">PO / Delivery (W4–W7)</text>
+  <text x="260" y="90" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="600">PO → Delivery → Invoice (W4–W7)</text>
   <!-- Equipment Spend Curve (#4ea1ff): low W1-W3, sharp step-up W4-W7, plateau 100% CapEx ($320K) -->
   <path d="M 80,220 L 160,214 C 195,212 205,208 220,192 C 245,160 275,92 320,78 L 880,76" fill="none" stroke="#4ea1ff" stroke-width="3"/>
   <circle cx="160" cy="214" r="4" fill="#4ea1ff"/>
@@ -2031,7 +2031,7 @@ Source: [data-center-modernization.md](data-center-modernization.md)
   </g>
   <g fill="#94a3b8" font-size="10" text-anchor="middle">
     <text x="140" y="258">Initiation / AIA &amp; LLD</text>
-    <text x="260" y="258">PO / Delivery</text>
+    <text x="260" y="258">PO → Delivery → Invoice</text>
     <text x="440" y="258">Rack &amp; Stack</text>
     <text x="640" y="258">Functional Testing</text>
     <text x="820" y="258">Cutover / Handover</text>
