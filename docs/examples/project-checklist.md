@@ -216,8 +216,8 @@ Use this checklist to validate a project before moving from development to produ
 - [ ] On-call runbook exists with escalation contacts and rollback steps.
 
 ## 5. Stakeholder Sign-Off
-- **Business / Stakeholder Sponsor:** ______________________  **Date:** __________
-- **Network / Infrastructure Lead:** ______________________  **Date:** __________
-- **Security / Compliance Reviewer:** ____________________  **Date:** __________
-- **Platform / SRE Reviewer:** ___________________________  **Date:** __________
-- **Operations / Day-2 Owner:** __________________________  **Date:** __________
+- [ ] **Business / Stakeholder Sponsor:** Confirms the delivered capability meets business requirements, SLA targets, and go-live timing.
+- [ ] **Network / Infrastructure Lead:** Verifies L1–L3 connectivity, routing, firewall/F5 VIPs, and physical/virtual capacity are production-ready.
+- [ ] **Security / Compliance Reviewer:** Confirms vulnerability scans, TLS/cipher posture, access controls, and audit logging meet policy.
+- [ ] **Platform / SRE Reviewer:** Validates monitoring, alerting, capacity headroom, backups, and automated rollback/failover readiness.
+- [ ] **Operations / Day-2 Owner:** Confirms runbooks, escalation paths, CMDB records, and on-call support handoff are complete before cutover.
