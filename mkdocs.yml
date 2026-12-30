@@ -67,7 +67,23 @@ nav:
       - Tier Configuration Guide: guide/TIER_CONFIGURATION_GUIDE.md
       - Load Testing Procedures: guide/LOAD-TESTING-PROCEDURES.md
       - DR Testing Procedures: guide/DR-TESTING-PROCEDURES.md
-      - CAB Meeting Framework: guide/CAB-MEETING-FRAMEWORK.md
+        - CAB Meeting Framework: guide/CAB-MEETING-FRAMEWORK.md
+      - Contingency Scenario Playbooks: guide/CONTINGENCY-SCENARIO-PLAYBOOKS.md
+      - AIA Designer Skill Set: guide/AIA-DESIGNER-SKILL-SET.md
+      - LLD Designer Skill Set: guide/LLD-DESIGNER-SKILL-SET.md
+      - ITIL 4 Terminology Mapping: guide/ITIL4-TERMINOLOGY-MAPPING.md
+      - Change Management Success Factors: guide/change-management-success-factors.md
+      - Critical Path Analysis: guide/critical-path-analysis.md
+      - Design Approval Gate: guide/design-approval-gate.md
+      - Flowchart Documentation Map: guide/flowchart-documentation-map.md
+      - Hardware Delivery Tracking: guide/hardware-delivery-tracking.md
+      - Hardware Installation & Rack Stack: guide/hardware-installation-rackstack.md
+      - Hardware Tracking & Labor Hours: guide/hardware-tracking-labor-hours.md
+      - Interconnect Deployment Skill: guide/interconnect-deployment-skill.md
+      - Networking BOM Skill: guide/networking-bom-skill.md
+      - Phase Mapping Guide: guide/phase-mapping-guide.md
+      - Project Performance Targets: guide/project-performance-targets.md
+      - Testing Milestones Framework: guide/testing-milestones-framework.md
       - Post-Implementation Review: guide/POST-IMPLEMENTATION-REVIEW.md
       - Operational Handover Checklist: guide/OPERATIONAL-HANDOVER-CHECKLIST.md
       - CMDB Integration: guide/CMDB-INTEGRATION.md
@@ -79,6 +95,7 @@ nav:
       - Rack Build: templates/rack-build.md
       - Data Center Redo: templates/data-center-redo.md
       - Install an F5 VIP and iRule: templates/f5-vip-irule.md
+      - Infrastructure Deployment: templates/infrastructure-deployment.md
   - Networking:
       - Networking Projects: networking/overview.md
       - Project Types (AIA, LLD, DMZ, VPN, Branch): networking/project-types-advanced.md
@@ -90,6 +107,11 @@ nav:
       - Device Categories: networking/device-categories.md
       - Vendor Comparison: networking/vendor-comparison.md
       - Deployment Checklist: networking/deployment-checklist.md
+      - AIA Skill Set: networking/aia-skill-set.md
+      - LLD Skill Set: networking/lld-skill-set.md
+      - Wireless WAP Deployment Guide: networking/Wireless-WAP-Deployment-Guide.md
+      - WiFi Assessment Questionnaire: networking/WiFi-Assessment-Questionnaire.md
+      - Guest Portal & ISP Guide: networking/Guest-Portal-ISP-Guide.md
   - Examples:
       - Data Center Modernization: examples/data-center-modernization.md
       - Rack and Stack Implementation: examples/rack-and-stack.md
@@ -101,10 +123,14 @@ nav:
       # TODO: Missing pages - added to TODO-NEXT-SESSION.md
       - AWS Migration: examples/aws-migration.md
       - Mobile App Release: examples/mobile-app.md
+      - Capacity Report: examples/capacity-report.md
+      - Project Checklist: examples/project-checklist.md
   - Reference:
       - ITIL 4 Framework: reference/itil-framework.md
       - Glossary: reference/glossary.md
       - FAQ: reference/faq.md
+      - Comprehensive FAQ: reference/FAQ-COMPREHENSIVE.md
+      - ITIL 4 Service Lifecycle: reference/ITIL4-SERVICE-LIFECYCLE.md
   - About: about.md
 
 extra_css:

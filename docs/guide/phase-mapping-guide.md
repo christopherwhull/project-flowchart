@@ -15,9 +15,9 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │  └─ [Project Planning](project-planning.md) — Project intake & planning    │
 │  │                                                              │
 │  ├─ Architecture & Design Development                          │
-│  │  ├─ [LLD Skill Set](lld-skill-set.md)                      │
+│  │  ├─ [LLD Skill Set](../networking/lld-skill-set.md)                      │
 │  │  │  └─ Design Phase: Detailed network specifications       │
-│  │  └─ [AIA Skill Set](aia-skill-set.md)                      │
+│  │  └─ [AIA Skill Set](../networking/aia-skill-set.md)                      │
 │  │     └─ Design Phase: Application integration architecture  │
 │  │                                                              │
 │  ├─ Equipment & Procurement Planning                           │
@@ -25,7 +25,7 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │  │  ├─ Equipment selection & vendor evaluation             │
 │  │  │  ├─ Cost estimation                                     │
 │  │  │  └─ Lead time planning (order Week 1!)                  │
-│  │  └─ [Critical Path Analysis](critical-path-analysis-draft.md)
+│  │  └─ [Critical Path Analysis](critical-path-analysis.md)
 │  │     ├─ Task dependency mapping                             │
 │  │     ├─ Resource planning                                   │
 │  │     └─ Timeline development                                │
@@ -38,13 +38,13 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │     └─ Create PM tracking dashboard                        │
 │  │                                                              │
 │  ├─ Infrastructure & Facilities Planning                       │
-│  │  └─ [Hardware Installation & Rack & Stack](hardware-installation-rackstack-draft.md)
+│  │  └─ [Hardware Installation & Rack & Stack](hardware-installation-rackstack.md)
 │  │     ├─ Rack Power & Space Planning                         │
 │  │     ├─ Detailed rack layout design                         │
 │  │     └─ PDU sizing and thermal planning                     │
 │  │                                                              │
 │  └─ Licensing Strategy                                         │
-│     └─ [Licensing Tracking](licensing-tracking-draft.md)       │
+│     └─ [Licensing Tracking](networking-bom-skill.md)       │
 │        └─ License inventory planning                          │
 │                                                                 │
 │  GATE: Design Review Approval ✓                               │
@@ -57,9 +57,9 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  ├─ Change Approval & RFC Preparation                         │
-│  │  ├─ [LLD Project Templates](lld-skill-set.md#templates)   │
+│  │  ├─ [LLD Project Templates](../networking/lld-skill-set.md#templates)   │
 │  │  │  └─ Design specification finalization                   │
-│  │  └─ [AIA Project Templates](aia-skill-set.md#templates)   │
+│  │  └─ [AIA Project Templates](../networking/aia-skill-set.md#templates)   │
 │  │     └─ Architecture sign-off                               │
 │  │                                                              │
 │  ├─ Procurement Authorization                                 │
@@ -69,7 +69,7 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │     └─ **EQUIPMENT ORDERS PLACED (Week 1!)**              │
 │  │                                                              │
 │  ├─ Timeline & Resource Approval                              │
-│  │  └─ [Critical Path Analysis](critical-path-analysis-draft.md)
+│  │  └─ [Critical Path Analysis](critical-path-analysis.md)
 │  │     ├─ Critical path finalized                             │
 │  │     ├─ Resource allocation approved                        │
 │  │     └─ Budget approved                                     │
@@ -79,9 +79,9 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │     └─ Phase 1: Test plan approval by client               │
 │  │                                                              │
 │  └─ Infrastructure Authorization                              │
-│     ├─ [Rack & Stack Procedures](hardware-installation-rackstack-draft.md)
+│     ├─ [Rack & Stack Procedures](hardware-installation-rackstack.md)
 │     │  └─ Space allocation approved                           │
-│     └─ [Licensing Tracking](licensing-tracking-draft.md)       │
+│     └─ [Licensing Tracking](networking-bom-skill.md)       │
 │        └─ License procurement plan approved                   │
 │                                                                 │
 │  GATE: Change Authorization Approval ✓                        │
@@ -97,17 +97,17 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  ├─ Procurement & Delivery (Weeks 7-9)                        │
 │  │  ├─ [Networking BOM](networking-bom-skill.md)              │
 │  │  │  └─ Equipment tracking against delivery timeline        │
-│  │  ├─ [Hardware Delivery Tracking](hardware-delivery-tracking-draft.md)
+│  │  ├─ [Hardware Delivery Tracking](hardware-delivery-tracking.md)
 │  │  │  ├─ Expected vs. actual delivery tracking               │
 │  │  │  ├─ Receipt & inspection                                │
 │  │  │  ├─ Serial number documentation                         │
 │  │  │  ├─ Storage & security                                  │
 │  │  │  └─ DOA/RMA claims                                      │
-│  │  └─ [Critical Path Analysis](critical-path-analysis-draft.md)
+│  │  └─ [Critical Path Analysis](critical-path-analysis.md)
 │  │     └─ Equipment delivery bottleneck monitoring            │
 │  │                                                              │
 │  ├─ Hardware Preparation (Weeks 8-9)                          │
-│  │  └─ [Hardware Burn-In & Validation](hardware-burnin-validation-draft.md)
+│  │  └─ [Hardware Burn-In & Validation](testing-milestones.md)
 │  │     ├─ Pre-deployment equipment testing                    │
 │  │     ├─ 24-72 hour burn-in procedures                       │
 │  │     ├─ Temperature & stress testing                        │
@@ -115,7 +115,7 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │     └─ Configuration baseline establishment                │
 │  │                                                              │
 │  ├─ Infrastructure Installation (Weeks 9-11)                  │
-│  │  ├─ [Hardware Installation & Rack & Stack](hardware-installation-rackstack-draft.md)
+│  │  ├─ [Hardware Installation & Rack & Stack](hardware-installation-rackstack.md)
 │  │  │  ├─ Rack structural assembly                            │
 │  │  │  ├─ Equipment installation (bottom-to-top)              │
 │  │  │  ├─ Power and network cabling                           │
@@ -129,12 +129,12 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │     └─ Testing between each stage                          │
 │  │                                                              │
 │  ├─ Configuration & Deployment (Weeks 9-15)                   │
-│  │  ├─ [LLD Project Execution](lld-skill-set.md#execution)   │
+│  │  ├─ [LLD Project Execution](../networking/lld-skill-set.md#execution)   │
 │  │  │  ├─ Configure per detailed design specs                 │
 │  │  │  ├─ Interface configuration                             │
 │  │  │  ├─ Routing protocol configuration                      │
 │  │  │  └─ Performance tuning per stage                        │
-│  │  ├─ [AIA Project Execution](aia-skill-set.md#execution)   │
+│  │  ├─ [AIA Project Execution](../networking/aia-skill-set.md#execution)   │
 │  │  │  ├─ Application integration configuration               │
 │  │  │  ├─ Data flow implementation                            │
 │  │  │  └─ Multi-environment validation                        │
@@ -157,13 +157,13 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │     └─ PM tracking dashboard (real-time)                   │
 │  │                                                              │
 │  ├─ License Activation (Weeks 10-15)                          │
-│  │  └─ [Licensing Tracking](licensing-tracking-draft.md)       │
+│  │  └─ [Licensing Tracking](networking-bom-skill.md)       │
 │  │     ├─ Activation codes applied                            │
 │  │     ├─ License inventory updated                           │
 │  │     └─ Compliance verified                                 │
 │  │                                                              │
 │  └─ Resource Management                                       │
-│     └─ [Critical Path Analysis](critical-path-analysis-draft.md)
+│     └─ [Critical Path Analysis](critical-path-analysis.md)
 │        ├─ Weekly critical path status reports                 │
 │        ├─ Issue escalation and resolution                     │
 │        ├─ What-if scenario execution                          │
@@ -196,13 +196,13 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │  ├─ [Interconnect Deployment](interconnect-deployment-skill.md)
 │  │  │  ├─ Final validation & sign-off                         │
 │  │  │  └─ Handover to operations                              │
-│  │  └─ [Critical Path Analysis](critical-path-analysis-draft.md)
+│  │  └─ [Critical Path Analysis](critical-path-analysis.md)
 │  │     └─ Final project wrap-up report                        │
 │  │                                                              │
 │  ├─ Operations Handover (Week 16-17)                          │
-│  │  ├─ [Licensing Tracking](licensing-tracking-draft.md)       │
+│  │  ├─ [Licensing Tracking](networking-bom-skill.md)       │
 │  │  │  └─ License verification for operations                 │
-│  │  ├─ [Hardware Installation](hardware-installation-rackstack-draft.md)
+│  │  ├─ [Hardware Installation](hardware-installation-rackstack.md)
 │  │  │  └─ Operational documentation & procedures              │
 │  │  └─ [Interconnect Deployment](interconnect-deployment-skill.md)
 │  │     └─ Ops team training & knowledge transfer              │
@@ -212,7 +212,7 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 │  │     └─ Establish performance baseline for future           │
 │  │                                                              │
 │  └─ Lessons Learned (Week 17-20)                              │
-│     ├─ [Critical Path Analysis](critical-path-analysis-draft.md)
+│     ├─ [Critical Path Analysis](critical-path-analysis.md)
 │     │  └─ Timeline and resource lessons                       │
 │     ├─ [Testing Milestones Framework](testing-milestones-framework.md)
 │     │  └─ Testing process improvements                        │
@@ -234,20 +234,20 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 
 ### **Project Management & Planning**
 - [Project Planning](project-planning.md) — **Phase 1** (Govern & Design) — Project questionnaire and framework
-- [Critical Path Analysis](critical-path-analysis-draft.md) — **Phase 1-4** — Timeline, resources, budget
+- [Critical Path Analysis](critical-path-analysis.md) — **Phase 1-4** — Timeline, resources, budget
 
 ### **Architecture & Design**
-- [LLD Skill Set](lld-skill-set.md) — **Phase 1** (design), **Phase 3** (implementation)
-- [AIA Skill Set](aia-skill-set.md) — **Phase 1** (design), **Phase 3** (implementation)
+- [LLD Skill Set](../networking/lld-skill-set.md) — **Phase 1** (design), **Phase 3** (implementation)
+- [AIA Skill Set](../networking/aia-skill-set.md) — **Phase 1** (design), **Phase 3** (implementation)
 
 ### **Procurement & Equipment**
 - [Networking BOM Skill](networking-bom-skill.md) — **Phase 1** (planning), **Phase 2** (authorization), **Phase 3** (delivery)
-- [Hardware Delivery Tracking](hardware-delivery-tracking-draft.md) — **Phase 3** (Weeks 7-9)
-- [Licensing Tracking](licensing-tracking-draft.md) — **Phase 1** (planning), **Phase 3** (activation), **Phase 4** (operations)
+- [Hardware Delivery Tracking](hardware-delivery-tracking.md) — **Phase 3** (Weeks 7-9)
+- [Licensing Tracking](networking-bom-skill.md) — **Phase 1** (planning), **Phase 3** (activation), **Phase 4** (operations)
 
 ### **Hardware & Infrastructure**
-- [Hardware Burn-In & Validation](hardware-burnin-validation-draft.md) — **Phase 3** (Weeks 8-9)
-- [Hardware Installation & Rack & Stack](hardware-installation-rackstack-draft.md) — **Phase 1** (planning), **Phase 3** (Weeks 9-11)
+- [Hardware Burn-In & Validation](testing-milestones.md) — **Phase 3** (Weeks 8-9)
+- [Hardware Installation & Rack & Stack](hardware-installation-rackstack.md) — **Phase 1** (planning), **Phase 3** (Weeks 9-11)
 
 ### **Deployment & Integration**
 - [Interconnect Deployment Skill](interconnect-deployment-skill.md) — **Phase 3** (Weeks 9-15) & **Phase 4**
@@ -260,12 +260,12 @@ This guide maps all documentation items to their corresponding ITIL 4 project ph
 ## Navigation Tips
 
 **Find by Activity:**
-- "I need to design the network" → [LLD Skill Set](lld-skill-set.md)
+- "I need to design the network" → [LLD Skill Set](../networking/lld-skill-set.md)
 - "I need to procure equipment" → [Networking BOM Skill](networking-bom-skill.md)
-- "I need to track the project timeline" → [Critical Path Analysis](critical-path-analysis-draft.md)
+- "I need to track the project timeline" → [Critical Path Analysis](critical-path-analysis.md)
 - "I need to set up testing" → [Testing Milestones Framework](testing-milestones-framework.md)
 - "I need to deploy interconnects" → [Interconnect Deployment Skill](interconnect-deployment-skill.md)
-- "I need to install hardware" → [Hardware Installation & Rack & Stack](hardware-installation-rackstack-draft.md)
+- "I need to install hardware" → [Hardware Installation & Rack & Stack](hardware-installation-rackstack.md)
 
 **Find by Phase:**
 - **Phase 1 (Govern & Design):** SKILL.md, LLD, AIA, BOM, Critical Path, Testing Plan, Rack Planning, Licensing

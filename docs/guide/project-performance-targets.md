@@ -10363,7 +10363,7 @@ HOW TO ADAPT THESE TEMPLATES FOR YOUR ORGANIZATION:
 ## Related Documentation
 
 - [Testing Milestones Framework](testing-milestones-framework.md) — Load testing based on these metrics
-- [Critical Path Analysis](critical-path-analysis-draft.md) — Timeline adjusted for performance testing
+- [Critical Path Analysis](critical-path-analysis.md) — Timeline adjusted for performance testing
 - [Performance Testing](../guide/testing-milestones-framework.md#performance-testing) — Detailed performance test procedures
 - [Interconnect Deployment](interconnect-deployment-skill.md) — Multi-region connectivity and failover
 
@@ -10459,7 +10459,7 @@ DURING FAILOVER (CRITICAL):
 
 **Testing & Validation:**
 - [Testing Milestones Framework](testing-milestones-framework.md) — Load testing procedures based on these metrics
-- [Critical Path Analysis](critical-path-analysis-draft.md) — Timeline adjusted for performance testing
+- [Critical Path Analysis](critical-path-analysis.md) — Timeline adjusted for performance testing
 - [Performance Testing](../guide/testing-milestones-framework.md#performance-testing) — Detailed performance test procedures
 
 **Infrastructure Planning:**
