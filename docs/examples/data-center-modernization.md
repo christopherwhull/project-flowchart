@@ -394,59 +394,83 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
 ### 4. Resource & Budget S-Curve / FTE Allocation
 
 <div style="background:#0b1020;padding:16px;border-radius:12px;border:1px solid #1e293b;margin:16px 0;">
-<svg viewBox="0 0 960 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
-  <rect width="960" height="270" rx="10" fill="#0b1020"/>
-  <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">Resource &amp; Budget S-Curve / FTE Allocation</text>
-  <text x="24" y="48" fill="#94a3b8" font-size="11">Cumulative Spend ($600K Total) &amp; Peak FTEs across the 4 ITIL 4 Phases</text>
-  <!-- Axes -->
-  <line x1="80" y1="210" x2="880" y2="210" stroke="#334155" stroke-width="1.5"/>
-  <line x1="80" y1="70" x2="80" y2="210" stroke="#334155" stroke-width="1.5"/>
-  <line x1="880" y1="70" x2="880" y2="210" stroke="#334155" stroke-width="1.5"/>
-  <!-- Y-axis Left: Spend -->
-  <g fill="#94a3b8" font-size="10" text-anchor="end">
-    <text x="72" y="213">$0</text>
-    <text x="72" y="178">$150K</text>
-    <text x="72" y="143">$300K</text>
-    <text x="72" y="108">$450K</text>
-    <text x="72" y="75">$600K</text>
-  </g>
-  <!-- Y-axis Right: FTE -->
-  <g fill="#94a3b8" font-size="10" text-anchor="start">
-    <text x="888" y="213">0 FTE</text>
-    <text x="888" y="143">3.5 FTE</text>
-    <text x="888" y="75">6.5 FTE</text>
-  </g>
-  <!-- FTE Bars per Phase -->
-  <rect x="130" y="145" width="120" height="65" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
-  <text x="190" y="182" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">3.0 FTE</text>
-  <rect x="330" y="155" width="120" height="55" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
-  <text x="390" y="186" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">2.5 FTE</text>
-  <rect x="530" y="80" width="120" height="130" rx="4" fill="#4ea1ff" fill-opacity="0.45" stroke="#4ea1ff" stroke-width="1.2"/>
-  <text x="590" y="148" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">6.5 FTE (Peak)</text>
-  <rect x="730" y="135" width="120" height="75" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
-  <text x="790" y="176" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">3.5 FTE</text>
-  <!-- S-Curve Cumulative Spend -->
-  <path d="M 80,210 C 200,202 300,185 390,175 C 480,160 540,105 590,95 C 670,80 750,74 850,72" fill="none" stroke="#38d9a9" stroke-width="3"/>
-  <circle cx="190" cy="196" r="5" fill="#ffd43b"/>
-  <text x="190" y="187" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">$60K</text>
-  <circle cx="390" cy="175" r="5" fill="#ffd43b"/>
-  <text x="390" y="166" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">$150K</text>
-  <circle cx="590" cy="95" r="5" fill="#ffd43b"/>
-  <text x="590" y="86" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">$490K</text>
-  <circle cx="790" cy="73" r="5" fill="#38d9a9"/>
-  <text x="790" y="64" text-anchor="middle" fill="#38d9a9" font-size="10" font-weight="700">$600K</text>
-  <!-- Phase Labels -->
-  <g fill="#cbd5e1" font-size="11" font-weight="600" text-anchor="middle">
-    <text x="190" y="230">Phase 1: Govern &amp; Design</text>
-    <text x="390" y="230">Phase 2: Authorize Change</text>
-    <text x="590" y="230">Phase 3: Implement &amp; Validate</text>
-    <text x="790" y="230">Phase 4: Transition &amp; Improve</text>
-  </g>
+<svg viewBox="0 0 960 290" xmlns="http://www.w3.org/2000/svg" width="100%" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+  <rect width="960" height="290" rx="10" fill="#0b1020"/>
+  <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">Resource &amp; Budget S-Curve: Equipment Spend vs. Labor</text>
+  <text x="24" y="48" fill="#94a3b8" font-size="11">Equipment CapEx ($320K, sharp PO/Delivery step-up W4–W7) vs. Labor Spend ($160K–$220K, ~1 wk per $50K labor)</text>
   <!-- Legend -->
-  <rect x="640" y="24" width="12" height="12" rx="2" fill="#4ea1ff" fill-opacity="0.45" stroke="#4ea1ff"/>
-  <text x="658" y="34" fill="#cbd5e1" font-size="11">FTE Allocation</text>
-  <line x1="755" y1="30" x2="775" y2="30" stroke="#38d9a9" stroke-width="3"/>
-  <text x="782" y="34" fill="#cbd5e1" font-size="11">Cumulative Spend</text>
+  <line x1="600" y1="28" x2="622" y2="28" stroke="#4ea1ff" stroke-width="3"/>
+  <circle cx="611" cy="28" r="3.5" fill="#4ea1ff"/>
+  <text x="628" y="32" fill="#cbd5e1" font-size="11">Equipment Spend (CapEx)</text>
+  <line x1="775" y1="28" x2="797" y2="28" stroke="#38d9a9" stroke-width="3"/>
+  <circle cx="786" cy="28" r="3.5" fill="#38d9a9"/>
+  <text x="803" y="32" fill="#cbd5e1" font-size="11">Labor Spend (33%–50%)</text>
+  <!-- Horizontal Gridlines -->
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="80" y1="184" x2="880" y2="184"/>
+    <line x1="80" y1="148" x2="880" y2="148"/>
+    <line x1="80" y1="112" x2="880" y2="112"/>
+    <line x1="80" y1="76" x2="880" y2="76"/>
+  </g>
+  <!-- Axes -->
+  <line x1="80" y1="220" x2="880" y2="220" stroke="#334155" stroke-width="1.5"/>
+  <line x1="80" y1="72" x2="80" y2="220" stroke="#334155" stroke-width="1.5"/>
+  <line x1="880" y1="72" x2="880" y2="220" stroke="#334155" stroke-width="1.5"/>
+  <!-- Y-axis Left: Cumulative Spend -->
+  <g fill="#94a3b8" font-size="10" text-anchor="end">
+    <text x="72" y="223">$0</text>
+    <text x="72" y="187">$80K</text>
+    <text x="72" y="151">$160K</text>
+    <text x="72" y="115">$240K</text>
+    <text x="72" y="79">$320K</text>
+  </g>
+  <!-- Y-axis Right: % CapEx -->
+  <g fill="#94a3b8" font-size="10" text-anchor="start">
+    <text x="888" y="223">0%</text>
+    <text x="888" y="187">25%</text>
+    <text x="888" y="151">50%</text>
+    <text x="888" y="115">75%</text>
+    <text x="888" y="79">100% CapEx</text>
+  </g>
+  <!-- PO / Delivery Window Highlight (W4-W7) -->
+  <rect x="200" y="76" width="120" height="144" fill="#4ea1ff" fill-opacity="0.07"/>
+  <text x="260" y="90" text-anchor="middle" fill="#4ea1ff" font-size="9.5" font-weight="600">PO / Delivery (W4–W7)</text>
+  <!-- Equipment Spend Curve (#4ea1ff): low W1-W3, sharp step-up W4-W7, plateau 100% CapEx ($320K) -->
+  <path d="M 80,220 L 160,214 C 195,212 205,208 220,192 C 245,160 275,92 320,78 L 880,76" fill="none" stroke="#4ea1ff" stroke-width="3"/>
+  <circle cx="160" cy="214" r="4" fill="#4ea1ff"/>
+  <circle cx="240" cy="166" r="4" fill="#4ea1ff"/>
+  <circle cx="320" cy="78" r="4.5" fill="#4ea1ff"/>
+  <text x="328" y="70" fill="#4ea1ff" font-size="10" font-weight="700">$320K (100% CapEx Plateau)</text>
+  <circle cx="880" cy="76" r="4" fill="#4ea1ff"/>
+  <!-- Labor Spend Curve (#38d9a9): 33%-50% of hardware spend, steady ramp through AIA/LLD, Rack & Stack, Testing, Cutover -->
+  <path d="M 80,220 C 160,210 240,196 320,180 C 440,158 560,138 680,126 C 780,118 830,114 880,112" fill="none" stroke="#38d9a9" stroke-width="3"/>
+  <circle cx="200" cy="204" r="4" fill="#38d9a9"/>
+  <text x="200" y="195" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="600">$35K</text>
+  <circle cx="360" cy="172" r="4" fill="#38d9a9"/>
+  <text x="360" y="163" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="600">$85K</text>
+  <circle cx="560" cy="138" r="4" fill="#38d9a9"/>
+  <text x="560" y="129" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="600">$145K</text>
+  <circle cx="720" cy="123" r="4" fill="#38d9a9"/>
+  <text x="720" y="114" text-anchor="middle" fill="#38d9a9" font-size="9.5" font-weight="600">$195K</text>
+  <circle cx="880" cy="112" r="4.5" fill="#38d9a9"/>
+  <text x="845" y="103" text-anchor="end" fill="#38d9a9" font-size="10" font-weight="700">$220K Labor (50% CapEx)</text>
+  <!-- X-Axis Week & Phase Labels -->
+  <g fill="#cbd5e1" font-size="10.5" font-weight="600" text-anchor="middle">
+    <text x="80" y="238">W1</text>
+    <text x="200" y="238">W4</text>
+    <text x="320" y="238">W7</text>
+    <text x="480" y="238">W11</text>
+    <text x="640" y="238">W15</text>
+    <text x="760" y="238">W18</text>
+    <text x="880" y="238">W20</text>
+  </g>
+  <g fill="#94a3b8" font-size="10" text-anchor="middle">
+    <text x="140" y="258">Initiation / AIA &amp; LLD</text>
+    <text x="260" y="258">PO / Delivery</text>
+    <text x="440" y="258">Rack &amp; Stack</text>
+    <text x="640" y="258">Functional Testing</text>
+    <text x="820" y="258">Cutover / Handover</text>
+  </g>
 </svg>
 </div>
 
