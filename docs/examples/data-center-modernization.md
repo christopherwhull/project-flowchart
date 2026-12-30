@@ -118,6 +118,287 @@ Applications spanning on-premises and AWS cloud need seamless connectivity:
 
 ---
 
+## Visual Flowcharts & Charts
+
+### 1. End-to-End Governance Flowchart
+
+<div style="background:#0b1020;padding:16px;border-radius:12px;border:1px solid #1e293b;margin:16px 0;">
+<svg viewBox="0 0 960 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+  <defs>
+    <marker id="arr-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#4ea1ff"/>
+    </marker>
+    <marker id="arr-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#38d9a9"/>
+    </marker>
+  </defs>
+  <rect width="960" height="260" rx="10" fill="#0b1020"/>
+  <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">End-to-End Governance &amp; Stage-Gate Flow</text>
+  <text x="24" y="48" fill="#94a3b8" font-size="11">ITIL 4 + Architecture &amp; Change Control Gates (Weeks 1–20)</text>
+
+  <!-- Row 1: 4 nodes -->
+  <!-- 1: Requirement Building -->
+  <rect x="24" y="72" width="190" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+  <text x="119" y="97" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">1. Requirement Building</text>
+  <text x="119" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">Business Case &amp; Scope</text>
+  <text x="119" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 1–2</text>
+
+  <line x1="214" y1="103" x2="248" y2="103" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- 2: Gate 0 -->
+  <rect x="252" y="72" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+  <text x="347" y="97" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Gate 0: Charter</text>
+  <text x="347" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">Sponsor &amp; Budget Sign-off</text>
+  <text x="347" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Week 2</text>
+
+  <line x1="442" y1="103" x2="476" y2="103" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- 3: Design Gate 1: AIA -->
+  <rect x="480" y="72" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+  <text x="575" y="97" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Design Gate 1: AIA</text>
+  <text x="575" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">App Integration &amp; AWS</text>
+  <text x="575" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 3–5</text>
+
+  <line x1="670" y1="103" x2="704" y2="103" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- 4: Design Gate 2: LLD -->
+  <rect x="708" y="72" width="224" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+  <text x="820" y="97" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Design Gate 2: LLD</text>
+  <text x="820" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10">Low-Level Design &amp; Security</text>
+  <text x="820" y="127" text-anchor="middle" fill="#94a3b8" font-size="9">Week 6</text>
+
+  <!-- Connector Row 1 -> Row 2 -->
+  <path d="M820,134 L820,154 L119,154 L119,170" fill="none" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- Row 2: 4 nodes -->
+  <!-- 5: Build/Rack & Stack -->
+  <rect x="24" y="174" width="190" height="62" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+  <text x="119" y="199" text-anchor="middle" fill="#4ea1ff" font-size="11" font-weight="700">Build / Rack &amp; Stack</text>
+  <text x="119" y="216" text-anchor="middle" fill="#cbd5e1" font-size="10">Pilot &amp; Prod Hardware</text>
+  <text x="119" y="229" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 9–14</text>
+
+  <line x1="214" y1="205" x2="248" y2="205" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- 6: Gate 2: CAB -->
+  <rect x="252" y="174" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+  <text x="347" y="199" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Gate 2: CAB</text>
+  <text x="347" y="216" text-anchor="middle" fill="#cbd5e1" font-size="10">RFC &amp; Change Authorization</text>
+  <text x="347" y="229" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 7–8</text>
+
+  <line x1="442" y1="205" x2="476" y2="205" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- 7: Readiness Gate -->
+  <rect x="480" y="174" width="190" height="62" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.8"/>
+  <text x="575" y="199" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">Readiness Gate</text>
+  <text x="575" y="216" text-anchor="middle" fill="#cbd5e1" font-size="10">UAT, Failover &amp; Runbooks</text>
+  <text x="575" y="229" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 15–16</text>
+
+  <line x1="670" y1="205" x2="704" y2="205" stroke="#38d9a9" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- 8: Cutover & Acceptance -->
+  <rect x="708" y="174" width="224" height="62" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.8"/>
+  <text x="820" y="199" text-anchor="middle" fill="#38d9a9" font-size="11" font-weight="700">Cutover &amp; Acceptance</text>
+  <text x="820" y="216" text-anchor="middle" fill="#cbd5e1" font-size="10">Traffic Shift &amp; Ops Handover</text>
+  <text x="820" y="229" text-anchor="middle" fill="#94a3b8" font-size="9">Weeks 17–20</text>
+</svg>
+</div>
+
+### 2. 12-Week Implementation Timeline / Gantt
+
+<div style="background:#0b1020;padding:16px;border-radius:12px;border:1px solid #1e293b;margin:16px 0;">
+<svg viewBox="0 0 960 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+  <rect width="960" height="270" rx="10" fill="#0b1020"/>
+  <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">12-Week Implementation Timeline (Parallel Execution Tracks)</text>
+  <text x="24" y="48" fill="#94a3b8" font-size="11">Execution window from hardware order through production cutover</text>
+
+  <!-- Week headers W1..W12 -->
+  <!-- Chart area x=260..932 (672px / 12 = 56px per week) -->
+  <g fill="#94a3b8" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="288" y="72">W1</text><text x="344" y="72">W2</text><text x="400" y="72">W3</text>
+    <text x="456" y="72">W4</text><text x="512" y="72">W5</text><text x="568" y="72">W6</text>
+    <text x="624" y="72">W7</text><text x="680" y="72">W8</text><text x="736" y="72">W9</text>
+    <text x="792" y="72">W10</text><text x="848" y="72">W11</text><text x="904" y="72">W12</text>
+  </g>
+
+  <!-- Vertical gridlines -->
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="260" y1="80" x2="260" y2="246"/><line x1="316" y1="80" x2="316" y2="246"/>
+    <line x1="372" y1="80" x2="372" y2="246"/><line x1="428" y1="80" x2="428" y2="246"/>
+    <line x1="484" y1="80" x2="484" y2="246"/><line x1="540" y1="80" x2="540" y2="246"/>
+    <line x1="596" y1="80" x2="596" y2="246"/><line x1="652" y1="80" x2="652" y2="246"/>
+    <line x1="708" y1="80" x2="708" y2="246"/><line x1="764" y1="80" x2="764" y2="246"/>
+    <line x1="820" y1="80" x2="820" y2="246"/><line x1="876" y1="80" x2="876" y2="246"/>
+    <line x1="932" y1="80" x2="932" y2="246"/>
+  </g>
+
+  <!-- Track 1: Procurement / Lead Times (W1-W4) -->
+  <rect x="20" y="88" width="228" height="26" rx="6" fill="#131a2e"/>
+  <text x="32" y="105" fill="#e2e8f0" font-size="11" font-weight="600">Procurement / Lead Times</text>
+  <rect x="262" y="90" width="220" height="22" rx="5" fill="#ffd43b" fill-opacity="0.88"/>
+  <text x="372" y="105" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W1–W4: Arista, F5, PA-5440</text>
+
+  <!-- Track 2: Rack & Stack / Cabling (W3-W6) -->
+  <rect x="20" y="122" width="228" height="26" rx="6" fill="#131a2e"/>
+  <text x="32" y="139" fill="#e2e8f0" font-size="11" font-weight="600">Rack &amp; Stack / Cabling</text>
+  <rect x="374" y="124" width="220" height="22" rx="5" fill="#4ea1ff" fill-opacity="0.88"/>
+  <text x="484" y="139" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W3–W6: Power, Fiber, Labeling</text>
+
+  <!-- Track 3: Core/Leaf-Spine & F5 Config (W5-W9) -->
+  <rect x="20" y="156" width="228" height="26" rx="6" fill="#131a2e"/>
+  <text x="32" y="173" fill="#e2e8f0" font-size="11" font-weight="600">Core/Leaf-Spine &amp; F5 Config</text>
+  <rect x="486" y="158" width="276" height="22" rx="5" fill="#4ea1ff" fill-opacity="0.95"/>
+  <text x="624" y="173" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W5–W9: EOS, BGP, vCMP, PA-HA</text>
+
+  <!-- Track 4: Testing / Failover (W8-W11) -->
+  <rect x="20" y="190" width="228" height="26" rx="6" fill="#131a2e"/>
+  <text x="32" y="207" fill="#e2e8f0" font-size="11" font-weight="600">Testing / Failover</text>
+  <rect x="654" y="192" width="220" height="22" rx="5" fill="#38d9a9" fill-opacity="0.85"/>
+  <text x="764" y="207" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W8–W11: HA, &lt;1ms, AWS BGP</text>
+
+  <!-- Track 5: Cutover (W11-W12) -->
+  <rect x="20" y="224" width="228" height="26" rx="6" fill="#131a2e"/>
+  <text x="32" y="241" fill="#e2e8f0" font-size="11" font-weight="600">Cutover</text>
+  <rect x="822" y="226" width="108" height="22" rx="5" fill="#38d9a9"/>
+  <text x="876" y="241" text-anchor="middle" fill="#0b1020" font-size="10" font-weight="700">W11–W12: Go-Live</text>
+</svg>
+</div>
+
+### 3. Cutover & Rollback Decision Flowchart
+
+<div style="background:#0b1020;padding:16px;border-radius:12px;border:1px solid #1e293b;margin:16px 0;">
+<svg viewBox="0 0 960 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+  <defs>
+    <marker id="arr-c1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#4ea1ff"/>
+    </marker>
+    <marker id="arr-c2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#38d9a9"/>
+    </marker>
+    <marker id="arr-c3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#ffd43b"/>
+    </marker>
+  </defs>
+  <rect width="960" height="230" rx="10" fill="#0b1020"/>
+  <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">Cutover &amp; Rollback Decision Flow</text>
+  <text x="24" y="48" fill="#94a3b8" font-size="11">Zero-downtime migration sequence with deterministic Go/No-Go rollback</text>
+
+  <!-- 1. Pre-checks -->
+  <rect x="24" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+  <text x="99" y="101" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">Pre-checks</text>
+  <text x="99" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">Backups, Optics, BGP</text>
+
+  <line x1="174" y1="106" x2="206" y2="106" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-c1)"/>
+
+  <!-- 2. Parallel Build -->
+  <rect x="210" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+  <text x="285" y="101" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">Parallel Build</text>
+  <text x="285" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">Spine/Leaf + F5 + PA</text>
+
+  <line x1="360" y1="106" x2="392" y2="106" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-c1)"/>
+
+  <!-- 3. Traffic Shift -->
+  <rect x="396" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#4ea1ff" stroke-width="1.5"/>
+  <text x="471" y="101" text-anchor="middle" fill="#4ea1ff" font-size="12" font-weight="700">Traffic Shift</text>
+  <text x="471" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">Weighted BGP / VIPs</text>
+
+  <line x1="546" y1="106" x2="578" y2="106" stroke="#4ea1ff" stroke-width="1.8" marker-end="url(#arr-c1)"/>
+
+  <!-- 4. Validation -->
+  <rect x="582" y="76" width="150" height="60" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
+  <text x="657" y="101" text-anchor="middle" fill="#38d9a9" font-size="12" font-weight="700">Validation</text>
+  <text x="657" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">&lt;1ms Latency &amp; UAT</text>
+
+  <line x1="732" y1="106" x2="764" y2="106" stroke="#38d9a9" stroke-width="1.8" marker-end="url(#arr-c2)"/>
+
+  <!-- 5. Go / No-Go -->
+  <rect x="768" y="76" width="168" height="60" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="2"/>
+  <text x="852" y="101" text-anchor="middle" fill="#ffd43b" font-size="12" font-weight="700">Go / No-Go Gate</text>
+  <text x="852" y="118" text-anchor="middle" fill="#cbd5e1" font-size="10">All KPIs Green?</text>
+
+  <!-- GO branch -->
+  <line x1="852" y1="136" x2="852" y2="164" stroke="#38d9a9" stroke-width="1.8" marker-end="url(#arr-c2)"/>
+  <rect x="768" y="168" width="168" height="42" rx="8" fill="#131a2e" stroke="#38d9a9" stroke-width="1.5"/>
+  <text x="852" y="193" text-anchor="middle" fill="#38d9a9" font-size="11" font-weight="700">GO: Decommission Legacy</text>
+
+  <!-- NO-GO Rollback branch -->
+  <path d="M768,190 L520,190 L520,190" fill="none" stroke="#ffd43b" stroke-width="1.8"/>
+  <rect x="360" y="168" width="240" height="42" rx="8" fill="#131a2e" stroke="#ffd43b" stroke-width="1.5"/>
+  <text x="480" y="193" text-anchor="middle" fill="#ffd43b" font-size="11" font-weight="700">NO-GO: Rollback BGP/VIPs (&lt;15m)</text>
+  <path d="M852,136 L852,152 L480,152 L480,164" fill="none" stroke="#ffd43b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arr-c3)"/>
+</svg>
+</div>
+
+### 4. Resource & Budget S-Curve / FTE Allocation
+
+<div style="background:#0b1020;padding:16px;border-radius:12px;border:1px solid #1e293b;margin:16px 0;">
+<svg viewBox="0 0 960 270" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;">
+  <rect width="960" height="270" rx="10" fill="#0b1020"/>
+  <text x="24" y="30" fill="#e2e8f0" font-size="15" font-weight="700">Resource &amp; Budget S-Curve / FTE Allocation</text>
+  <text x="24" y="48" fill="#94a3b8" font-size="11">Cumulative Spend ($600K Total) &amp; Peak FTEs across the 4 ITIL 4 Phases</text>
+
+  <!-- Axes -->
+  <line x1="80" y1="210" x2="880" y2="210" stroke="#334155" stroke-width="1.5"/>
+  <line x1="80" y1="70" x2="80" y2="210" stroke="#334155" stroke-width="1.5"/>
+  <line x1="880" y1="70" x2="880" y2="210" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Y-axis Left: Spend -->
+  <g fill="#94a3b8" font-size="10" text-anchor="end">
+    <text x="72" y="213">$0</text>
+    <text x="72" y="178">$150K</text>
+    <text x="72" y="143">$300K</text>
+    <text x="72" y="108">$450K</text>
+    <text x="72" y="75">$600K</text>
+  </g>
+
+  <!-- Y-axis Right: FTE -->
+  <g fill="#94a3b8" font-size="10" text-anchor="start">
+    <text x="888" y="213">0 FTE</text>
+    <text x="888" y="143">3.5 FTE</text>
+    <text x="888" y="75">6.5 FTE</text>
+  </g>
+
+  <!-- FTE Bars per Phase -->
+  <rect x="130" y="145" width="120" height="65" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
+  <text x="190" y="182" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">3.0 FTE</text>
+
+  <rect x="330" y="155" width="120" height="55" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
+  <text x="390" y="186" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">2.5 FTE</text>
+
+  <rect x="530" y="80" width="120" height="130" rx="4" fill="#4ea1ff" fill-opacity="0.45" stroke="#4ea1ff" stroke-width="1.2"/>
+  <text x="590" y="148" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="700">6.5 FTE (Peak)</text>
+
+  <rect x="730" y="135" width="120" height="75" rx="4" fill="#4ea1ff" fill-opacity="0.35" stroke="#4ea1ff" stroke-width="1"/>
+  <text x="790" y="176" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="600">3.5 FTE</text>
+
+  <!-- S-Curve Cumulative Spend -->
+  <path d="M 80,210 C 200,202 300,185 390,175 C 480,160 540,105 590,95 C 670,80 750,74 850,72" fill="none" stroke="#38d9a9" stroke-width="3"/>
+  <circle cx="190" cy="196" r="5" fill="#ffd43b"/>
+  <text x="190" y="187" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">$60K</text>
+  <circle cx="390" cy="175" r="5" fill="#ffd43b"/>
+  <text x="390" y="166" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">$150K</text>
+  <circle cx="590" cy="95" r="5" fill="#ffd43b"/>
+  <text x="590" y="86" text-anchor="middle" fill="#ffd43b" font-size="10" font-weight="700">$490K</text>
+  <circle cx="790" cy="73" r="5" fill="#38d9a9"/>
+  <text x="790" y="64" text-anchor="middle" fill="#38d9a9" font-size="10" font-weight="700">$600K</text>
+
+  <!-- Phase Labels -->
+  <g fill="#cbd5e1" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="190" y="230">Phase 1: Govern &amp; Design</text>
+    <text x="390" y="230">Phase 2: Authorize Change</text>
+    <text x="590" y="230">Phase 3: Implement &amp; Validate</text>
+    <text x="790" y="230">Phase 4: Transition &amp; Improve</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="640" y="24" width="12" height="12" rx="2" fill="#4ea1ff" fill-opacity="0.45" stroke="#4ea1ff"/>
+  <text x="658" y="34" fill="#cbd5e1" font-size="11">FTE Allocation</text>
+  <line x1="755" y1="30" x2="775" y2="30" stroke="#38d9a9" stroke-width="3"/>
+  <text x="782" y="34" fill="#cbd5e1" font-size="11">Cumulative Spend</text>
+</svg>
+</div>
+
+---
+
 ## Milestone Tracking
 
 | Phase | Milestone | Week | Owner | Status |
