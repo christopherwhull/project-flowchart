@@ -25,6 +25,11 @@ Before ordering hardware or scheduling cabling, conduct a standardized pre-deplo
    - Photograph ceiling types (drop tile, open plenum, drywall, concrete).
    - Flag locations requiring plenum-rated cabling, surface raceway, or specialized mounting brackets.
 
+### Contractor & Survey Integration Workflow
+1. **Installing contractor tours site** to inspect physical pathways, ceiling types, MDF/IDF closets, and mounting/lift constraints.
+2. **Existing WiFi site survey is integrated into plan**, aligning predictive/APoS AP placements, cable drop locations, and PoE switch port budgets with contractor walkthrough findings.
+3. **Installing contractor schedules date to pull wire and/or hang APs** once the integrated deployment plan is approved.
+
 ---
 
 ## 2. AP Capacity Planning by Branch

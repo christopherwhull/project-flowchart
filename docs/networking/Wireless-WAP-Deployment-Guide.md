@@ -24,6 +24,11 @@ This guide defines the standard engineering workflow for deploying enterprise Wi
   - **6 GHz:** 40 MHz or 80 MHz (PSC channels preferred for discovery)
 - **Minimum Basic Data Rates:** Disable legacy 802.11b rates (1, 2, 5.5, 11 Mbps); set 12 Mbps or 24 Mbps minimum on 5 GHz to shrink cell edge and encourage timely roaming.
 
+### 2.3 Contractor & Survey Integration Workflow
+1. **Installing contractor tours site** to assess physical pathways, ceiling/wall construction, MDF/IDF closets, and lift or conduit requirements.
+2. **Existing WiFi site survey is integrated into plan**, reconciling RF heatmaps, AP mounting coordinates, and PoE switch port allocations with site walkthrough findings.
+3. **Installing contractor schedules date to pull wire and/or hang APs** following sign-off on the integrated deployment plan.
+
 ---
 
 ## 3. Physical Infrastructure & PoE Requirements
